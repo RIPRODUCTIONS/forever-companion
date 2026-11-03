@@ -1,0 +1,112 @@
+{
+  "checked": "2026-11-02",
+  "about": "Gold-making numbers for WoW: Forever, gathered Nov 1-2 from Blizzard posts and dev notes, Forever beta-tester threads (Sep 17-Oct 21; level cap 20, then 30), the client's own tables (build 1.60.1.70707) and fresh-server Classic history. Prices are copper per item unless marked. Confidence: blizzard (official), game (client data), beta (Forever beta tester report), community (guide or player outside the Forever beta), estimate (inference or one weak claim). LFCarry sells gold, so its gold-per-hour figures are treated as marketing estimates.",
+  "headlines": [
+    {"fact": "Prices rose over the first weeks of fresh servers instead of falling. Common materials started near vendor value (Classic 2019 weeks 1-2, Anniversary 2024), then climbed; beta ore and leather ran about 3-4x vendor. So: use the vendor price as a floor and multiply up; don't plan on selling everything in launch week.", "conf": "community", "src": ["https://us.forums.blizzard.com/en/wow/t/285119/69", "https://us.forums.blizzard.com/en/wow/t/2039152", "https://us.forums.blizzard.com/en/wow/t/2364661/30"]},
+    {"fact": "Materials for Waylaid Crates and Craftsman's Writs spike early, as Waylaid Supplies materials did at the Season of Discovery launch.", "conf": "community", "src": ["https://us.forums.blizzard.com/en/wow/t/1732455"]},
+    {"fact": "BoE gear is the biggest early money: beta level-10 greens sold for 20,000-30,000c (2-3g) each, and some blues for about 1,000,000c.", "conf": "beta", "src": ["https://us.forums.blizzard.com/en/wow/t/2377364", "https://us.forums.blizzard.com/en/wow/t/2380558/9"]}
+  ],
+  "auction_house": [
+    {"item": "Listing durations", "value": "2 / 8 / 24", "unit": "hours", "conf": "game", "src": "https://wago.tools/db2/GlobalStrings?build=1.60.1.70707"},
+    {"item": "2-hour deposit (faction house)", "value": "5% of vendor value x quantity", "unit": "of vendor price", "note": "8 Linen worth 104c to a vendor cost 5c", "conf": "beta", "src": "https://us.forums.blizzard.com/en/wow/t/2381774/7"},
+    {"item": "8-hour and 24-hour deposits", "value": "4x and 12x the 2-hour rate (20% and 60%)", "unit": "multiplier", "note": "assumes vanilla's linear scaling", "conf": "estimate"},
+    {"item": "Minimum charge per listing", "value": 100, "unit": "c", "note": "20 single listings cost 2,000c, one stack 100c; lost if it expires. Post full stacks.", "conf": "beta", "src": ["https://us.forums.blizzard.com/en/wow/t/2381774", "https://us.forums.blizzard.com/en/wow/t/2361805", "https://us.forums.blizzard.com/en/wow/t/2356915"]},
+    {"item": "Cut on one sale", "value": 0.15, "unit": "of the sale price", "note": "a 50g51s sale paid 7g57s; the house isn't named and matches the neutral house. Confirm the faction-house cut on launch night.", "conf": "beta", "src": "https://us.forums.blizzard.com/en/wow/t/2387656"}
+  ],
+  "forever_systems": [
+    {"item": "Journeyman Textiles crate options", "value": "20 Wool / 40 Silk / 20 Medium Leather", "unit": "items per crate", "conf": "beta", "src": "https://us.forums.blizzard.com/en/wow/t/2364225"},
+    {"item": "Favor for those crates", "value": "20 Wool sealed as Journeyman = 10 Favor; 40 Silk sealed as Apprentice = 5 (Silk is a trap)", "unit": "Favor", "conf": "beta", "src": "https://us.forums.blizzard.com/en/wow/t/2364225"},
+    {"item": "Crafted (green) Expert crate", "value": 30, "unit": "Favor", "conf": "beta", "src": "https://us.forums.blizzard.com/en/wow/t/2386371/3"},
+    {"item": "First turn-in bonus", "value": "+50 Favor and a 2,000-reputation quest, once per character", "unit": "Favor", "conf": "beta", "src": ["https://us.forums.blizzard.com/en/wow/t/2361383", "https://us.forums.blizzard.com/en/wow/t/2386371/1"]},
+    {"item": "Favor to buy every recipe", "value": "Alchemy about 3,800; Enchanting about 3,300 (enchants only)", "unit": "Favor", "conf": "beta", "src": "https://us.forums.blizzard.com/en/wow/t/2386371/1"},
+    {"item": "Coin paid for filling a crate", "value": 480, "unit": "c", "note": "for 20 Strange Dust worth about 4,700c on the auction house", "conf": "beta", "src": "https://us.forums.blizzard.com/en/wow/t/2365648/1"},
+    {"item": "Crate drop rate", "value": "about 1-3 per character leveled 1-20, none before the mid-teens, more from chests; cut after the first days", "unit": "crates", "conf": "beta", "src": ["https://us.forums.blizzard.com/en/wow/t/2357989", "https://us.forums.blizzard.com/en/wow/t/2366374"]},
+    {"item": "Empty crate auction price", "value": "200-500 early in the beta, higher later", "unit": "c", "conf": "beta", "src": "https://us.forums.blizzard.com/en/wow/t/2366374/6"},
+    {"item": "Scarce tier rule", "value": "tier 1 (Pristine Leather, Frilled Lichen, probably Pyrite) drops only for characters level 25 or lower; Pristine Leather comes from mobs 10-25", "unit": "level", "conf": "beta", "src": "https://us.forums.blizzard.com/en/wow/t/2379537"},
+    {"item": "Scarce drop rate", "value": "early beta 1 Pristine Leather per 20-40 skins; after the Oct 8 patch about 2,000 skins per piece; Frilled Lichen about 4% of herbs with 5/5 Bountiful Harvest", "unit": "per gather", "conf": "beta", "src": ["https://us.forums.blizzard.com/en/wow/t/2381919", "https://us.forums.blizzard.com/en/wow/t/2375370/14"]},
+    {"item": "Riverglades rare-resource vendor", "value": 50000, "unit": "c per scarce material", "note": "caps their price around 5g", "conf": "beta", "src": "https://us.forums.blizzard.com/en/wow/t/2379537/3"}
+  ],
+  "beta_prices": [
+    {"item": "Leather, Sep 25 (lowest buyout seen, level-20 phase)", "value": "Ruined Scraps 33, Light Leather 126, Light Hide 87, Medium Leather 217, Medium Hide 810", "unit": "c", "conf": "beta", "src": "https://wow-forever.gg/auction-house/browse/trade-goods/leather/"},
+    {"item": "Pristine Leather", "value": "700 (Sep 25), 500 (Oct 1), 6,000 (Oct 7), 7,000 (Oct 9-13), about 20,000 (Oct 10, Alliance PvP realm)", "unit": "c", "conf": "beta", "src": ["https://us.forums.blizzard.com/en/wow/t/2367889/7", "https://us.forums.blizzard.com/en/wow/t/2375370/19", "https://us.forums.blizzard.com/en/wow/t/2378076"]},
+    {"item": "Cloth, Sep 25", "value": "Linen 83, Wool 251, Silk about 1,700 (40 for about 8g on Sep 27)", "unit": "c", "conf": "beta", "src": ["https://wow-forever.gg/auction-house/browse/trade-goods/cloth/", "https://us.forums.blizzard.com/en/wow/t/2364225"]},
+    {"item": "Copper", "value": "Copper Bar 22 (Sep 18) to 115 (Sep 25); Copper Ore 119 (Sep 25), below vendor by Oct 11", "unit": "c", "conf": "beta", "src": ["https://us.forums.blizzard.com/en/wow/t/2353120/3", "https://us.forums.blizzard.com/en/wow/t/2379386/66"]},
+    {"item": "Other ore and bars, Sep 25", "value": "Tin Ore 223, Tin Bar 222, Bronze Bar 217, Iron Ore 600, Iron Bar 655, Silver Ore 1,098, Gold Ore 844, Coarse Stone 227", "unit": "c", "conf": "beta", "src": "https://wow-forever.gg/auction-house/browse/trade-goods/metal-and-stone/"},
+    {"item": "Herbs, Sep 25", "value": "Silverleaf 15, Peacebloom 39, Mageroyal 78, Briarthorn 93, Earthroot 170, Stranglekelp 249, Kingsblood 340, Swiftthistle 390, Bruiseweed 598, Liferoot 598, Wild Steelbloom 1,451", "unit": "c", "conf": "beta", "src": "https://wow-forever.gg/auction-house/browse/trade-goods/herb/"},
+    {"item": "Enchanting, Sep 25", "value": "Strange Dust 244, Small Glimmering Shard 150, Lesser Magic Essence 708, Lesser Astral Essence 722, Soul Dust 984, Greater Magic Essence 2,104, Greater Astral Essence 2,499", "unit": "c", "conf": "beta", "src": "https://wow-forever.gg/auction-house/browse/trade-goods/enchanting/"},
+    {"item": "Bags, Sep 24-25", "value": "Linen Bag 400, Linen Reagent Bag 1,500, Woolen Bag 1,700, Heavy Brown Bag 18,700, Small Silk Pack 19,400", "unit": "c", "conf": "beta", "src": "https://wow-forever.gg/auction-house/browse/container/"},
+    {"item": "Gear", "value": "level-10 greens 20,000-30,000 (Oct 9); some blues about 1,000,000 (Oct 13)", "unit": "c", "conf": "beta", "src": ["https://us.forums.blizzard.com/en/wow/t/2377364", "https://us.forums.blizzard.com/en/wow/t/2380558/9"]},
+    {"item": "Ore and leather overall", "value": "about 3-4x vendor price", "unit": "multiplier", "conf": "beta", "src": "https://us.forums.blizzard.com/en/wow/t/2364661/30"}
+  ],
+  "fresh_server_history": [
+    {"item": "Common materials, weeks 1-2", "value": "at or near vendor price; very little gold in the economy", "conf": "community", "src": ["https://us.forums.blizzard.com/en/wow/t/285119/69", "https://us.forums.blizzard.com/en/wow/t/278283/11"], "when": "Classic 2019"},
+    {"item": "Gold on hand while leveling", "value": "14g at 30; 18g at 38; 59g at 39; 101g at 40 (quested and vendored everything); about 160g after reaching 40", "conf": "community", "src": "https://us.forums.blizzard.com/en/wow/t/287540", "when": "Classic 2019"},
+    {"item": "Copper Ore", "value": "at vendor price, versus 1-2g a stack on old realms", "conf": "community", "src": "https://us.forums.blizzard.com/en/wow/t/2018295/127", "when": "Anniversary, Nov 2024"},
+    {"item": "Overall trend", "value": "a gradual increase across the board from early December to Jan 3", "conf": "community", "src": "https://us.forums.blizzard.com/en/wow/t/2039152", "when": "Anniversary, Jan 2025"},
+    {"item": "Black Lotus", "value": "about 200g Horde side, about 90g Alliance side, under 20g on a third realm", "conf": "community", "src": "https://us.forums.blizzard.com/en/wow/t/2047364", "when": "Anniversary, Jan 2025"}
+  ],
+  "gold_sinks": [
+    {"item": "Paladin training", "value": "over 1g at 18 and over 2g at 20", "conf": "beta", "src": "https://us.forums.blizzard.com/en/wow/t/2379386/1"},
+    {"item": "Warrior training", "value": "about 14g total by level 30", "conf": "beta", "src": "https://us.forums.blizzard.com/en/wow/t/2379386/14"},
+    {"item": "Spell price samples", "value": "about 90s per spell between 20 and 30; Holy Fire rank 2 at 24 costs 50s", "conf": "beta", "src": ["https://us.forums.blizzard.com/en/wow/t/2370810/11", "https://us.forums.blizzard.com/en/wow/t/2372100"]},
+    {"item": "Gold on hand while leveling (beta)", "value": "1g at 11 (Skyborne start); 60s at 14; 2g at 16; about 20g at 30", "conf": "beta", "src": ["https://us.forums.blizzard.com/en/wow/t/2356936", "https://us.forums.blizzard.com/en/wow/t/2370810/17"]},
+    {"item": "Class training total, 1-60", "value": "150-250g", "conf": "estimate", "src": "https://www.dual-boxing.com/threads/22132-Total-gold-for-60-levels-of-skills"},
+    {"item": "Weapon skills", "value": "10s each; Polearms 1g", "conf": "beta", "src": ["https://blizzardwatch.com/2026/10/06/weapon-trainers-wow-classic-forever/", "https://us.forums.blizzard.com/en/wow/t/2394618/7"]},
+    {"item": "Profession tiers", "value": "Journeyman 5s (level 10); Expert 50s (level 20); Artisan 5g (level 35). Forever costs not confirmed.", "conf": "community", "src": "https://us.forums.blizzard.com/en/wow/t/260294/3"},
+    {"item": "Riding (Forever)", "value": "100g at 40; 1,000g at 60. Posts cite a video; the level-30 beta couldn't test it.", "conf": "community", "src": "https://us.forums.blizzard.com/en/wow/t/2393221/3"},
+    {"item": "Dual specialization", "value": "10g at level 40", "conf": "community", "src": "https://us.forums.blizzard.com/en/wow/t/2018295"},
+    {"item": "Durability", "value": "each death costs 10% of max durability on equipped items; the Spirit Healer costs another 25% on equipped and bag items", "conf": "community", "src": "https://warcraft.wiki.gg/wiki/Durability"},
+    {"item": "Repair sample", "value": "70s for broken leather gear (level not given)", "conf": "beta", "src": "https://us.forums.blizzard.com/en/wow/t/2362573"}
+  ],
+  "yields": [
+    {"item": "Leather by mob level", "value": "Ruined Scraps 5-17, Light Leather 5-27, Medium 15-38, Heavy 26-46, Thick 35-58, Rugged 45-60", "unit": "mob level", "conf": "community", "src": "https://warcraft.wiki.gg/wiki/Skinning"},
+    {"item": "Leather per skin", "value": "about 1.5 (80 minutes on level-26 mobs gave 100 Light, 100 Medium and 10 hides; 294 Medium took at least 200 mobs)", "unit": "per skin", "conf": "beta", "src": ["https://us.forums.blizzard.com/en/wow/t/2375370/5", "https://us.forums.blizzard.com/en/wow/t/2373079"]},
+    {"item": "Skinning rules", "value": "each corpse skins once (Oct 1); only the killer can skin a skinner's kill; anyone can skin a non-skinner's kill", "conf": "blizzard", "src": ["https://us.forums.blizzard.com/en/wow/t/2360696/4", "https://us.forums.blizzard.com/en/wow/t/2367889/16"]},
+    {"item": "Ore and herbs per node", "value": "unknown; nodes take several hits, as in vanilla", "conf": "beta", "src": "https://us.forums.blizzard.com/en/wow/t/2356020"},
+    {"item": "Copper Vein contents", "value": "ore guaranteed, Rough Stone common; Malachite, Shadowgem and Tigerseye rare", "conf": "community", "src": "https://warcraft.wiki.gg/wiki/Copper_Vein"},
+    {"item": "Starter-zone ore", "value": "fewer Poor Copper Veins (Oct 1)", "conf": "blizzard", "src": "https://us.forums.blizzard.com/en/wow/t/2360696/4"},
+    {"item": "Mining 0-100 with 5/5 Bountiful Harvest", "value": "17 Pyrite, 12 Malachite, 8 Tigerseye, 9 Shadowgem, 1 Moss Agate (0-130 without the perk: 5 Pyrite)", "conf": "beta", "src": "https://us.forums.blizzard.com/en/wow/t/2375370/19"}
+  ],
+  "cloth": [
+    {"item": "Linen Cloth", "value": "mob levels 5-14; at the 10-14 peak, 1 per 1-3 kills", "conf": "community", "src": "https://warcraft.wiki.gg/wiki/Linen_Cloth"},
+    {"item": "Wool Cloth", "value": "mob levels 15-36; at 17-26, 1 per 2-8 kills; at the 20-23 peak, 1 per 1-4", "conf": "community", "src": "https://warcraft.wiki.gg/wiki/Wool_Cloth"},
+    {"item": "Silk Cloth", "value": "Stockade gnolls 41%, Stranglethorn Bloodscalp 24% per kill", "conf": "community", "src": "https://warcraft.wiki.gg/wiki/Silk_Cloth"},
+    {"item": "Mageweave Cloth", "value": "Scarlet Monastery about 5%; Gordunni about 10% per kill", "conf": "community", "src": "https://warcraft.wiki.gg/wiki/Mageweave_Cloth"},
+    {"item": "Runecloth", "value": "mob levels 51-60; Silithus Twilight Avengers 34% per kill", "conf": "community", "src": "https://warcraft.wiki.gg/wiki/Runecloth"},
+    {"item": "Forever samples", "value": "a full level (17-18) on gnolls gave fewer than 40 Wool; about 4 stacks of Linen per stack of Wool; leveling 1-20 gave cloth for about 60 Tailoring", "conf": "beta", "src": "https://us.forums.blizzard.com/en/wow/t/2368013"}
+  ],
+  "rates": [
+    {"item": "Leather farm, level-26 mobs", "value": "about 150 leather and 8 hides an hour", "conf": "beta", "src": "https://us.forums.blizzard.com/en/wow/t/2375370/5"},
+    {"item": "Devilsaur", "value": "about 22 skins an hour", "conf": "community", "src": "https://us.forums.blizzard.com/en/wow/t/2034861/166"},
+    {"item": "Rugged Leather", "value": "about 40 an hour", "conf": "community", "src": "https://us.forums.blizzard.com/en/wow/t/532586/7"},
+    {"item": "Overleveled kill speed", "value": "about 15 seconds per kill (about 240 kills an hour)", "conf": "community", "src": "https://www.warcrafttavern.com/wow-classic/guides/gold/"},
+    {"item": "Kills and nodes per hour while questing", "value": "unknown; only gold-seller estimates exist", "conf": "estimate"}
+  ],
+  "farms_gold_per_hour": [
+    {"item": "Herbalism at Witherbark (herbalism 160, Bountiful Harvest)", "value": 45, "unit": "g/h", "conf": "beta", "src": "https://conquestcapped.com/guides/wow-forever/wow-forever-solo-farming/"},
+    {"item": "Protection Warrior at 30, Ruins of Lordaeron (10-minute runs)", "value": "11-20", "unit": "g/h", "conf": "beta", "src": "https://conquestcapped.com/guides/wow-forever/wow-forever-solo-farming/"},
+    {"item": "Frost Mage at 29-31, Nightbane camp", "value": 10, "unit": "g/h", "conf": "beta", "src": "https://conquestcapped.com/guides/wow-forever/wow-forever-solo-farming/"},
+    {"item": "Warlock at 30, Scarlet Monastery Graveyard", "value": 8, "unit": "g/h", "conf": "beta", "src": "https://conquestcapped.com/guides/wow-forever/wow-forever-solo-farming/"},
+    {"item": "Mining at Bael'dun (22-24)", "value": 7.5, "unit": "g/h", "conf": "beta", "src": "https://conquestcapped.com/guides/wow-forever/wow-forever-solo-farming/"},
+    {"item": "Devilsaur skinning at 60", "value": "200+", "unit": "g/h", "conf": "community", "src": "https://us.forums.blizzard.com/en/wow/t/322586", "when": "Anniversary 2024"},
+    {"item": "Rogue Blackrock Depths pick pocketing at 60", "value": "30-50", "unit": "g/h", "conf": "community", "src": "https://us.forums.blizzard.com/en/wow/t/525505/149", "when": "Classic 2019"},
+    {"item": "Mage Zul'Farrak at 60", "value": 50, "unit": "g/h", "conf": "community", "src": "https://us.forums.blizzard.com/en/wow/t/2039152/7", "when": "Anniversary 2025"}
+  ],
+  "best_farms_by_class": [
+    {"item": "Hunter 1-25", "value": "Skinning with Leatherworking. Skin level 10-25 beasts while you're 25 or lower (the only time tier-1 scarce leather drops); Ashenvale was a good beta skinning zone.", "conf": "beta", "src": ["https://us.forums.blizzard.com/en/wow/t/2379537", "https://us.forums.blizzard.com/en/wow/t/2375370/18"]},
+    {"item": "Hunter 25-50", "value": "Wetlands raptors (27+, Medium Leather); Swamp of Sorrows jaguars (37+, Heavy Leather); High Perch wyverns around 30 for Pristine Hide", "conf": "community", "src": "https://www.warcrafttavern.com/wow-classic/guides/gold/"},
+    {"item": "Hunter 50-60", "value": "Felwood (Thick Leather), Eastern Plaguelands bats (Rugged Leather), Devilsaurs, solo Dire Maul East. Untested on Forever.", "conf": "community", "src": "https://www.warcrafttavern.com/forever/guides/dire-maul-east/"},
+    {"item": "Mage 14-31", "value": "wand-pull 4-8 mobs and AoE them; Nightbane camp at 29-31. Improved Blizzard's slow was cut to 40% to curb Frost AoE farming.", "conf": "beta", "src": "https://conquestcapped.com/guides/wow-forever/wow-forever-solo-farming/"},
+    {"item": "Druid gatherer", "value": "Herbalism (plus Skinning) from instant Travel Form, Prowl to reach nodes; Witherbark 45 g/h in the beta. Herbs by level: Gromsblood in Felwood (48+), Ghost Mushroom in the Hinterlands (49+), Dreamfoil in Azshara (54+), Mountain Silversage in Winterspring (56+), Black Lotus in Silithus (60).", "conf": "beta", "src": "https://www.warcrafttavern.com/wow-classic/guides/gold/"},
+    {"item": "Rogue", "value": "Pick Pocket while leveling (50-100c each in low dungeons); Blackrock Depths 30-50 g/h at 60; charge about half a green's value per lockbox", "conf": "community", "src": "https://www.warcrafttavern.com/wow-classic/guides/saving-and-making-gold-for-your-mount/"}
+  ],
+  "unknown": [
+    "Ore and herbs per node, and the total from one multi-hit node.",
+    "The 8-hour and 24-hour deposit multipliers, and whether the 1s minimum survives launch.",
+    "Forever's profession tier costs and class training totals by level.",
+    "Crate drop rates above level 30, and Favor values for Artisan and Elite crates.",
+    "Kills and nodes per hour while questing versus farming.",
+    "Whether the level 55-60 farms survive Forever's AoE changes and unpublished instance limits."
+  ],
+  "excluded": "Gold-seller and SEO sites (wowforever.games, mmoprovider, vhpg, coachcarry, mmoexp, epiccarry, bytetavern, wowgold.hk, mmojugg). Reddit, wowwiki-archive, Icy Veins and bootybaybroker couldn't be fetched."
+}

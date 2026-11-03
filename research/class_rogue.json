@@ -1,0 +1,1071 @@
+{
+ "class": "Rogue",
+ "checked": "2026-11-01",
+ "summary": "Forever's Rogue is still the stealth, control and single-target melee class, but Blizzard rebuilt all three trees: Hack and Slash replaces the weapon specializations (one-handed axes are now usable), Mutilate (21-point) and Venom (31-point) make Assassination a poison/dagger spec, and Sap no longer breaks Stealth. Level Combat (every guide's smoothest route, any weapon type), finish into the 18/33/0 Combat build at 60, and pick Assassination 38/11/2 only if you have two good daggers. Pick it if you want the best solo safety on a PvP realm; skip it if you want AoE farming or a tank/heal role.",
+ "ratings": {
+  "leveling": "B",
+  "solo_safety_pvp_realm": "A",
+  "raid_dps_or_role": "A",
+  "gold_farming": "B",
+  "group_demand": "B",
+  "notes": "Derived judgment from the sources, not a published tier list. Leveling B: Combat is called the smoothest route, but there is no self-heal and Blade Flurry is the only cleave. Safety A: Stealth, Vanish (breaks snares), Sprint, Evasion, and Sap no longer breaks Stealth. Raid A: Blizzard's role summary is high single-target melee damage, and Expose Armor (~5 Sunders) no longer blocks Sunder Armor, but there is no raid buff and no AoE. Gold B: Pick Pocket, Lockpicking and Skinning/Leatherworking, but no AoE farming. Group demand B: damage only, with Kick, Sap and Blind utility; RankedBoost's opinion list ranks Rogue last.",
+  "src": [
+   "https://news.blizzard.com/en-gb/article/24310968",
+   "https://www.warcrafttavern.com/forever/guides/rogue-leveling/",
+   "https://www.method.gg/wow-forever/wow-forever-rogue-leveling-guide-and-talents",
+   "https://conquestcapped.com/guides/wow-forever/wow-forever-rogue-leveling/",
+   "https://lfcarry.com/guides/wow-forever-rogue-pve",
+   "https://rankedboost.com/world-of-warcraft/forever/tier-list/classes/"
+  ]
+ },
+ "alliance_races": [
+  {
+   "race": "Human",
+   "verdict": "best",
+   "why": "Best all-round Alliance Rogue for a PvP realm. Will to Survive breaks stuns, Perception finds enemy Rogues and Druids, and Ruthless adds +1% crit to everything. Warcraft Tavern's Assassination guide ranks Human first for PvE, and LFCarry and Warcraft Tavern rank it first for PvP. Ignore guides that still say +2% crit: that was cut to 1% on Oct 26.",
+   "racials": [
+    "Ruthless: +1% critical strike chance with all spells and attacks (was 2% before Oct 26)",
+    "The Human Spirit: Spirit +10% (was 5% before Oct 26)",
+    "Perception: dramatically increases stealth detection for 20 sec, 3 min cooldown",
+    "Will to Survive: instantly removes all Stun effects, 3 min cooldown"
+   ],
+   "start_zone": "Elwynn Forest (Northshire)",
+   "src": [
+    "wago.tools DB2 1.60.1.70707 + client DBCache.bin 2026-11-01",
+    "https://us.forums.blizzard.com/en/wow/t/wow-forever-beta-development-notes-%E2%80%93-updated-october-26/2360696/7",
+    "https://www.warcrafttavern.com/forever/news/changes-to-racial-abilities-in-wow-forever-ahead-of-name-reservations/",
+    "https://www.warcrafttavern.com/forever/guides/assassination-rogue/",
+    "https://www.warcrafttavern.com/forever/guides/rogue/",
+    "https://lfcarry.com/guides/wow-forever-rogue-pvp",
+    "https://www.warcrafttavern.com/forever/guides/races/"
+   ],
+   "conf": "game"
+  },
+  {
+   "race": "Gnome",
+   "verdict": "good",
+   "why": "The strongest anti-snare racial for PvP: Escape Artist plus a 3 sec immunity, then Vanish. Eureka! is an 8 sec burst window, and Expansive Mind adds +5% max Energy. Method picks Gnome or Night Elf as the best Alliance options, and LFCarry rates it S tier for PvP.",
+   "racials": [
+    "Escape Artist: escape any movement-impairing effect and gain immunity to them for 3 sec, 2 min cooldown",
+    "Eureka! (Rogue version): for 8 sec, non-periodic damaging abilities cost 10% less Energy and deal 10% more damage, 2 min cooldown",
+    "Expansive Mind: maximum Energy +5% for Rogues",
+    "Engineering Specialization: engineering devices fail or backfire 20% less often"
+   ],
+   "start_zone": "Dun Morogh (shared with Dwarves; no separate Gnome start zone)",
+   "src": [
+    "wago.tools DB2 1.60.1.70707 + client DBCache.bin 2026-11-01",
+    "https://www.method.gg/wow-forever/wow-forever-rogue-leveling-guide-and-talents",
+    "https://lfcarry.com/guides/wow-forever-rogue-pvp",
+    "https://www.warcrafttavern.com/forever/guides/rogue/",
+    "https://www.warcrafttavern.com/forever/guides/races/"
+   ],
+   "conf": "game"
+  },
+  {
+   "race": "Night Elf",
+   "verdict": "good",
+   "why": "The best Alliance burst racial for PvE: Elune's Light gives +10% crit for 15 sec. Quickness makes Night Elf Rogues detect as 1 level higher in Stealth, and Shadowmeld adds an extra vanish. Method lists it as a top Alliance pick, and Warcraft Tavern calls it the best for short PvE fights and second overall.",
+   "racials": [
+    "Elune's Light: +10% critical strike chance with all spells and attacks for 15 sec, 3 min cooldown",
+    "Quickness: +1% dodge, +2% movement speed; Night Elf Rogues and Druids are harder to detect in Stealth as if 1 level higher",
+    "Shadowmeld: stealth while still, 10 sec cooldown (2 min if used in combat)",
+    "Wisp Spirit: +75% movement speed as a wisp after death"
+   ],
+   "start_zone": "Teldrassil (Shadowglen)",
+   "src": [
+    "wago.tools DB2 1.60.1.70707 + client DBCache.bin 2026-11-01",
+    "https://www.method.gg/wow-forever/wow-forever-rogue-leveling-guide-and-talents",
+    "https://www.warcrafttavern.com/forever/guides/rogue/",
+    "https://www.warcrafttavern.com/forever/guides/combat-rogue/",
+    "https://www.warcrafttavern.com/forever/guides/races/"
+   ],
+   "conf": "game"
+  },
+  {
+   "race": "Dwarf",
+   "verdict": "ok",
+   "why": "Stoneform hard-counters enemy Rogue poisons and bleeds, and Artisan's Precision adds +1% hit. It has no damage cooldown, and Warcraft Tavern calls it situational: a PvP pick against Rogues and Druids.",
+   "racials": [
+    "Stoneform: removes and grants immunity to Bleed, Poison and Disease, and -10% Physical damage taken for 8 sec, 3 min cooldown",
+    "Artisan's Precision: +1% hit chance with spells and attacks (added Oct 26; Earth Fury removed)",
+    "Big Game Hunter: +5% damage versus Beasts",
+    "Find Treasure: shows nearby treasure on the minimap"
+   ],
+   "start_zone": "Dun Morogh (Coldridge Valley)",
+   "src": [
+    "wago.tools DB2 1.60.1.70707 + client DBCache.bin 2026-11-01",
+    "https://us.forums.blizzard.com/en/wow/t/wow-forever-beta-development-notes-%E2%80%93-updated-october-26/2360696/7",
+    "https://www.warcrafttavern.com/forever/news/changes-to-racial-abilities-in-wow-forever-ahead-of-name-reservations/",
+    "https://www.warcrafttavern.com/forever/guides/rogue/",
+    "https://www.warcrafttavern.com/forever/guides/races/"
+   ],
+   "conf": "game"
+  },
+  {
+   "race": "High Order Skyborne",
+   "verdict": "ok",
+   "why": "Playable with the Heroic pack. Wind Blessed (+2% haste) is the only combat passive, Read Leyline helps downtime while leveling, and Walk on Air is a glide. Warcraft Tavern's class guide calls it weak for Rogues (its Assassination guide says 'decent but contextual'), and ExitLag says most guides rank Dwarf and Skyborne last. Choose it for looks, not power.",
+   "racials": [
+    "Wind Blessed: +2% spell, melee and ranged haste (was 3% before Oct 26)",
+    "Read Leyline: 2 sec cast, 2 min cooldown, +50% health and mana regeneration for 15 sec; used at a Ley Line it grants Attuned (bonus 100%; 1 hour per the Oct 26 dev notes, but the client tooltip says 15 min); not usable while Innervate is active",
+    "Elemental Insight: +5% damage versus Elementals",
+    "Walk on Air: glide downward for 10 sec while steering, 1.5 min cooldown"
+   ],
+   "start_zone": "Zephras Isle (Skyborne starting zone, levels 1-12)",
+   "src": [
+    "wago.tools DB2 1.60.1.70707 + client DBCache.bin 2026-11-01",
+    "https://us.forums.blizzard.com/en/wow/t/wow-forever-beta-development-notes-%E2%80%93-updated-october-26/2360696/7",
+    "https://www.warcrafttavern.com/forever/news/changes-to-racial-abilities-in-wow-forever-ahead-of-name-reservations/",
+    "https://www.warcrafttavern.com/forever/guides/rogue/",
+    "https://www.warcrafttavern.com/forever/guides/assassination-rogue/",
+    "https://www.warcrafttavern.com/forever/guides/zephras-isle-walkthrough/",
+    "https://www.exitlag.com/blog/wow-forever-rogue"
+   ],
+   "conf": "game"
+  }
+ ],
+ "leveling": {
+  "spec": "Combat (10-42), then Assassination support points (43-60), ending at the Combat 18/33/0 build",
+  "why": "Every guide that names a leveling spec picks Combat. Warcraft Tavern says it balances survivability and damage, with Deflection and Riposte for chaining mobs. Method's general build goes deep Combat to Blade Flurry, and conquestcapped (Oct 24) has Combat at 10-30, then Combat with Assassination talents to 60. On talentsforever, Combat is the most-used level-30 build (10.5%, vs 2.8% Assassination and 1.1% Subtlety). Hack and Slash covers every weapon type, so you never respec when a different weapon drops. Assassination is weak before Mutilate (level 30) and comes together at 60 (conquestcapped, Warcraft Tavern). Alternative: Subtlety with Hemorrhage if you like stealth openers (conquestcapped, Warcraft Tavern). Legacy 'Talented' perk: ranks 1-5 start your talent points at level 9, 8, 7, 6 or 5 instead of 10. You still cap at 51, so the order below simply arrives earlier; with 5/5 you have Blade Flurry at 25 and all 51 points at 55. Method's Combat build puts its first two points in Remorseless Attacks and respecs them into Dual Wield Specialization and Blade Flurry at 30, 'if you have no extra Legacy points'. The order below avoids that respec.",
+  "talent_order": [
+   {
+    "level": 10,
+    "tree": "Combat",
+    "talent": "Improved Sinister Strike",
+    "rank": 1
+   },
+   {
+    "level": 11,
+    "tree": "Combat",
+    "talent": "Improved Sinister Strike",
+    "rank": 2
+   },
+   {
+    "level": 12,
+    "tree": "Combat",
+    "talent": "Improved Eviscerate",
+    "rank": 1
+   },
+   {
+    "level": 13,
+    "tree": "Combat",
+    "talent": "Improved Eviscerate",
+    "rank": 2
+   },
+   {
+    "level": 14,
+    "tree": "Combat",
+    "talent": "Improved Eviscerate",
+    "rank": 3
+   },
+   {
+    "level": 15,
+    "tree": "Combat",
+    "talent": "Deflection",
+    "rank": 1
+   },
+   {
+    "level": 16,
+    "tree": "Combat",
+    "talent": "Deflection",
+    "rank": 2
+   },
+   {
+    "level": 17,
+    "tree": "Combat",
+    "talent": "Deflection",
+    "rank": 3
+   },
+   {
+    "level": 18,
+    "tree": "Combat",
+    "talent": "Precision",
+    "rank": 1
+   },
+   {
+    "level": 19,
+    "tree": "Combat",
+    "talent": "Precision",
+    "rank": 2
+   },
+   {
+    "level": 20,
+    "tree": "Combat",
+    "talent": "Precision",
+    "rank": 3
+   },
+   {
+    "level": 21,
+    "tree": "Combat",
+    "talent": "Riposte",
+    "rank": 1
+   },
+   {
+    "level": 22,
+    "tree": "Combat",
+    "talent": "Endurance",
+    "rank": 1
+   },
+   {
+    "level": 23,
+    "tree": "Combat",
+    "talent": "Endurance",
+    "rank": 2
+   },
+   {
+    "level": 24,
+    "tree": "Combat",
+    "talent": "Improved Sprint",
+    "rank": 1
+   },
+   {
+    "level": 25,
+    "tree": "Combat",
+    "talent": "Flawless Execution",
+    "rank": 1
+   },
+   {
+    "level": 26,
+    "tree": "Combat",
+    "talent": "Dual Wield Specialization",
+    "rank": 1
+   },
+   {
+    "level": 27,
+    "tree": "Combat",
+    "talent": "Dual Wield Specialization",
+    "rank": 2
+   },
+   {
+    "level": 28,
+    "tree": "Combat",
+    "talent": "Dual Wield Specialization",
+    "rank": 3
+   },
+   {
+    "level": 29,
+    "tree": "Combat",
+    "talent": "Dual Wield Specialization",
+    "rank": 4
+   },
+   {
+    "level": 30,
+    "tree": "Combat",
+    "talent": "Blade Flurry",
+    "rank": 1
+   },
+   {
+    "level": 31,
+    "tree": "Combat",
+    "talent": "Dual Wield Specialization",
+    "rank": 5
+   },
+   {
+    "level": 32,
+    "tree": "Combat",
+    "talent": "Hack and Slash",
+    "rank": 1
+   },
+   {
+    "level": 33,
+    "tree": "Combat",
+    "talent": "Hack and Slash",
+    "rank": 2
+   },
+   {
+    "level": 34,
+    "tree": "Combat",
+    "talent": "Hack and Slash",
+    "rank": 3
+   },
+   {
+    "level": 35,
+    "tree": "Combat",
+    "talent": "Hack and Slash",
+    "rank": 4
+   },
+   {
+    "level": 36,
+    "tree": "Combat",
+    "talent": "Hack and Slash",
+    "rank": 5
+   },
+   {
+    "level": 37,
+    "tree": "Combat",
+    "talent": "Weapon Expertise",
+    "rank": 1
+   },
+   {
+    "level": 38,
+    "tree": "Combat",
+    "talent": "Weapon Expertise",
+    "rank": 2
+   },
+   {
+    "level": 39,
+    "tree": "Combat",
+    "talent": "Aggression",
+    "rank": 1
+   },
+   {
+    "level": 40,
+    "tree": "Combat",
+    "talent": "Adrenaline Rush",
+    "rank": 1
+   },
+   {
+    "level": 41,
+    "tree": "Combat",
+    "talent": "Aggression",
+    "rank": 2
+   },
+   {
+    "level": 42,
+    "tree": "Combat",
+    "talent": "Aggression",
+    "rank": 3
+   },
+   {
+    "level": 43,
+    "tree": "Assassination",
+    "talent": "Malice",
+    "rank": 1
+   },
+   {
+    "level": 44,
+    "tree": "Assassination",
+    "talent": "Malice",
+    "rank": 2
+   },
+   {
+    "level": 45,
+    "tree": "Assassination",
+    "talent": "Malice",
+    "rank": 3
+   },
+   {
+    "level": 46,
+    "tree": "Assassination",
+    "talent": "Malice",
+    "rank": 4
+   },
+   {
+    "level": 47,
+    "tree": "Assassination",
+    "talent": "Malice",
+    "rank": 5
+   },
+   {
+    "level": 48,
+    "tree": "Assassination",
+    "talent": "Ruthlessness",
+    "rank": 1
+   },
+   {
+    "level": 49,
+    "tree": "Assassination",
+    "talent": "Ruthlessness",
+    "rank": 2
+   },
+   {
+    "level": 50,
+    "tree": "Assassination",
+    "talent": "Ruthlessness",
+    "rank": 3
+   },
+   {
+    "level": 51,
+    "tree": "Assassination",
+    "talent": "Improved Slice and Dice",
+    "rank": 1
+   },
+   {
+    "level": 52,
+    "tree": "Assassination",
+    "talent": "Improved Slice and Dice",
+    "rank": 2
+   },
+   {
+    "level": 53,
+    "tree": "Assassination",
+    "talent": "Improved Slice and Dice",
+    "rank": 3
+   },
+   {
+    "level": 54,
+    "tree": "Assassination",
+    "talent": "Relentless Strikes",
+    "rank": 1
+   },
+   {
+    "level": 55,
+    "tree": "Assassination",
+    "talent": "Lethality",
+    "rank": 1
+   },
+   {
+    "level": 56,
+    "tree": "Assassination",
+    "talent": "Lethality",
+    "rank": 2
+   },
+   {
+    "level": 57,
+    "tree": "Assassination",
+    "talent": "Lethality",
+    "rank": 3
+   },
+   {
+    "level": 58,
+    "tree": "Assassination",
+    "talent": "Lethality",
+    "rank": 4
+   },
+   {
+    "level": 59,
+    "tree": "Assassination",
+    "talent": "Lethality",
+    "rank": 5
+   },
+   {
+    "level": 60,
+    "tree": "Assassination",
+    "talent": "Cold Blood",
+    "rank": 1
+   }
+  ],
+  "respec_points": [
+   {
+    "level": 40,
+    "to": "Dual Specialization: keep Combat as spec 1; start spec 2 as the PvP Subtlety/Assassination build (16/12/23 at 60)",
+    "why": "Dual Specialization unlocks at 40 for 10 gold at a class trainer. On a PvP realm, a Preparation + Premeditation + Cold Blood spec for world PvP is worth having. Each spec has its own respec fee, which drops back toward 1 gold over time."
+   },
+   {
+    "level": 60,
+    "to": "Raid: Combat 18/33/0 (move Riposte 1/1 into Improved Sprint 2/2), or Assassination 38/11/2 if you have two good daggers",
+    "why": "The leveling order ends one point away from talentsforever's popular 18/33/0 Combat build. LFCarry (Oct 25) calls Combat the raid default and Assassination the dagger alternative. On talentsforever, Assassination 38/11/2 is the most-used level-60 build. Nobody could test level 60 in beta (cap 30), so recheck after launch."
+   }
+  ],
+  "weapons": [
+   "Any one-hand weapon works for Combat: Hack and Slash gives Axe/Sword a 5% extra-attack chance, Dagger/Fist +5% crit, and Mace 15% armor ignore (game tooltip, max rank).",
+   "Put the highest top-end damage weapon in the main hand. A fast off-hand applies more poison (conquestcapped).",
+   "Ambush and Backstab need a dagger in the main hand (Ambush tooltip; Method). Keep a dagger if you open with Ambush. conquestcapped suggests a swap macro.",
+   "Named leveling weapons: Cruel Barb (Edwin VanCleef, The Deadmines, by roll; Method, conquestcapped); Ruby-Adorned Blade (class quest chain around 30, Scarlet Monastery; Method, conquestcapped); Thief's Blade, Buzz Saw, Shadowfang, Assassin's Blade, Torturing Poker (Warcraft Tavern); Meteor Shard and Toxic Revenger (Warcraft Tavern Assassination). The level-10 class quest also gives an early weapon (Method; not named).",
+   "Daggers, Axes and Thrown come by default. Train Swords, Maces and Fist Weapons at weapon masters as soon as a better weapon of that type drops (Warcraft Tavern, conquestcapped)."
+  ],
+  "src": [
+   "https://talentsforever.com/rogue/leveling",
+   "https://talentsforever.com/rogue/builds",
+   "https://www.method.gg/wow-forever/wow-forever-rogue-leveling-guide-and-talents",
+   "https://conquestcapped.com/guides/wow-forever/wow-forever-rogue-leveling/",
+   "https://www.warcrafttavern.com/forever/guides/rogue-leveling/",
+   "https://www.warcrafttavern.com/forever/guides/combat-rogue/",
+   "https://warcraft.wiki.gg/wiki/Patch_1.60.1",
+   "wago.tools DB2 1.60.1.70707 + client DBCache.bin 2026-11-01"
+  ],
+  "conf": "derived"
+ },
+ "key_abilities": [
+  {
+   "level": 1,
+   "name": "Sinister Strike",
+   "spellId": 1752,
+   "why": "Main Combat builder. Bind it and train every rank (6, 14, 22, 30, 38, 46, 54)."
+  },
+  {
+   "level": 1,
+   "name": "Eviscerate",
+   "spellId": 2098,
+   "why": "Main finisher. Train every rank; Improved Eviscerate and Flawless Execution make it cheaper and stronger."
+  },
+  {
+   "level": 1,
+   "name": "Stealth",
+   "spellId": 1784,
+   "why": "Bind it. Use it to reach dangerous mobs and to cross contested zones. Early on, walking up to most mobs is faster (Warcraft Tavern)."
+  },
+  {
+   "level": 4,
+   "name": "Backstab",
+   "spellId": 53,
+   "why": "Dagger builder from behind (needs a dagger in the main hand). Skip ranks if you level with swords, axes or maces."
+  },
+  {
+   "level": 4,
+   "name": "Pick Pocket",
+   "spellId": 921,
+   "why": "Free coin and items from humanoids. The poisons quest requires pickpocketing a key."
+  },
+  {
+   "level": 6,
+   "name": "Gouge",
+   "spellId": 1776,
+   "why": "Interrupt or a breather (bandage, reposition). Damage breaks it, so stop auto-attack (see macro)."
+  },
+  {
+   "level": 8,
+   "name": "Evasion",
+   "spellId": 5277,
+   "why": "Your main survival button when you pull two mobs. Pair it with Blade Flurry from 30."
+  },
+  {
+   "level": 10,
+   "name": "Slice and Dice",
+   "spellId": 5171,
+   "why": "Keep it up on anything that lives more than a few seconds. Apply it with 1-2 combo points while leveling (conquestcapped)."
+  },
+  {
+   "level": 10,
+   "name": "Sap",
+   "spellId": 6770,
+   "why": "Out-of-combat humanoid CC that no longer breaks Stealth. Sap a PvP-flagged player and you get flagged too."
+  },
+  {
+   "level": 10,
+   "name": "Sprint",
+   "spellId": 2983,
+   "why": "Escape and travel. Endurance cuts its cooldown, and Improved Sprint removes snares."
+  },
+  {
+   "level": 12,
+   "name": "Kick",
+   "spellId": 1766,
+   "why": "Interrupt casters, especially healers in PvP."
+  },
+  {
+   "level": 14,
+   "name": "Expose Armor",
+   "spellId": 8647,
+   "why": "Use it in groups and raids (about 5 Sunder Armors' worth, and no longer blocks Sunder). Low priority while soloing (Method)."
+  },
+  {
+   "level": 14,
+   "name": "Garrote",
+   "spellId": 703,
+   "why": "Subtlety/Assassination opener. Combat levelers can skip its ranks."
+  },
+  {
+   "level": 16,
+   "name": "Feint",
+   "spellId": 1966,
+   "why": "Threat drop, doubled in Forever. For groups and raids."
+  },
+  {
+   "level": 18,
+   "name": "Ambush",
+   "spellId": 8676,
+   "why": "Dagger opener from Stealth (dagger in the main hand, behind the target). Method rates it above a Garrote or Backstab opener."
+  },
+  {
+   "level": 20,
+   "name": "Poisons",
+   "spellId": 2842,
+   "why": "Poison crafting skill from the class quest chain. Use Instant Poison while leveling."
+  },
+  {
+   "level": 20,
+   "name": "Rupture",
+   "spellId": 1943,
+   "why": "Boss and long fights only; rarely worth using at low levels (wow.gg). Core for Subtlety/Thousand Cuts."
+  },
+  {
+   "level": 22,
+   "name": "Vanish",
+   "spellId": 1856,
+   "why": "Escape: improved stealth that also breaks movement-impairing effects (client tooltip). Bind it. Warcraft Tavern says get it (22) before the poison quest."
+  },
+  {
+   "level": 22,
+   "name": "Distract",
+   "spellId": 1725,
+   "why": "Reduces enemies' stealth detection for 10 sec, but enemy players learn a Rogue is nearby."
+  },
+  {
+   "level": 26,
+   "name": "Cheap Shot",
+   "spellId": 1833,
+   "why": "4 sec stun opener, 2 combo points. The standard non-dagger opener from 26 (conquestcapped)."
+  },
+  {
+   "level": 30,
+   "name": "Kidney Shot",
+   "spellId": 408,
+   "why": "Stun finisher for PvP and dangerous casters. Bind it."
+  },
+  {
+   "level": 34,
+   "name": "Blind",
+   "spellId": 2094,
+   "why": "Emergency CC (needs Blinding Powder). Dirty Tricks halves its Energy cost."
+  },
+  {
+   "level": 40,
+   "name": "Safe Fall",
+   "spellId": 1860,
+   "why": "Passive; reduces falling damage."
+  },
+  {
+   "level": 16,
+   "name": "Pick Lock",
+   "spellId": 1804,
+   "why": "Lockpicking. Skill it up early: the poison quest needs at least 80 (Warcraft Tavern), and it opens lockboxes for every alt."
+  }
+ ],
+ "skip_training": [
+  "Expose Armor ranks while soloing: use it only when the target lives its full duration (Method). Pick it back up for groups and raids.",
+  "Rupture ranks while leveling Combat: rarely worth it at low levels (wow.gg Subtlety guide). Train it for bosses near 60.",
+  "Garrote and Ambush ranks if you level Combat with swords, axes or maces: Ambush needs a dagger in the main hand, and Garrote is the Subtlety opener (conquestcapped).",
+  "Mind-numbing, Wound and Crippling Poison ranks for PvE leveling: Instant Poison only; Deadly Poison just for long fights (Method, conquestcapped). Learn them for PvP.",
+  "Feint ranks while soloing (derived: solo mobs have no threat problem). Train it before dungeons and raids."
+ ],
+ "rotation": {
+  "leveling": [
+   "Apply Instant Poison to both weapons (from 20, after the poison quest).",
+   "Open: Cheap Shot from Stealth (26+); with a main-hand dagger, Ambush (18+); otherwise just Sinister Strike.",
+   "Slice and Dice at 1-2 combo points early in the fight.",
+   "Riposte every time it lights up after a parry (talent at 21).",
+   "Build with Sinister Strike and finish with Eviscerate at 3-5 combo points or when the mob is low.",
+   "Two mobs: Blade Flurry (30+) with Evasion; Gouge to bandage or reposition; Kick casters.",
+   "Don't sit at full Energy, and don't switch targets while building combo points."
+  ],
+  "aoe": [
+   "Blade Flurry is the Rogue's only AoE: +20% attack speed and one extra nearby target for 15 sec, 2 min cooldown.",
+   "From 40, stack it with Adrenaline Rush (+100% Energy regeneration for 15 sec, 5 min cooldown).",
+   "Evasion for survival. Otherwise fight one mob at a time; there is no AoE farming."
+  ],
+  "raid": [
+   "Combat: keep Slice and Dice up; Sinister Strike builder (Backstab on the dagger variant).",
+   "Use Blade Flurry and Adrenaline Rush together on cooldown.",
+   "Expose Armor in long fights if the raid wants it (no longer blocks Sunder Armor); spend spare combo points on Eviscerate.",
+   "Feint to drop threat; Kick interrupts; Gouge, Blind and Kidney Shot for control.",
+   "Assassination variant: Mutilate builder (Sinister Strike at 4 combo points), keep Slice and Dice, Expose Armor and Venom up, refresh them before they expire, Eviscerate or Kidney Shot with spare points, Vanish + Ambush for burst."
+  ]
+ },
+ "pet_or_form_notes": [
+  "No pet and no forms. Stealth is the 'form': Camouflage (Subtlety) cuts its speed penalty and cooldown, and Master of Deception and Night Elf Quickness make you harder to detect.",
+  "Energy regenerates continuously at about 10 per second with no 2-second tick (talentsforever, from the Energy tooltip and Blizzard's Class Highlights video). Don't sit at full Energy.",
+  "Poisons now scale with Attack Power, can crit, and stack with Sharpening Stones, Weightstones and Windfury Totem (Blizzard, Warcraft Tavern)."
+ ],
+ "stat_priority": {
+  "leveling": "Weapon damage first (the biggest leveling upgrade), then Agility > Strength/Attack Power > Stamina. Hit matters (Precision gives +3%), and Critical Strike gains weight after 30. Some Spirit helps regeneration; Intellect does nothing. (Warcraft Tavern: early Agi > AP > Str > Sta > Armor, 30+ Crit > Agi > AP > Str. wow.gg: Weapon Damage > Hit > Agi > Crit > Str > Sta.)",
+  "raid": "Not final: nobody could test level 60 in beta. Current guidance is Agility > Hit and Crit > Attack Power/Strength (LFCarry). Attack Power and Crit also feed poisons, which can now crit. Haste is strong but rare on items.",
+  "src": [
+   "https://www.warcrafttavern.com/forever/guides/rogue-leveling/",
+   "https://conquestcapped.com/guides/wow-forever/wow-forever-rogue-leveling/",
+   "https://wow.gg/guides/wow-forever-subtlety-rogue-beta",
+   "https://lfcarry.com/guides/wow-forever-rogue-pve",
+   "https://www.warcrafttavern.com/forever/guides/combat-rogue/",
+   "https://www.warcrafttavern.com/forever/guides/assassination-rogue/",
+   "https://www.warcrafttavern.com/forever/guides/rogue/"
+  ]
+ },
+ "raid_build_60": {
+  "spec": "Combat (swords, axes, maces, fists or daggers via Hack and Slash)",
+  "role": "dps",
+  "points": "18/33/0",
+  "key_talents": [
+   "Hack and Slash",
+   "Blade Flurry",
+   "Adrenaline Rush",
+   "Weapon Expertise",
+   "Aggression",
+   "Dual Wield Specialization",
+   "Flawless Execution",
+   "Precision",
+   "Improved Eviscerate",
+   "Malice",
+   "Lethality",
+   "Relentless Strikes",
+   "Improved Slice and Dice",
+   "Ruthlessness",
+   "Cold Blood"
+  ],
+  "allocation": {
+   "Assassination": {
+    "Malice": 5,
+    "Ruthlessness": 3,
+    "Improved Slice and Dice": 3,
+    "Relentless Strikes": 1,
+    "Lethality": 5,
+    "Cold Blood": 1
+   },
+   "Combat": {
+    "Improved Eviscerate": 3,
+    "Improved Sinister Strike": 2,
+    "Deflection": 3,
+    "Precision": 3,
+    "Endurance": 2,
+    "Improved Sprint": 2,
+    "Flawless Execution": 1,
+    "Dual Wield Specialization": 5,
+    "Blade Flurry": 1,
+    "Hack and Slash": 5,
+    "Weapon Expertise": 2,
+    "Aggression": 3,
+    "Adrenaline Rush": 1
+   }
+  },
+  "why": "LFCarry (Oct 25) calls Combat the raid default. It works with whatever one-hand weapon drops, it's the tree you leveled, and it ends one point away from talentsforever's popular 18/33/0 'Deflection build' (allocation above). With daggers, swap Deflection 3/3 for Puncturing Wounds 3/3, talentsforever's 'Puncturing Wounds build'. Untested at 60.",
+  "src": [
+   "https://talentsforever.com/rogue/builds",
+   "https://talentsforever.com/export/rogue.json",
+   "https://lfcarry.com/guides/wow-forever-rogue-pve",
+   "https://www.warcrafttavern.com/forever/guides/combat-rogue/",
+   "https://conquestcapped.com/guides/wow-forever/wow-forever-rogue-leveling/"
+  ],
+  "conf": "community"
+ },
+ "other_builds_60": [
+  {
+   "name": "Assassination: Mutilate / Venom (two daggers)",
+   "points": "38/11/2",
+   "key_talents": [
+    "Mutilate",
+    "Venom",
+    "Seal Fate",
+    "Vile Poisons",
+    "Improved Poisons",
+    "Cold Blood",
+    "Vigor",
+    "Lethality",
+    "Malice",
+    "Puncturing Wounds",
+    "Opportunity"
+   ],
+   "allocation": {
+    "Assassination": {
+     "Malice": 5,
+     "Ruthlessness": 3,
+     "Murder": 1,
+     "Improved Slice and Dice": 3,
+     "Relentless Strikes": 1,
+     "Lethality": 5,
+     "Vile Poisons": 5,
+     "Cold Blood": 1,
+     "Improved Poisons": 5,
+     "Vigor": 2,
+     "Mutilate": 1,
+     "Seal Fate": 5,
+     "Venom": 1
+    },
+    "Combat": {
+     "Improved Eviscerate": 3,
+     "Lightning Reflexes": 2,
+     "Puncturing Wounds": 3,
+     "Precision": 3
+    },
+    "Subtlety": {
+     "Opportunity": 2
+    }
+   },
+   "why": "The most-used level-60 build on talentsforever (tagged PvE and PvP). conquestcapped and Warcraft Tavern say Assassination 'comes together' at 60 with Mutilate and Seal Fate. Mutilate costs 60 Energy and needs daggers; Venom is a 25-Energy finisher (+30% poison damage, +10% poison application). Warcraft Tavern's version takes Murder 2/2 (swap it for Vigor if you won't fight Humanoids or Giants).",
+   "src": [
+    "https://talentsforever.com/rogue/builds",
+    "https://talentsforever.com/export/rogue.json",
+    "https://conquestcapped.com/guides/wow-forever/wow-forever-rogue-leveling/",
+    "https://www.warcrafttavern.com/forever/guides/assassination-rogue/",
+    "https://news.blizzard.com/en-gb/article/24310968"
+   ],
+   "conf": "community"
+  },
+  {
+   "name": "PvP: Subtlety / Assassination (Preparation + Premeditation + Cold Blood)",
+   "points": "16/12/23",
+   "key_talents": [
+    "Preparation",
+    "Premeditation",
+    "Cold Blood",
+    "Dirty Deeds",
+    "Improved Sprint",
+    "Heightened Senses",
+    "Dirty Tricks",
+    "Initiative",
+    "Improved Ambush",
+    "Master of Deception",
+    "Improved Gouge",
+    "Puncturing Wounds"
+   ],
+   "allocation": {
+    "Assassination": {
+     "Improved Gouge": 3,
+     "Malice": 5,
+     "Murder": 2,
+     "Relentless Strikes": 1,
+     "Lethality": 4,
+     "Cold Blood": 1
+    },
+    "Combat": {
+     "Improved Eviscerate": 3,
+     "Improved Sinister Strike": 2,
+     "Puncturing Wounds": 3,
+     "Precision": 2,
+     "Improved Sprint": 2
+    },
+    "Subtlety": {
+     "Camouflage": 3,
+     "Master of Deception": 3,
+     "Opportunity": 2,
+     "Dirty Tricks": 2,
+     "Improved Ambush": 3,
+     "Initiative": 2,
+     "Heightened Senses": 2,
+     "Premeditation": 1,
+     "Serrated Blades": 2,
+     "Dirty Deeds": 2,
+     "Preparation": 1
+    }
+   },
+   "why": "The PvP-tagged build on talentsforever (16/12/23). It gives two of every cooldown with Preparation, 2 free combo points with Premeditation, and a guaranteed crit with Cold Blood. Improved Sprint removes snares, Dirty Deeds lets you Garrote from the front, and Heightened Senses cuts the chance to be hit by spells and ranged attacks. LFCarry's PvP guide is Subtlety-based too.",
+   "src": [
+    "https://talentsforever.com/rogue/builds",
+    "https://talentsforever.com/export/rogue.json",
+    "https://lfcarry.com/guides/wow-forever-rogue-pvp"
+   ],
+   "conf": "community"
+  },
+  {
+   "name": "Subtlety: Ambush / Thousand Cuts (daggers)",
+   "points": "0/20/31",
+   "key_talents": [
+    "Thousand Cuts",
+    "Cutthroat",
+    "Hemorrhage",
+    "Preparation",
+    "Premeditation",
+    "Initiative",
+    "Improved Ambush",
+    "Serrated Blades",
+    "Puncturing Wounds"
+   ],
+   "allocation": {
+    "Combat": {
+     "Improved Eviscerate": 3,
+     "Improved Sinister Strike": 2,
+     "Puncturing Wounds": 3,
+     "Precision": 3,
+     "Endurance": 2,
+     "Improved Sprint": 2,
+     "Flawless Execution": 1,
+     "Dual Wield Specialization": 4
+    },
+    "Subtlety": {
+     "Camouflage": 5,
+     "Opportunity": 2,
+     "Improved Ambush": 3,
+     "Elusiveness": 2,
+     "Initiative": 3,
+     "Ghostly Strike": 1,
+     "Serrated Blades": 3,
+     "Premeditation": 1,
+     "Hemorrhage": 1,
+     "Preparation": 1,
+     "Dirty Deeds": 2,
+     "Master of Deception": 1,
+     "Cutthroat": 5,
+     "Thousand Cuts": 1
+    }
+   },
+   "why": "Derived. The Subtlety part is talentsforever's most common Subtlety leveling order to 39, plus Thousand Cuts at 40; the 20 Combat points are dagger support (Puncturing Wounds, Precision, Endurance, Improved Sprint). LFCarry says Subtlety is not for raids, so treat this as a PvP or solo-farming spec. Untested.",
+   "src": [
+    "https://talentsforever.com/rogue/leveling",
+    "https://lfcarry.com/guides/wow-forever-rogue-pve",
+    "https://www.warcrafttavern.com/forever/guides/rogue-leveling/"
+   ],
+   "conf": "derived"
+  }
+ ],
+ "professions": {
+  "leveling": "Skinning + Leatherworking: cheap Agility leather gear and gold. The Leatherworking Camp Tent gives 5% rested XP (Method). Also First Aid, Cooking (buff food gives an XP buff, per Warcraft Tavern; Method says it gives access to Camping) and Fishing.",
+  "at_60": "Engineering for a PvP realm (grenades and nets decide world PvP, per LFCarry; Warcraft Tavern: useful in PvP), paired with Mining or Skinning. Or keep Leatherworking/Skinning, or switch to Alchemy for gold.",
+  "why": "Rogues wear leather, so Leatherworking gear fits from day one, and Skinning funds it. Each profession also grants a Legacy point at 150, 225 and 300 skill (game data, conquestcapped).",
+  "src": [
+   "https://www.method.gg/wow-forever/wow-forever-rogue-leveling-guide-and-talents",
+   "https://www.warcrafttavern.com/forever/guides/rogue-leveling/",
+   "https://www.warcrafttavern.com/forever/guides/rogue/",
+   "https://conquestcapped.com/guides/wow-forever/wow-forever-rogue-leveling/",
+   "https://lfcarry.com/guides/wow-forever-rogue-pvp",
+   "wago.tools DB2 1.60.1.70707 + client DBCache.bin 2026-11-01"
+  ]
+ },
+ "consumables_60": [
+  "Instant Poison VI (trained at 60) for most fights; Deadly Poison V (60) for long fights",
+  "Crippling Poison II (50), Wound Poison IV (56) and Mind-numbing Poison III (52) for PvP",
+  "Thistle Tea (recipe from the poison quest): large instant Energy restore, long cooldown",
+  "Sharpening Stones or Weightstones: they now stack with poisons",
+  "Agility and Strength elixirs; Warcraft Tavern names Elixir of Agility, Elixir of Strength, Elixir of Ferocity, Elixir of the Grizzly and Distilled Firewater",
+  "Healing Potions for emergencies; Nature or Holy Protection Potions for specific fights (Warcraft Tavern)",
+  "Buff food: stay Well Fed"
+ ],
+ "pre_raid_targets": [],
+ "macros": [
+  {
+   "name": "Opener",
+   "body": "#showtooltip\n/cast [stealth] Cheap Shot; Sinister Strike",
+   "why": "One button: Cheap Shot from Stealth (26+), otherwise Sinister Strike. Use Ambush instead of Cheap Shot with a main-hand dagger. Standard Classic conditional syntax; one action per press."
+  },
+  {
+   "name": "Mouseover Sap",
+   "body": "#showtooltip Sap\n/cast [@mouseover,harm,nodead][] Sap",
+   "why": "Sap the mob or player under your cursor without changing target. Sap no longer breaks Stealth."
+  },
+  {
+   "name": "Mouseover Kick",
+   "body": "#showtooltip Kick\n/cast [@mouseover,harm,nodead][] Kick",
+   "why": "Interrupt a second caster or a healer without dropping your target."
+  },
+  {
+   "name": "Gouge stop",
+   "body": "#showtooltip Gouge\n/cast Gouge\n/stopattack",
+   "why": "Stops your auto-attack so it doesn't break your own Gouge before you bandage or reposition."
+  },
+  {
+   "name": "Poison main hand",
+   "body": "#showtooltip Instant Poison\n/use Instant Poison\n/use 16",
+   "why": "Applies Instant Poison to the main-hand slot (16). Copy it with /use 17 for the off-hand, and edit the name (e.g. Instant Poison II) as you train new ranks."
+  },
+  {
+   "name": "Dagger opener swap",
+   "body": "#showtooltip Ambush\n/equipslot 16 <your dagger name>\n/cast [stealth] Ambush",
+   "why": "Template from conquestcapped's 'keep a dagger for Ambush and swap with a macro' tip. Replace the placeholder with your dagger's exact name, and use a second macro to swap your sword or axe back."
+  }
+ ],
+ "pvp_realm_survival": [
+  "Travel contested zones in Stealth. Vanish breaks snares and roots, and Improved Sprint (Combat) removes them when you Sprint.",
+  "Human: pop Perception when a Rogue or Druid is hunting you, and Will to Survive to break a stun into Vanish or Kidney Shot. Gnome: Escape Artist breaks roots (LFCarry).",
+  "Sap no longer breaks Stealth, so you can Sap one player or mob and walk past. Sap on a PvP-flagged player flags you.",
+  "Distract makes enemies worse at spotting Stealth for 10 sec but tells players a Rogue is nearby; don't use it if you want to stay hidden.",
+  "Sap into Vanish is a strong world-PvP escape or reset. Sap the healer, stay hidden, then open on your target with Cheap Shot (LFCarry).",
+  "Engineering grenades and nets are decisive in world PvP (LFCarry).",
+  "Stealth detection depends on level difference: players and mobs at or below your level are easiest to slip past (wow.gg).",
+  "Keep Crippling Poison on the off-hand when questing in contested zones, so runners can't escape and gankers can't chase."
+ ],
+ "forever_changes": [
+  {
+   "change": "Mutilate is a new Assassination 21-point talent: both weapons at 75% plus a bonus, +20% against poisoned targets, 2 combo points, 60 Energy, daggers. Ranks 2-4 train at 40, 50 and 60.",
+   "date": "2026-10-07",
+   "src": "https://news.blizzard.com/en-gb/article/24310968",
+   "conf": "blizzard"
+  },
+  {
+   "change": "Venom is the new Assassination 31-point capstone: a 25-Energy finisher giving +30% poison damage and +10% poison application chance for 9-21 sec.",
+   "date": "2026-10-07",
+   "src": "https://news.blizzard.com/en-gb/article/24310968",
+   "conf": "blizzard"
+  },
+  {
+   "change": "Hack and Slash (Combat, row 5, 5 ranks) replaces Dagger, Sword, Mace and Fist Weapon Specialization. At 5/5: Axe/Sword 5% extra-attack chance, Dagger/Fist +5% crit, Mace ignores 15% armor.",
+   "date": "2026-10-07",
+   "src": "https://news.blizzard.com/en-gb/article/24310968",
+   "conf": "blizzard"
+  },
+  {
+   "change": "Rogues can equip one-handed axes.",
+   "date": "2026-10-07",
+   "src": "https://news.blizzard.com/en-gb/article/24310968",
+   "conf": "blizzard"
+  },
+  {
+   "change": "Sap no longer breaks Stealth (baseline). Dirty Tricks (formerly Improved Sap) now halves Sap and Blind Energy costs.",
+   "date": "2026-10-07",
+   "src": "https://news.blizzard.com/en-gb/article/24310968",
+   "conf": "blizzard"
+  },
+  {
+   "change": "Poisons: more charges, applied alongside Weightstones and Sharpening Stones; they scale with Attack Power and can critically strike.",
+   "date": "2026-10-07",
+   "src": "https://news.blizzard.com/en-gb/article/24310968 ; https://www.warcrafttavern.com/forever/guides/poisons/",
+   "conf": "blizzard"
+  },
+  {
+   "change": "Expose Armor reduces armor by roughly five Sunder Armors and no longer blocks Sunder Armor. Feint's threat reduction is doubled. Distract also lowers enemies' stealth detection for 10 sec.",
+   "date": "2026-10-07",
+   "src": "https://news.blizzard.com/en-gb/article/24310968",
+   "conf": "blizzard"
+  },
+  {
+   "change": "Talent moves: Cold Blood is now the 16-point gold medal (also affects Mutilate). Premeditation moved to 16-point (20 sec). Flawless Execution is a new Combat 16-point (-10 Eviscerate Energy). Thousand Cuts is the new Subtlety 31-point. Vigor is now a 2-point row 5 talent. Seal Fate no longer requires Cold Blood.",
+   "date": "2026-10-07",
+   "src": "https://news.blizzard.com/en-gb/article/24310968",
+   "conf": "blizzard"
+  },
+  {
+   "change": "Removed talents: Dagger/Mace/Sword/Fist Weapon Specialization, Improved Backstab (now Puncturing Wounds, which also buffs Mutilate), Sleight of Hand, Deadliness and Improved Sap.",
+   "date": "2026-10-07",
+   "src": "https://news.blizzard.com/en-gb/article/24310968 ; https://talentsforever.com/export/rogue.json",
+   "conf": "blizzard"
+  },
+  {
+   "change": "Sap now flags the Rogue for PvP when used on a PvP-flagged target.",
+   "date": "2026-09-24",
+   "src": "https://us.forums.blizzard.com/en/wow/t/wow-forever-beta-development-notes-%E2%80%93-updated-october-26/2360696",
+   "conf": "blizzard"
+  },
+  {
+   "change": "Setup only adds combo points if your current target is the one that dodged or resisted.",
+   "date": "2026-10-01",
+   "src": "https://us.forums.blizzard.com/en/wow/t/wow-forever-beta-development-notes-%E2%80%93-updated-october-26/2360696",
+   "conf": "blizzard"
+  },
+  {
+   "change": "Poisons no longer proc from attacks made against you. Sap no longer procs weapon effects. The spec-swap full-Energy exploit is fixed. Cold Blood is now consumed correctly by a Mutilate crit.",
+   "date": "2026-10-16",
+   "src": "https://us.forums.blizzard.com/en/wow/t/wow-forever-beta-development-notes-%E2%80%93-updated-october-26/2360696 ; https://wow.gg/guides/wow-forever-beta-tuning-15-10-26",
+   "conf": "blizzard"
+  },
+  {
+   "change": "Racials: Human Ruthless 2% -> 1% crit and The Human Spirit 5% -> 10% Spirit. Dwarf Earth Fury removed and Artisan's Precision (+1% hit) added. Skyborne Wind Blessed 3% -> 2% haste and Read Leyline 100% -> 50% regeneration (100% while Attuned).",
+   "date": "2026-10-26",
+   "src": "https://us.forums.blizzard.com/en/wow/t/wow-forever-beta-development-notes-%E2%80%93-updated-october-26/2360696/7 ; https://www.warcrafttavern.com/forever/news/changes-to-racial-abilities-in-wow-forever-ahead-of-name-reservations/",
+   "conf": "blizzard"
+  },
+  {
+   "change": "Energy regenerates continuously at about 10 per second, with no tick.",
+   "date": "2026-10-30",
+   "src": "https://talentsforever.com/export/rogue.json",
+   "conf": "community"
+  },
+  {
+   "change": "Legacy perk 'Talented' (Adventure tree, 5 ranks) starts talent points at level 9 (rank 1) down to level 5 (rank 5). The total stays capped at 51.",
+   "date": "2026-11-01",
+   "src": "wago.tools DB2 1.60.1.70707 + client DBCache.bin 2026-11-01 ; https://talentsforever.com/export/rogue.json",
+   "conf": "game"
+  },
+  {
+   "change": "Dual Specialization unlocks at 40 for 10 gold at class trainers. Each spec has its own respec fee, which drops over time to 1 gold.",
+   "date": "2026-11-01",
+   "src": "https://warcraft.wiki.gg/wiki/Patch_1.60.1",
+   "conf": "community"
+  }
+ ],
+ "mistakes_to_avoid": [
+  "Don't follow old Classic builds or videos that use Dagger/Sword/Mace/Fist Specialization, Improved Backstab, Deadliness, Sleight of Hand or Improved Sap: those talents don't exist in Forever.",
+  "Don't trust 'Human = +2% crit' (still in Warcraft Tavern's Combat guide): Ruthless is 1% since Oct 26.",
+  "Don't copy beta-era Subtlety ranks such as 'Camouflage 3/3, Opportunity 2/5, Setup 2/3' (wow.gg, Oct 7): Camouflage is now 5 ranks and Opportunity 2.",
+  "Don't plan Mutilate without two daggers (Blizzard: 'uses both hands with daggers'). Ambush and Backstab also need a dagger in the main hand.",
+  "Don't buy and train every poison while leveling: Instant Poison only, Deadly Poison for long fights (Method, conquestcapped).",
+  "Don't open the Klaven's Tower chest unprepared: it applies the Touch of Zanzil debuff (7 real-time days, worse Stealth). Carry Anti-Venom, have a Shaman or Druid remove it, or finish the Touch of Zanzil follow-up (Warcraft Tavern).",
+  "Don't start the poison quest with low Lockpicking: you need at least 80. Train Pick Lock early and skill it on boxes. Warcraft Tavern also recommends waiting for Vanish and Distract at 22.",
+  "Don't switch targets while building combo points: they stay on the old target and can't be moved.",
+  "Don't Distract near enemy players unless you're baiting: it tells them a Rogue is nearby.",
+  "Don't respec back and forth: each spec has its own fee. The order in this file needs no respec until 60; with the Talented Legacy perk, the same points just come earlier."
+ ],
+ "role_in_account": "Lockpicking opens lockboxes and locked chests for every alt, Pick Pocket brings in coin, and Thistle Tea and Blinding Powder are Rogue-only. Skinning and Leatherworking feed the account's leather gear and camp tent. Leveling a Rogue to 25, 45 and 60 for the first time each grants 1 Legacy point to the account-wide pool (16-point cap). On a PvP realm, a stealthed Rogue can scout, run quest items through contested areas, and peel gankers off your other characters. No tank, heal or raid buff role.",
+ "open_questions": [
+  "Validation source: every talent name, row, column, rank cap and prerequisite here was validated against the Forever talent data (talentsforever.com export: beta client 70630 + Oct 28/30 hotfixes). It was also cross-checked against a live client's client Trait tables (wago.tools DB2 1.60.1.70707 + DBCache.bin, saved 2026-11-01). All three Rogue trees match exactly.",
+  "Nobody could test level 60 in beta (cap 30), so the raid and level-60 builds are theory. Guides conflict: LFCarry (Oct 25) says Combat is the raid default; conquestcapped and Warcraft Tavern say Assassination comes together at 60; talentsforever's most-used 60 build is Assassination 38/11/2. Recheck with logs after Dec 9.",
+  "Coup de Grace (spell 1310709: Eviscerate +2% per Deadly Poison application on the target, level 30) exists in the DB2 on the Assassination skill line, but it isn't in the current tree or the talentsforever spellbook. It was probably cut during beta. Verify in game.",
+  "Poison quest level: Warcraft Tavern says the chain starts at 20 (it recommends 22 and requires 80 Lockpicking); warcraft.wiki.gg lists Klaven's Tower as a level-24 quest. Exact NPC coordinates were not on any page read.",
+  "Mutilate's dagger requirement comes from Blizzard's deep dive. The client tooltip only says 'attacks with both weapons'.",
+  "Max-rank talent text comes from the reference file, but per-rank values for multi-rank talents are not published, so the app should show max-rank text only.",
+  "The DB2 contains Occult Poison I/II, Numbing, Atrophic and Sebacious Poison, which look like Season of Discovery leftovers. Warcraft Tavern says Forever adds no new poison types, and Zockify called them rumored. Unconfirmed.",
+  "The DB2 also lists level-1 Season of Discovery rune spells (Between the Eyes, Blade Dance, Poisoned Knife, Quick Draw, Redirect, Saber Slash, Shadowstrike, Shiv, Shuriken Toss). No Forever source mentions them, so they're left out.",
+  "No source has a Forever pre-raid list for Rogue, and dungeon loot and new dungeons changed, so the pre-raid gear list is left empty. The level-10 class quest weapon is not named in any guide read.",
+  "Unreachable sources: Mobalytics (403, both the main and DonTheCrown guides), Zockify (403), Icy Veins (403) and old.reddit.com (fetch blocked) were not surveyed. timesaver.gg only has a profession-leveling service page, and Playfulls' Oct 30 datamine has no Rogue changes.",
+  "Race ranking conflicts between guides: Method (Oct 9) says Gnome or Night Elf; Warcraft Tavern Assassination says Human first, Night Elf second; LFCarry PvP says Human and Gnome S, Night Elf A. This file picks Human for the PvP realm.",
+  "Dual-spec price (10 gold at 40) and the respec fee decay come from warcraft.wiki.gg and Blizzard's beta notes. Check launch prices.",
+  "The continuous 10 Energy per second regeneration comes from talentsforever (Energy tooltip + Blizzard's Class Highlights video); I didn't find it in Blizzard's written notes.",
+  "Talented cap: we read TraitCurrency 3820 SourcedMax=51 as a hard cap (the same field caps Legacy points at 16), so Talented moves points earlier instead of adding any. Method, conquestcapped and WT call them 'extra' points, which was true at the beta's level-30 cap. Verify at launch: count talent points at 55-60 on a character with Talented.",
+  "Skyborne Attuned duration: the Oct 26 dev notes say 1 hour, but the client tooltip says 15 min. Which is live?"
+ ]
+}

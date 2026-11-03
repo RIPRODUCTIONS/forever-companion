@@ -1,0 +1,5323 @@
+{
+ "file": "route_alliance.json",
+ "agent": "route",
+ "checked": "2026-11-01",
+ "client_build": "1.60.1.70707",
+ "for": "An Alliance player on the PvP ruleset in an Olympus guild, playing 6+ hours a day and racing to 60 from launch (2026-11-04 15:00 PST). With the Heroic pack or higher, Skyborne (High Order Skyborne) is open too.",
+ "summary": "Fastest sourced Alliance path: the free TUGs Guidelime guide (updated 2026-11-01, written on the beta) for 1-35, with its dungeon stops Hall of Thanes 15-16, Deadmines 20-22, Stockade 25-26 and Excavation Site: Wetlands 32-33. Enter each dungeon once, with every quest collected: Blizzard cut the dungeon-quest bonus by 50% on Oct 1, raised dungeon kill XP about 20% on Oct 8, and Aggrend said dungeons should level about as fast as optimal questing. Above 30 no one could test anything (beta cap 30). TUGs and RestedXP both fall back to Classic routes there, so 35-60 here is derived: Riverglades (hub exploration levels 36-44, Alliance flight path Farholde Keep) as the Forever core, the TUGs Classic zones as backup, and Mount Hyjal (Group Finder 55-60) at the end. On a PvP ruleset, treat Ruins of Lordaeron (deep in Horde Tirisfal) as optional, and expect Riverglades and Mount Hyjal to be the most contested zones, because both factions have flight paths in them.",
+ "how_to_read": {
+  "conf_values": "game = client DB2 build 1.60.1.70707 (wago.tools); blizzard = official; community = guide or tester; unverified = one weak source or a pre-launch number above level 30; derived = assembled here from the sources listed in src",
+  "date": "date the source was published or updated; null = the page shows no date (all pages read 2026-11-01)",
+  "levels": "The Group Finder minimum and suggested maximum levels come from the client's Group Finder table. They are the in-game listing band, not a 'recommended' range. Guide ranges sit beside them as levels_guides.",
+  "tiers": {
+   "1-35": "community: beta-tested (beta cap was 30 from Oct 1); TUGs 1-35 files contain Forever-only quest IDs",
+   "35-60": "derived or unverified: the beta never opened 31-60 (Warcraft Tavern); TUGs 36-60 files contain zero Forever-range quest IDs (Classic fallback), and RestedXP also falls back to Classic routes above 35"
+  },
+  "tier_src": [
+   "https://www.warcrafttavern.com/forever/guides/beta/",
+   "https://www.curseforge.com/wow/addons/guidelime_tugs",
+   "https://kami-labs.fr/en/wow-forever/mise-a-jour-restedxp-wow-forever/"
+  ],
+  "track": "main = the recommended path. backup = TUGs Classic zones to use if Riverglades is overcrowded or runs dry (36-44). option = optional dungeon or alternative zone. Brackets overlap where TUGs itself overlaps (32-33, 40-44)."
+ },
+ "route_summary": [
+  {
+   "levels": "1-12",
+   "plan": "Race start (see Starting zones & crowding). Skyborne: Zephras Isle 1-12, then skyship to Dalaran and portal to Stormwind.",
+   "conf": "community",
+   "src": [
+    "https://www.curseforge.com/wow/addons/guidelime_tugs",
+    "https://www.warcrafttavern.com/forever/guides/how-to-get-to-ironforge-from-the-zephras-isle/"
+   ],
+   "date": "2026-11-01"
+  },
+  {
+   "levels": "9-20",
+   "plan": "Dun Morogh + Loch Modan, Darkshore (via the new Stormwind-Auberdine boat), Westfall, Hall of Thanes at 15-16, Loch Modan, Darkshore.",
+   "conf": "community",
+   "src": [
+    "https://www.curseforge.com/wow/addons/guidelime_tugs"
+   ],
+   "date": "2026-11-01"
+  },
+  {
+   "levels": "20-35",
+   "plan": "Deadmines 20-22 (Ruins of Lordaeron optional), Redridge, Ashenvale, Duskwood, Stockade 25-26, Redridge, Ashenvale, Wetlands/Arathi, Duskwood, Wetlands/Hillsbrad, Excavation Site 32-33, Stranglethorn, Ashenvale/Azshara/Feralas flight paths.",
+   "conf": "community",
+   "src": [
+    "https://www.curseforge.com/wow/addons/guidelime_tugs",
+    "https://kami-labs.fr/en/wow-forever/guide-donjons-restedxp-wow-forever/"
+   ],
+   "date": "2026-11-01"
+  },
+  {
+   "levels": "35-45",
+   "plan": "Riverglades core (derived, untested), with TUGs Classic zones (Arathi, Dustwallow, Stranglethorn, Badlands/Uldaman) as backup or overflow.",
+   "conf": "derived",
+   "src": [
+    "https://wago.tools/db2/GroupFinderActivity?build=1.60.1.70707",
+    "https://wago.tools/db2/AreaTable?build=1.60.1.70707",
+    "https://wago.tools/db2/TaxiPath?build=1.60.1.70707",
+    "https://www.warcrafttavern.com/forever/news/all-new-zones-areas-in-wow-forever-revealed-at-blizzcon/",
+    "https://lfcarry.com/guides/wow-forever-leveling",
+    "https://boostroom.com/blog/wow-forever-leveling-guide-best-route-from-level-1-to-60",
+    "https://www.curseforge.com/wow/addons/guidelime_tugs"
+   ],
+   "date": "2026-11-01"
+  },
+  {
+   "levels": "44-55",
+   "plan": "TUGs Classic spine: Feralas, Tanaris/Hinterlands, Searing Gorge, Un'Goro, Felwood/Winterspring (pick up the Everlook flight path, which is the only flight into Hyjal).",
+   "conf": "derived",
+   "src": [
+    "https://www.curseforge.com/wow/addons/guidelime_tugs",
+    "https://wago.tools/db2/TaxiPath?build=1.60.1.70707"
+   ],
+   "date": "2026-11-01"
+  },
+  {
+   "levels": "55-60",
+   "plan": "Burning Steppes/WPL/EPL (TUGs) or Mount Hyjal (Forever endgame leveling zone, Group Finder 55-60).",
+   "conf": "derived",
+   "src": [
+    "https://www.curseforge.com/wow/addons/guidelime_tugs",
+    "https://wago.tools/db2/GroupFinderActivity?build=1.60.1.70707",
+    "https://www.warcrafttavern.com/forever/news/all-new-zones-areas-in-wow-forever-revealed-at-blizzcon/"
+   ],
+   "date": "2026-11-01"
+  }
+ ],
+ "guides_compared": [
+  {
+   "name": "TUGs Leveling Guidelime Guide (Forever file)",
+   "url": "https://www.curseforge.com/wow/addons/guidelime_tugs",
+   "date": "2026-11-01",
+   "read": "yes: downloaded GuideLime_TUGs_Forever.zip (CurseForge file 9390514, v1.23, game version 1.60.1) through the CurseForge API and parsed all 43 Alliance files",
+   "strengths": [
+    "free, volunteer author, updated 3 days before launch",
+    "step-by-step Alliance 1-60 for every start zone, including Skyborne (1-6, 6-12)",
+    "Forever-aware 1-35: new Stormwind-Auberdine boat, Hall of Thanes, Ruins of Lordaeron, Excavation Site, new quest IDs",
+    "gives quest IDs, NPC IDs and coordinates the app can link"
+   ],
+   "weaknesses": [
+    "36-60 is the Classic route: zero Forever-range quest IDs, no Riverglades or Mount Hyjal",
+    "Blackfathom Deeps and Excavation Site steps are placeholders ('This will be added later')",
+    "34-35 Ashenvale has #N/A gaps; no file covers 35-36 or 53-55",
+    "needs the Guidelime engine addon (CurseForge 327139)"
+   ],
+   "conf": "community"
+  },
+  {
+   "name": "RestedXP Forever (Speedrun + Dungeon Leveling guides)",
+   "url": "https://kami-labs.fr/en/wow-forever/mise-a-jour-restedxp-wow-forever/",
+   "date": "2026-10-18",
+   "read": "via Kami Labs notes (2026-10-09 and 2026-10-18); RestedXP's own pages were not read",
+   "strengths": [
+    "1-35 Speedrun routes done for both factions on Oct 9 (125 new quests: 62 Alliance)",
+    "a separate dungeon route for 1-30: Hall of Thanes, Ruins of Lordaeron, Deadmines, Stockade, Excavation Site",
+    "Skyborne route: Zephras Isle 1-14, then Westfall"
+   ],
+   "weaknesses": [
+    "paid past 20 ($30 a faction, $45 both)",
+    "Forever 35-60 routes only after launch; Classic routes fill the gap",
+    "Kami Labs is a RestedXP affiliate"
+   ],
+   "conf": "community",
+   "src": [
+    "https://kami-labs.fr/en/wow-forever/mise-a-jour-restedxp-wow-forever/",
+    "https://kami-labs.fr/en/wow-forever/guide-donjons-restedxp-wow-forever/",
+    "https://kami-labs.fr/en/wow-forever/addons-leveling-wow-forever/"
+   ]
+  },
+  {
+   "name": "Warcraft Tavern (Forever guides)",
+   "url": "https://www.warcrafttavern.com/forever/guides/type/leveling/",
+   "date": null,
+   "read": "yes: experience guide, beta guide, dungeon list, Hall of Thanes / Excavation Site / City of Dalaran quest guides, Ruins of Lordaeron guide, Zephras exit guide, BlizzCon zones news (2026-09-13), dungeon-XP news (2026-10-08)",
+   "strengths": [
+    "best single source on XP mechanics (rested, camps, food, grouping)",
+    "full Forever dungeon list with levels and quest guides that include quest IDs and NPC coordinates"
+   ],
+   "weaknesses": [
+    "no Alliance zone route: the leveling index is class guides only",
+    "most guide pages show no date"
+   ],
+   "conf": "community"
+  },
+  {
+   "name": "Method (method.gg/wow-forever)",
+   "url": "https://www.method.gg/wow-forever/dungeons/excavation-site-wetlands",
+   "date": "2026-10-15",
+   "read": "yes: Hall of Thanes and Excavation Site dungeon guides (updated 2026-10-15). The Mage leveling guide was seen only in search.",
+   "strengths": [
+    "dungeon loot tables with item IDs, quest XP values, entrance and access notes"
+   ],
+   "weaknesses": [
+    "no general leveling route",
+    "class leveling guide found only for Mage"
+   ],
+   "conf": "community",
+   "src": [
+    "https://www.method.gg/wow-forever/dungeons/excavation-site-wetlands",
+    "https://www.method.gg/wow-forever/dungeons/hall-of-thanes",
+    "https://www.method.gg/wow-forever/wow-forever-mage-leveling-guide-and-talents"
+   ]
+  },
+  {
+   "name": "LFCarry WoW Forever leveling",
+   "url": "https://lfcarry.com/guides/wow-forever-leveling",
+   "date": "2026-10-25",
+   "read": "yes",
+   "strengths": [
+    "covers 1-60 with the new dungeons placed by level",
+    "notes the new boats and that there's no dungeon finder and no flying"
+   ],
+   "weaknesses": [
+    "sales page for a boosting service",
+    "the 150-hour 1-60 estimate is a Classic analogue, not measured",
+    "no Alliance-specific route and no PvP tips"
+   ],
+   "conf": "community"
+  },
+  {
+   "name": "Boostroom route 1-60",
+   "url": "https://boostroom.com/blog/wow-forever-leveling-guide-best-route-from-level-1-to-60",
+   "date": "2026-09-14",
+   "read": "yes",
+   "strengths": [
+    "brackets for every level band, including the Forever zones (Riverglades 35-50, Mount Hyjal near 60)"
+   ],
+   "weaknesses": [
+    "written before the beta (Sept 14)",
+    "every dungeon level is a pre-release panel estimate",
+    "inconsistent Riverglades quest count",
+    "boosting seller",
+    "no PvP or launch advice"
+   ],
+   "conf": "unverified"
+  },
+  {
+   "name": "mein-mmo Level-Guide (3 pages)",
+   "url": "https://mein-mmo.de/wow-forever-level-guide/",
+   "date": "2026-10-29",
+   "read": "yes: all 3 pages",
+   "strengths": [
+    "recent (Oct 29)",
+    "practical speed tips: rested, sleeping bag, camp tent, buff food, hearth and flight habits",
+    "zone level table for both continents, including Riverglades and Shen'dralas"
+   ],
+   "weaknesses": [
+    "no step route",
+    "its zone ranges are rounded Classic-style bands that differ from the client's Group Finder"
+   ],
+   "conf": "community",
+   "src": [
+    "https://mein-mmo.de/wow-forever-level-guide/",
+    "https://mein-mmo.de/wow-forever-level-guide/2/",
+    "https://mein-mmo.de/wow-forever-level-guide/3/"
+   ]
+  },
+  {
+   "name": "Mobalytics (zone map, community Alliance guide)",
+   "url": "https://mobalytics.gg/wow-forever/guides/zone-map-level-ranges",
+   "date": null,
+   "read": "no: HTTP 403 (blocked), so it was skipped under the source policy. A search listing shows a community 'Alliance leveling guide... fastest way to level alts' updated 2026-10-26, but its content was not read.",
+   "strengths": [],
+   "weaknesses": [
+    "not readable without a bypass, which the policy forbids"
+   ],
+   "conf": "unverified",
+   "src": [
+    "https://mobalytics.gg/wow-forever/guides/zone-map-level-ranges",
+    "https://mobalytics.gg/wow-forever/profile/fierce-shield-0hhlzm/guides/wow-forever-alliance-leveling-guide-the-fastest-way-to-level-alts-and-earn-legacy-points"
+   ]
+  },
+  {
+   "name": "Icy Veins (Forever news and guides)",
+   "url": "https://www.icy-veins.com/wow-forever/news/dungeon-leveling-in-wow-forever-is-getting-a-20-mob-xp-boost/",
+   "date": null,
+   "read": "no: HTTP 403 (blocked), skipped",
+   "strengths": [],
+   "weaknesses": [
+    "not readable"
+   ],
+   "conf": "unverified"
+  },
+  {
+   "name": "Speedrunner posts on Reddit",
+   "url": "https://old.reddit.com/r/classicwow/search?q=forever+leveling+route&restrict_sr=on",
+   "date": null,
+   "read": "no: the fetch was refused for old.reddit.com, and three web searches surfaced no Forever speedrun threads",
+   "strengths": [],
+   "weaknesses": [
+    "no player-timed Forever route found; Kami Labs: 'Nobody has a measured Forever 1 to 60 yet'"
+   ],
+   "conf": "unverified"
+  },
+  {
+   "name": "Zygor / Questie (context)",
+   "url": "https://kami-labs.fr/en/wow-forever/addons-leveling-wow-forever/",
+   "date": "2026-10-11",
+   "read": "via Kami Labs",
+   "strengths": [
+    "Questie is free and gained Forever support in 12.0.1 (2026-09-25)"
+   ],
+   "weaknesses": [
+    "Questie's quest data comes from Classic, so new Forever quests have no markers",
+    "Zygor had no guide during the beta"
+   ],
+   "conf": "community"
+  }
+ ],
+ "start_zones": [
+  {
+   "race": "Human",
+   "classes": [
+    "Hunter",
+    "Mage",
+    "Paladin",
+    "Priest",
+    "Rogue",
+    "Warlock",
+    "Warrior"
+   ],
+   "start": "Northshire Valley (Elwynn Forest)",
+   "hubs": [
+    "Northshire Abbey",
+    "Goldshire (exploration level 5)"
+   ],
+   "group_finder_band": {
+    "group_finder_min": 1,
+    "group_finder_max_suggested": 14,
+    "groupFinderActivityId": 853,
+    "src": "https://wago.tools/db2/GroupFinderActivity?build=1.60.1.70707",
+    "date": "2026-10-30",
+    "conf": "game"
+   },
+   "tugs_path": [
+    "1-6 Northshire",
+    "6-9 Elwynn Forest",
+    "9-11 Dun Morogh&Loch Modan"
+   ],
+   "route_notes": [
+    "The 6-9 Elwynn guide runs to Redridge for the Lakeshire flight path (25.5, 59.4), then takes the Deeprun Tram to Ironforge for that flight path (55.5, 47.8).",
+    "Hearth: Elwynn Forest 43.8, 65.8, later Stormwind 60.5, 75.2. TUGs has you learn Enchanting for one Elwynn quest and drop it after."
+   ],
+   "crowding_at_launch": "very high",
+   "crowding_why": "One of three classic Alliance starts that every non-Skyborne launch player uses. Human Hunter is new in Forever (RestedXP notes). No population numbers are published. Forever has no realms: each ruleset is one world, split into layers that Blizzard says will always exist (Clay Stone, Oct 23). Layer assignment weighs friends and guild, language and PvP balance. Launch week 'with every starting zone full' is the real test (Output Lag, via Kami Labs).",
+   "src": [
+    "https://www.curseforge.com/wow/addons/guidelime_tugs",
+    "https://wago.tools/db2/AreaTable?build=1.60.1.70707",
+    "https://wago.tools/db2/GroupFinderActivity?build=1.60.1.70707",
+    "https://kami-labs.fr/en/wow-forever/mise-a-jour-restedxp-wow-forever/",
+    "https://kami-labs.fr/en/wow-forever/wow-forever-layering-correctifs/",
+    "https://wago.tools/db2/CharBaseInfo?build=1.60.1.70707"
+   ],
+   "date": "2026-11-01",
+   "conf": "derived"
+  },
+  {
+   "race": "Dwarf",
+   "classes": [
+    "Hunter",
+    "Paladin",
+    "Priest",
+    "Rogue",
+    "Shaman",
+    "Warrior"
+   ],
+   "start": "Coldridge Valley (Dun Morogh)",
+   "hubs": [
+    "Anvilmar",
+    "Kharanos (exploration level 5)"
+   ],
+   "group_finder_band": {
+    "group_finder_min": 1,
+    "group_finder_max_suggested": 14,
+    "groupFinderActivityId": 856,
+    "src": "https://wago.tools/db2/GroupFinderActivity?build=1.60.1.70707",
+    "date": "2026-10-30",
+    "conf": "game"
+   },
+   "tugs_path": [
+    "1-6 Coldridge Valley",
+    "6-9 Dun Morogh",
+    "9-11 Dun Morogh&Loch Modan"
+   ],
+   "route_notes": [
+    "Hearth: Dun Morogh 47.4, 52.5, later Loch Modan 35.4, 48.4 (Dwarf), then Stormwind.",
+    "Pick up the Hall of Thanes chain here: Earthseer Farsen (Dun Morogh 64.8, 58.5). A Dark Iron Spy drops the Dark Iron Map (itemId 274268), which starts questId 96391 in TUGs."
+   ],
+   "crowding_at_launch": "very high",
+   "crowding_why": "Dwarves and Gnomes share this start (TUGs has a single 1-6 Coldridge Valley guide for both). Dwarf Shaman is new in Forever. Horde groups also travel through Dun Morogh for the Hall of Thanes (Method). No population numbers are published. Forever has no realms: each ruleset is one world, split into layers that Blizzard says will always exist (Clay Stone, Oct 23). Layer assignment weighs friends and guild, language and PvP balance. Launch week 'with every starting zone full' is the real test (Output Lag, via Kami Labs).",
+   "src": [
+    "https://www.curseforge.com/wow/addons/guidelime_tugs",
+    "https://wago.tools/db2/AreaTable?build=1.60.1.70707",
+    "https://wago.tools/db2/GroupFinderActivity?build=1.60.1.70707",
+    "https://kami-labs.fr/en/wow-forever/mise-a-jour-restedxp-wow-forever/",
+    "https://www.method.gg/wow-forever/dungeons/hall-of-thanes",
+    "https://www.warcrafttavern.com/forever/guides/hall-of-thanes-quests/",
+    "https://kami-labs.fr/en/wow-forever/wow-forever-layering-correctifs/",
+    "https://wago.tools/db2/CharBaseInfo?build=1.60.1.70707"
+   ],
+   "date": "2026-11-01",
+   "conf": "derived"
+  },
+  {
+   "race": "Gnome",
+   "classes": [
+    "Mage",
+    "Priest",
+    "Rogue",
+    "Warlock",
+    "Warrior"
+   ],
+   "start": "Coldridge Valley (Dun Morogh), using the same TUGs guide as Dwarf",
+   "hubs": [
+    "Anvilmar",
+    "Kharanos (exploration level 5)"
+   ],
+   "group_finder_band": {
+    "group_finder_min": 1,
+    "group_finder_max_suggested": 14,
+    "groupFinderActivityId": 856,
+    "src": "https://wago.tools/db2/GroupFinderActivity?build=1.60.1.70707",
+    "date": "2026-10-30",
+    "conf": "game"
+   },
+   "tugs_path": [
+    "1-6 Coldridge Valley",
+    "6-9 Dun Morogh",
+    "9-11 Dun Morogh&Loch Modan"
+   ],
+   "route_notes": [
+    "From 9-11, take the tram to Stormwind, set your hearth there, then take the ship to Darkshore."
+   ],
+   "crowding_at_launch": "very high",
+   "crowding_why": "Shares Coldridge Valley with Dwarves. Gnome Priest is new in Forever. No population numbers are published. Forever has no realms: each ruleset is one world, split into layers that Blizzard says will always exist (Clay Stone, Oct 23). Layer assignment weighs friends and guild, language and PvP balance. Launch week 'with every starting zone full' is the real test (Output Lag, via Kami Labs).",
+   "src": [
+    "https://www.curseforge.com/wow/addons/guidelime_tugs",
+    "https://wago.tools/db2/AreaTable?build=1.60.1.70707",
+    "https://wago.tools/db2/GroupFinderActivity?build=1.60.1.70707",
+    "https://kami-labs.fr/en/wow-forever/mise-a-jour-restedxp-wow-forever/",
+    "https://kami-labs.fr/en/wow-forever/wow-forever-layering-correctifs/",
+    "https://wago.tools/db2/CharBaseInfo?build=1.60.1.70707"
+   ],
+   "date": "2026-11-01",
+   "conf": "derived"
+  },
+  {
+   "race": "Night Elf",
+   "classes": [
+    "Druid",
+    "Hunter",
+    "Priest",
+    "Rogue",
+    "Warrior"
+   ],
+   "start": "Shadowglen (Teldrassil)",
+   "hubs": [
+    "Aldrassil",
+    "Dolanaar (exploration level 5)"
+   ],
+   "group_finder_band": {
+    "group_finder_min": 1,
+    "group_finder_max_suggested": 14,
+    "groupFinderActivityId": 885,
+    "src": "https://wago.tools/db2/GroupFinderActivity?build=1.60.1.70707",
+    "date": "2026-10-30",
+    "conf": "game"
+   },
+   "tugs_path": [
+    "1-6 Shadowglen",
+    "6-11 Teldrassil",
+    "9-11 Dun Morogh&Loch Modan (TUGs calls it mandatory)"
+   ],
+   "route_notes": [
+    "The Darnassus portal goes to Rut'theran (23.4, 55.5). Fly to Auberdine, then take the new boat to Stormwind (dock 30.8, 41 Darkshore). Get the Stormwind (71.3, 72.3) and Ironforge flight paths.",
+    "RestedXP notes that Night Elves detour through Loch Modan between 14 and 16, and that Teldrassil was reworked for every class, with a Darnassus stop at 10 for Priest and Druid."
+   ],
+   "crowding_at_launch": "very high",
+   "crowding_why": "One of three classic Alliance starts that every non-Skyborne launch player uses. No population numbers are published. Forever has no realms: each ruleset is one world, split into layers that Blizzard says will always exist (Clay Stone, Oct 23). Layer assignment weighs friends and guild, language and PvP balance. Launch week 'with every starting zone full' is the real test (Output Lag, via Kami Labs).",
+   "src": [
+    "https://www.curseforge.com/wow/addons/guidelime_tugs",
+    "https://wago.tools/db2/AreaTable?build=1.60.1.70707",
+    "https://wago.tools/db2/GroupFinderActivity?build=1.60.1.70707",
+    "https://kami-labs.fr/en/wow-forever/mise-a-jour-restedxp-wow-forever/",
+    "https://kami-labs.fr/en/wow-forever/wow-forever-layering-correctifs/",
+    "https://wago.tools/db2/CharBaseInfo?build=1.60.1.70707"
+   ],
+   "date": "2026-11-01",
+   "conf": "derived"
+  },
+  {
+   "race": "High Order Skyborne (Alliance Skyborne)",
+   "classes": [
+    "Druid",
+    "Hunter",
+    "Mage",
+    "Rogue",
+    "Warrior"
+   ],
+   "start": "Zephras Isle (its own map, mapId 2991)",
+   "hubs": [
+    "Valanaar (exploration level 10)",
+    "Valanaar Skydocks",
+    "Shen'dar Village (5)",
+    "Falaath Village (6)"
+   ],
+   "group_finder_band": {
+    "group_finder_min": 1,
+    "group_finder_max_suggested": 14,
+    "groupFinderActivityId": 1990,
+    "src": "https://wago.tools/db2/GroupFinderActivity?build=1.60.1.70707",
+    "date": "2026-10-30",
+    "conf": "game"
+   },
+   "levels_guides": {
+    "wiki": "1-12",
+    "warcraft_tavern": "1-12",
+    "restedxp_route": "1-14",
+    "mein_mmo": "1-10"
+   },
+   "tugs_path": [
+    "1-6 Skyborne",
+    "6-12 Skyborne (no next guide set)"
+   ],
+   "exit": [
+    "Valanaar dock: south side of the island, south-east part of the city, next to the Alliance and Kirin Tor banners (Warcraft Tavern; no coordinates given)",
+    "Take the skyship to Dalaran (TUGs: 'Take the \"Zeppelin-Boat\" to Dalaran'). The client has a 'Dalaran Skycuter' map row (mapId 3217).",
+    "In Dalaran, the portal to Stormwind is in the Violet Citadel, on the north side near the dock. You arrive in the Mage Tower. Take the Deeprun Tram to Ironforge."
+   ],
+   "merge": "RestedXP routes Alliance Skyborne through Zephras 1-14, then to Westfall. TUGs sets no next guide, so join the spine at 14-15 Westfall.",
+   "route_notes": [
+    "TUGs: grind to 3 at the start; 'GO OUT OF YOUR WAY' to collect Windstone Clusters; take the Skinning reward. The middle of 6-12 is marked optional if you only want to leave fast.",
+    "Hearths: Zephras Isle 43, 43.2, then 62.2, 72.6.",
+    "Requires the Skyborne Heroic or Epic Pack (wiki)."
+   ],
+   "crowding_at_launch": "lower than the classic starts",
+   "crowding_why": "The zone is pack-gated (Skyborne Heroic or Epic Pack), so only pack owners start here. Both Skyborne factions use the island. No population numbers are published. Forever has no realms: each ruleset is one world, split into layers that Blizzard says will always exist (Clay Stone, Oct 23). Layer assignment weighs friends and guild, language and PvP balance. Launch week 'with every starting zone full' is the real test (Output Lag, via Kami Labs).",
+   "src": [
+    "https://www.curseforge.com/wow/addons/guidelime_tugs",
+    "https://www.warcrafttavern.com/forever/guides/how-to-get-to-ironforge-from-the-zephras-isle/",
+    "https://warcraft.wiki.gg/wiki/World_of_Warcraft:_Forever",
+    "https://warcraft.wiki.gg/wiki/Zephras_Isle",
+    "https://kami-labs.fr/en/wow-forever/mise-a-jour-restedxp-wow-forever/",
+    "https://wago.tools/db2/Map?build=1.60.1.70707",
+    "https://wago.tools/db2/AreaTable?build=1.60.1.70707",
+    "https://wago.tools/db2/GroupFinderActivity?build=1.60.1.70707",
+    "https://kami-labs.fr/en/wow-forever/wow-forever-layering-correctifs/",
+    "https://wago.tools/db2/CharBaseInfo?build=1.60.1.70707"
+   ],
+   "date": "2026-11-01",
+   "conf": "derived"
+  }
+ ],
+ "brackets": [
+  {
+   "level": "1-6",
+   "from": 1,
+   "to": 6,
+   "zone": "Race start zone (Northshire / Coldridge Valley / Shadowglen / Zephras Isle)",
+   "hub": "start hubs: see Starting zones & crowding",
+   "why": "TUGs 1-6 guide for your race. Take the profession-card quest reward it names (Skinning or Mining) and learn it early.",
+   "dungeon": null,
+   "tugs_file": "1-6 <race>.lua",
+   "src": [
+    "https://www.curseforge.com/wow/addons/guidelime_tugs",
+    "https://wago.tools/db2/GroupFinderActivity?build=1.60.1.70707"
+   ],
+   "date": "2026-11-01",
+   "conf": "community",
+   "track": "main"
+  },
+  {
+   "level": "6-12",
+   "from": 6,
+   "to": 12,
+   "zone": "Elwynn Forest / Dun Morogh / Teldrassil / Zephras Isle",
+   "hub": "start hubs: see Starting zones & crowding",
+   "why": "TUGs 6-9 (Human, Dwarf, Gnome), 6-11 (Night Elf) or 6-12 (Skyborne). Ends with Ironforge and Stormwind flight paths (Skyborne: Dalaran, then Stormwind).",
+   "dungeon": null,
+   "flight_paths": [
+    "Lakeshire (Human, in the 6-9 Elwynn guide)",
+    "Ironforge",
+    "Stormwind (Night Elf)"
+   ],
+   "tugs_file": "6-9 / 6-11 / 6-12",
+   "src": [
+    "https://www.curseforge.com/wow/addons/guidelime_tugs",
+    "https://www.warcrafttavern.com/forever/guides/how-to-get-to-ironforge-from-the-zephras-isle/"
+   ],
+   "date": "2026-11-01",
+   "conf": "community",
+   "track": "main"
+  },
+  {
+   "level": "9-11",
+   "from": 9,
+   "to": 11,
+   "zone": "Dun Morogh + Loch Modan",
+   "hub": "Thelsamar",
+   "why": "All non-Skyborne Alliance converge here. Do the Dark Iron Spy chain for the Hall of Thanes (Dark Iron Map, questId 96391). Then tram to Stormwind, hearth there, and ship to Darkshore.",
+   "dungeon": null,
+   "flight_paths": [
+    "Thelsamar, Loch Modan (33.9, 51)"
+   ],
+   "travel": [
+    "Deeprun Tram to Stormwind",
+    "Stormwind Harbor to Auberdine boat (new in Forever)"
+   ],
+   "tugs_file": "9-11 Dun Morogh&Loch Modan.lua",
+   "src": [
+    "https://www.curseforge.com/wow/addons/guidelime_tugs",
+    "https://www.warcrafttavern.com/forever/guides/hall-of-thanes-quests/"
+   ],
+   "date": "2026-11-01",
+   "conf": "community",
+   "track": "main"
+  },
+  {
+   "level": "11-14",
+   "from": 11,
+   "to": 14,
+   "zone": "Darkshore",
+   "hub": "Auberdine",
+   "why": "Darkshore questing. Fill the water tube at the moonwell (37.8, 44). The Rabid Thistle Bears are south of Ameth'Aran.",
+   "dungeon": null,
+   "flight_paths": [
+    "Auberdine (36.3, 45.6) for Human, Dwarf, Gnome"
+   ],
+   "tugs_file": "11-14 Darkshore.lua",
+   "src": [
+    "https://www.curseforge.com/wow/addons/guidelime_tugs"
+   ],
+   "date": "2026-11-01",
+   "conf": "community",
+   "track": "main"
+  },
+  {
+   "level": "14-15",
+   "from": 14,
+   "to": 15,
+   "zone": "Westfall",
+   "hub": "Sentinel Hill",
+   "why": "Westfall quests, then start looking for a Hall of Thanes group and take the tram to Ironforge. Skyborne join the spine here (RestedXP).",
+   "dungeon": null,
+   "flight_paths": [
+    "Stormwind (66.2, 62.4) for Night Elf, Gnome, Dwarf",
+    "Sentinel Hill (56.6, 52.6)"
+   ],
+   "tugs_file": "14-15 Westfall.lua",
+   "src": [
+    "https://www.curseforge.com/wow/addons/guidelime_tugs",
+    "https://kami-labs.fr/en/wow-forever/mise-a-jour-restedxp-wow-forever/"
+   ],
+   "date": "2026-11-01",
+   "conf": "community",
+   "track": "main"
+  },
+  {
+   "level": "15-16",
+   "from": 15,
+   "to": 16,
+   "zone": "Ironforge: Old Ironforge",
+   "hub": "Ironforge",
+   "why": "Hall of Thanes, the first Forever dungeon, with all 5 Alliance quests. TUGs: 'the endboss FEARS at roughly 35%', so kill the adds first and pull the boss into the previous room. A lever beside the last quest opens a straight exit.",
+   "dungeon": "The Hall of Thanes",
+   "tugs_file": "15-16 Halls of Thanes.lua",
+   "src": [
+    "https://www.curseforge.com/wow/addons/guidelime_tugs",
+    "https://www.warcrafttavern.com/forever/guides/hall-of-thanes-quests/",
+    "https://www.method.gg/wow-forever/dungeons/hall-of-thanes",
+    "https://kami-labs.fr/en/wow-forever/guide-donjons-restedxp-wow-forever/"
+   ],
+   "date": "2026-11-01",
+   "conf": "community",
+   "track": "main"
+  },
+  {
+   "level": "16-18",
+   "from": 16,
+   "to": 18,
+   "zone": "Loch Modan",
+   "hub": "Thelsamar",
+   "why": "Loch Modan second pass. Fly to Loch Modan, hearth to Stormwind, then boat to Auberdine.",
+   "dungeon": null,
+   "travel": [
+    "Stormwind to Auberdine boat"
+   ],
+   "tugs_file": "16-18 Loch Modan.lua",
+   "src": [
+    "https://www.curseforge.com/wow/addons/guidelime_tugs"
+   ],
+   "date": "2026-11-01",
+   "conf": "community",
+   "track": "main"
+  },
+  {
+   "level": "18-20",
+   "from": 18,
+   "to": 20,
+   "zone": "Darkshore",
+   "hub": "Auberdine",
+   "why": "Second Darkshore pass. Kill Moonstalkers and Rabid Thistle Bears as you go. TUGs says Forever made the Remtravel escort much easier.",
+   "dungeon": null,
+   "flight_paths": [
+    "Rut'theran Village (58.4, 94 Teldrassil) for Human, Dwarf, Gnome"
+   ],
+   "tugs_file": "18-20 Darkshore.lua",
+   "src": [
+    "https://www.curseforge.com/wow/addons/guidelime_tugs"
+   ],
+   "date": "2026-11-01",
+   "conf": "community",
+   "track": "main"
+  },
+  {
+   "level": "20-22",
+   "from": 20,
+   "to": 22,
+   "zone": "Westfall (Deadmines); optional Tirisfal Glades (Ruins of Lordaeron)",
+   "hub": "Sentinel Hill",
+   "why": "TUGs suggests Ruins of Lordaeron here ('RoL does not need any pre-quests, you get all in the dungeon'), then Deadmines. On a PvP ruleset, RoL means crossing Horde Silverpine and Tirisfal (Warcraft Tavern: 'rather tricky'), so skip it unless your group travels together. Deadmines: take The Defias Brotherhood (166) and Red Silk Bandanas (214) at Sentinel Hill.",
+   "dungeon": "Deadmines",
+   "flight_paths": [
+    "Lakeshire (30.6, 59.4) for Night Elf, Gnome, Dwarf"
+   ],
+   "options": [
+    "Ruins of Lordaeron (Group Finder 15-22), only with a group on PvP"
+   ],
+   "tugs_file": "20-22 Ruins of Lordaeron&Deadmines.lua",
+   "src": [
+    "https://www.curseforge.com/wow/addons/guidelime_tugs",
+    "https://www.warcrafttavern.com/forever/guides/the-ruins-of-lordaeron/",
+    "https://wago.tools/db2/GroupFinderActivity?build=1.60.1.70707"
+   ],
+   "date": "2026-11-01",
+   "conf": "community",
+   "track": "main"
+  },
+  {
+   "level": "22-23",
+   "from": 22,
+   "to": 23,
+   "zone": "Redridge Mountains",
+   "hub": "Lakeshire",
+   "why": "Redridge first pass. Kill Mongrels at 10.8, 63.7. Hearth, then boat to Auberdine.",
+   "dungeon": null,
+   "tugs_file": "22-23 Redridge Mountains.lua",
+   "src": [
+    "https://www.curseforge.com/wow/addons/guidelime_tugs"
+   ],
+   "date": "2026-11-01",
+   "conf": "community",
+   "track": "main"
+  },
+  {
+   "level": "23-24",
+   "from": 23,
+   "to": 24,
+   "zone": "Ashenvale",
+   "hub": "Astranaar",
+   "why": "Ashenvale. Do the escort with a synced group. Skip Ruuzel solo, except as Mage, Warlock or Hunter.",
+   "dungeon": null,
+   "flight_paths": [
+    "Astranaar (34.59, 48.01)"
+   ],
+   "tugs_file": "23-24 Ashenvale.lua",
+   "src": [
+    "https://www.curseforge.com/wow/addons/guidelime_tugs"
+   ],
+   "date": "2026-11-01",
+   "conf": "community",
+   "track": "main"
+  },
+  {
+   "level": "24-25",
+   "from": 24,
+   "to": 25,
+   "zone": "Duskwood",
+   "hub": "Darkshire",
+   "why": "Duskwood. Buy a Bronze Tube (itemId 4371) at 78, 48.3 if it's in stock, for the Look To The Stars chain. Keep your Gooey Spider Legs.",
+   "dungeon": null,
+   "flight_paths": [
+    "Darkshire (77.12, 44.17)"
+   ],
+   "tugs_file": "24-25 Duskwood.lua",
+   "src": [
+    "https://www.curseforge.com/wow/addons/guidelime_tugs"
+   ],
+   "date": "2026-11-01",
+   "conf": "community",
+   "track": "main"
+  },
+  {
+   "level": "25-26",
+   "from": 25,
+   "to": 26,
+   "zone": "Stormwind City",
+   "hub": "Stormwind",
+   "why": "Stockade. Take the 3 Stormwind quests (387, 391, 388), plus Crime And Punishment (377, from Duskwood) and What Comes Around... (386, from Redridge).",
+   "dungeon": "Stormwind Stockade",
+   "options": [
+    "City of Dalaran prep while in Stormwind (not in TUGs): Power Overwhelming (92489) from High Sorcerer Andromath 48.9, 87.7, and A Green Sample (92456) from Shylamiir 31.4, 63.0"
+   ],
+   "tugs_file": "25-26 Stockades.lua",
+   "src": [
+    "https://www.curseforge.com/wow/addons/guidelime_tugs",
+    "https://www.warcrafttavern.com/forever/guides/city-of-dalaran-quests/"
+   ],
+   "date": "2026-11-01",
+   "conf": "community",
+   "track": "main"
+  },
+  {
+   "level": "26-27",
+   "from": 26,
+   "to": 27,
+   "zone": "Redridge Mountains",
+   "hub": "Lakeshire",
+   "why": "Redridge second pass. TUGs skips Wanted: Lieutenant Fangore, Blackrock Bounty and Howling in the Hills when there's no group. Excavation Site prep (not in TUGs; its quests open at 24): pick up Songblade Search (95772) from Dorin Songblade, Lakeshire 25.6, 46.6.",
+   "dungeon": null,
+   "tugs_file": "26-27 Redridge Mountains.lua",
+   "src": [
+    "https://www.curseforge.com/wow/addons/guidelime_tugs",
+    "https://www.warcrafttavern.com/forever/guides/excavation-site-wetlands-quests/"
+   ],
+   "date": "2026-11-01",
+   "conf": "community",
+   "track": "main"
+  },
+  {
+   "level": "27-28",
+   "from": 27,
+   "to": 28,
+   "zone": "Ashenvale + Stonetalon Mountains",
+   "hub": "Astranaar",
+   "why": "Ashenvale, then through the cave to the Stonetalon Peak flight path. TUGs takes Seeking Caitlin (95737) here, the breadcrumb to an Excavation Site quest in Menethil. Branch: BFD now, or fly to Auberdine and boat to Menethil.",
+   "dungeon": null,
+   "flight_paths": [
+    "Stonetalon Peak (36.45, 7.07)"
+   ],
+   "options": [
+    "Blackfathom Deeps (TUGs placeholder)"
+   ],
+   "tugs_file": "27-28 Ashenvale.lua",
+   "src": [
+    "https://www.curseforge.com/wow/addons/guidelime_tugs",
+    "https://www.warcrafttavern.com/forever/guides/excavation-site-wetlands-quests/"
+   ],
+   "date": "2026-11-01",
+   "conf": "community",
+   "track": "main"
+  },
+  {
+   "level": "28-29",
+   "from": 28,
+   "to": 29,
+   "zone": "Ashenvale: Blackfathom Deeps (optional)",
+   "hub": "Astranaar",
+   "why": "Optional. The TUGs BFD steps are still placeholders.",
+   "dungeon": "Blackfathom Deeps (optional)",
+   "tugs_file": "28-29 Blackfathom Depths.lua",
+   "src": [
+    "https://www.curseforge.com/wow/addons/guidelime_tugs"
+   ],
+   "date": "2026-11-01",
+   "conf": "community",
+   "track": "option"
+  },
+  {
+   "level": "29-30",
+   "from": 29,
+   "to": 30,
+   "zone": "Wetlands + Arathi Highlands",
+   "hub": "Menethil Harbor",
+   "why": "Wetlands. TUGs turns in Seeking Caitlin, takes Lost in the Thicket Things (95647) and does Tramping Paws (276), Fire Taboo (277) and Young Crocolisk Skins (484). Add the rest of the Excavation Site set here (not in TUGs): Blisters on the Land (275), then Horrors in the Highland (95646) from Rethiel the Greenwarden 56.3, 40.3, and Highland Hides (98815) from James Halloran 8.6, 55.7. Jump off the bridge to Arathi for the letter and the Refuge Pointe flight path.",
+   "dungeon": null,
+   "flight_paths": [
+    "Menethil Harbor (9.5, 59.7)",
+    "Refuge Pointe (45.7, 46.1)"
+   ],
+   "tugs_file": "29-30 Wetlands.lua",
+   "src": [
+    "https://www.curseforge.com/wow/addons/guidelime_tugs",
+    "https://www.warcrafttavern.com/forever/guides/excavation-site-wetlands-quests/"
+   ],
+   "date": "2026-11-01",
+   "conf": "community",
+   "track": "main"
+  },
+  {
+   "level": "30-31",
+   "from": 30,
+   "to": 31,
+   "zone": "Duskwood + Westfall",
+   "hub": "Darkshire",
+   "why": "Duskwood and Westfall cleanup. Optional elite quests 2746 and 434 with a group (TUGs gives no names).",
+   "dungeon": null,
+   "tugs_file": "30-31 Duskwood.lua",
+   "src": [
+    "https://www.curseforge.com/wow/addons/guidelime_tugs"
+   ],
+   "date": "2026-11-01",
+   "conf": "community",
+   "track": "main"
+  },
+  {
+   "level": "31-32",
+   "from": 31,
+   "to": 32,
+   "zone": "Wetlands + Hillsbrad Foothills",
+   "hub": "Menethil Harbor / Southshore",
+   "why": "Wetlands second pass; your Excavation Site quests should already be in your log (picked up 26-30). Then take the boat to Southshore for its flight path. City of Dalaran option: An Alarming Request (92432) from Emissary Jaques, Southshore 48.3, 60.1.",
+   "dungeon": null,
+   "flight_paths": [
+    "Southshore (49.4, 52.4)"
+   ],
+   "travel": [
+    "Boat to Southshore (TUGs)"
+   ],
+   "tugs_file": "31-32 Wetlands.lua",
+   "src": [
+    "https://www.curseforge.com/wow/addons/guidelime_tugs",
+    "https://www.warcrafttavern.com/forever/guides/excavation-site-wetlands-quests/",
+    "https://www.warcrafttavern.com/forever/guides/city-of-dalaran-quests/"
+   ],
+   "date": "2026-11-01",
+   "conf": "community",
+   "track": "main"
+  },
+  {
+   "level": "32-33",
+   "from": 32,
+   "to": 33,
+   "zone": "Wetlands: Excavation Site",
+   "hub": "Menethil Harbor / Thelsamar",
+   "why": "Excavation Site: Wetlands with every quest. TUGs hasn't written these steps yet (placeholder), so use the quest list in dungeons[].",
+   "dungeon": "Excavation Site: Wetlands",
+   "tugs_file": "32-33 Excavation Site.lua",
+   "src": [
+    "https://www.curseforge.com/wow/addons/guidelime_tugs",
+    "https://www.method.gg/wow-forever/dungeons/excavation-site-wetlands",
+    "https://www.warcrafttavern.com/forever/guides/excavation-site-wetlands-quests/",
+    "https://wago.tools/db2/GroupFinderActivity?build=1.60.1.70707"
+   ],
+   "date": "2026-11-01",
+   "conf": "community",
+   "track": "main"
+  },
+  {
+   "level": "32-34",
+   "from": 32,
+   "to": 34,
+   "zone": "Stranglethorn Vale + The Barrens (Ratchet)",
+   "hub": "Booty Bay",
+   "why": "Starts with a short Duskwood leg: with a group, do the follow-up elite quests 'Morbent Fel' and Mor'Ladim (questIds 55 and 228, paired by TUGs' step order). Turn in A Donation of Silk (7793) in Stormwind if you have 60 silk. Then Stranglethorn's first pass, and the Booty Bay boat to Ratchet for that flight path.",
+   "dungeon": null,
+   "flight_paths": [
+    "Booty Bay (27.4, 77.6)",
+    "Ratchet (63.0, 37.2)"
+   ],
+   "travel": [
+    "Booty Bay to Ratchet boat"
+   ],
+   "tugs_file": "32-33 Stranglethorn Vale.lua",
+   "src": [
+    "https://www.curseforge.com/wow/addons/guidelime_tugs"
+   ],
+   "date": "2026-11-01",
+   "conf": "community",
+   "track": "main"
+  },
+  {
+   "level": "33-34",
+   "from": 33,
+   "to": 34,
+   "zone": "Dun Morogh: Gnomeregan (optional)",
+   "hub": "Ironforge",
+   "why": "Optional Gnomeregan elite quests (TUGs lists 2922-2930). Partly #N/A in TUGs.",
+   "dungeon": "Gnomeregan (optional)",
+   "tugs_file": "33-34 Gnomeregan.lua",
+   "src": [
+    "https://www.curseforge.com/wow/addons/guidelime_tugs"
+   ],
+   "date": "2026-11-01",
+   "conf": "community",
+   "track": "option"
+  },
+  {
+   "level": "34-35",
+   "from": 34,
+   "to": 35,
+   "zone": "Ashenvale / Azshara / Thousand Needles / Feralas",
+   "hub": "Astranaar",
+   "why": "Ashenvale third pass, plus the Azshara and Feralas flight paths. TUGs has #N/A gaps in this file.",
+   "dungeon": null,
+   "flight_paths": [
+    "Talrendis Point, Azshara (11.9, 77.6)",
+    "Thalanaar, Feralas (89.5, 45.9)"
+   ],
+   "options": [
+    "City of Dalaran (Group Finder 28-35): Alliance quests from Stormwind and Southshore, see dungeons[]"
+   ],
+   "tugs_file": "34-35 Ashenvale.lua",
+   "src": [
+    "https://www.curseforge.com/wow/addons/guidelime_tugs",
+    "https://www.warcrafttavern.com/forever/guides/city-of-dalaran-quests/",
+    "https://wago.tools/db2/GroupFinderActivity?build=1.60.1.70707"
+   ],
+   "date": "2026-11-01",
+   "conf": "community",
+   "track": "main"
+  },
+  {
+   "level": "35-37",
+   "from": 35,
+   "to": 37,
+   "zone": "Arathi Highlands",
+   "hub": "Refuge Pointe",
+   "why": "TUGs (Classic fallback): grind to 36 and 3/4 with the Arathi quests, and keep an eye out for the Forsaken Courier. Forever option: The Drowned City (Stranglethorn, 35-40, not yet in client data).",
+   "dungeon": null,
+   "options": [
+    "The Drowned City (unverified)"
+   ],
+   "tugs_file": "36-37Arathi.lua",
+   "src": [
+    "https://www.curseforge.com/wow/addons/guidelime_tugs",
+    "https://warcraft.wiki.gg/wiki/World_of_Warcraft:_Forever",
+    "https://www.warcrafttavern.com/forever/guides/dungeons/"
+   ],
+   "date": "2026-11-01",
+   "conf": "unverified",
+   "track": "backup"
+  },
+  {
+   "level": "36-44",
+   "from": 36,
+   "to": 44,
+   "zone": "Riverglades (new zone)",
+   "hub": "Farholde Keep (Alliance flight path)",
+   "why": "Forever core for 35-45 (derived; nobody could test it). Client: hub exploration levels run 36-44 and the Group Finder band is 33-54. Devs say 150+ quests. Farholde Keep flies only to Lakeshire, Thelsamar, Morgan's Vigil and Powderfuse Port, so get the Lakeshire or Thelsamar flight path first. Contested: Horde hub Rog'mar; Powderfuse Port is a neutral goblin port.",
+   "dungeon": "Krol'dok Stronghold (40-45, unverified)",
+   "flight_paths": [
+    "Farholde Keep, Riverglades",
+    "Powderfuse Port, Riverglades"
+   ],
+   "options": [
+    "If it's overcrowded or camped, use TUGs 38-44 (Dustwallow, Stranglethorn, Badlands/Uldaman)"
+   ],
+   "src": [
+    "https://wago.tools/db2/GroupFinderActivity?build=1.60.1.70707",
+    "https://wago.tools/db2/AreaTable?build=1.60.1.70707",
+    "https://wago.tools/db2/TaxiPath?build=1.60.1.70707",
+    "https://www.warcrafttavern.com/forever/news/all-new-zones-areas-in-wow-forever-revealed-at-blizzcon/",
+    "https://lfcarry.com/guides/wow-forever-leveling",
+    "https://boostroom.com/blog/wow-forever-leveling-guide-best-route-from-level-1-to-60",
+    "https://warcraft.wiki.gg/wiki/World_of_Warcraft:_Forever"
+   ],
+   "date": "2026-11-01",
+   "conf": "derived",
+   "track": "main"
+  },
+  {
+   "level": "38-39",
+   "from": 38,
+   "to": 39,
+   "zone": "Dustwallow Marsh + Stranglethorn Vale",
+   "hub": "Theramore Isle",
+   "why": "TUGs Classic: boat to Theramore and set your hearth there (66.6, 45.2), grind to 38, then boat to Booty Bay, hearth there, and grind to 39.",
+   "dungeon": null,
+   "flight_paths": [
+    "Theramore (67, 51)"
+   ],
+   "tugs_file": "38-39Dustwallow Marsh,STV.lua",
+   "src": [
+    "https://www.curseforge.com/wow/addons/guidelime_tugs"
+   ],
+   "date": "2026-11-01",
+   "conf": "derived",
+   "track": "backup"
+  },
+  {
+   "level": "40-43",
+   "from": 40,
+   "to": 43,
+   "zone": "Badlands + Uldaman",
+   "hub": "Ironforge (Uldaman turn-ins)",
+   "why": "TUGs Classic: grind the elementals for 6-10 bars. The Uldaman quests need several trips between Uldaman and Ironforge. Get a mount at 40 (mein-mmo); for the cost, see Legacy & gold.",
+   "dungeon": "Uldaman",
+   "tugs_file": "40-43Badlands,Uldaman.lua",
+   "src": [
+    "https://www.curseforge.com/wow/addons/guidelime_tugs",
+    "https://mein-mmo.de/wow-forever-level-guide/3/",
+    "https://wago.tools/db2/GroupFinderActivity?build=1.60.1.70707"
+   ],
+   "date": "2026-11-01",
+   "conf": "derived",
+   "track": "backup"
+  },
+  {
+   "level": "41-44",
+   "from": 41,
+   "to": 44,
+   "zone": "Tanaris + Stranglethorn Vale (+ Swamp of Sorrows)",
+   "hub": "Booty Bay / Gadgetzan",
+   "why": "TUGs Classic: hearth in Booty Bay (27, 77.2), boat to Ratchet, grind the pirates to 43, and look for the Bottle quest along the beach.",
+   "dungeon": null,
+   "tugs_file": "41-44Tanaris,STV.lua",
+   "src": [
+    "https://www.curseforge.com/wow/addons/guidelime_tugs"
+   ],
+   "date": "2026-11-01",
+   "conf": "derived",
+   "track": "backup"
+  },
+  {
+   "level": "44-45",
+   "from": 44,
+   "to": 45,
+   "zone": "Feralas",
+   "hub": "Feathermoon Stronghold",
+   "why": "TUGs Classic: hearth in Feralas (31, 43.2). Look for the Chicken quest.",
+   "dungeon": null,
+   "tugs_file": "44-45Feralas.lua",
+   "src": [
+    "https://www.curseforge.com/wow/addons/guidelime_tugs"
+   ],
+   "date": "2026-11-01",
+   "conf": "derived",
+   "track": "main"
+  },
+  {
+   "level": "45-47",
+   "from": 45,
+   "to": 47,
+   "zone": "Tanaris + The Hinterlands",
+   "hub": "Gadgetzan / Aerie Peak",
+   "why": "TUGs Classic: grind in Zul'Farrak to 48, take the boat to Wetlands, and hearth in the Hinterlands (13.8, 41.6). Grind the trolls to 47.",
+   "dungeon": "Zul'Farrak",
+   "tugs_file": "45-47Tanaris,Hinterlands.lua",
+   "src": [
+    "https://www.curseforge.com/wow/addons/guidelime_tugs"
+   ],
+   "date": "2026-11-01",
+   "conf": "derived",
+   "track": "main"
+  },
+  {
+   "level": "47-49",
+   "from": 47,
+   "to": 49,
+   "zone": "Searing Gorge (+ optional Blackrock Depths)",
+   "hub": "Thorium Point",
+   "why": "TUGs Classic: Searing Gorge, with an optional BRD start. Otherwise fly to Ironforge.",
+   "dungeon": null,
+   "options": [
+    "Alcaz Island Prison (Dustwallow, 48-53, unverified)"
+   ],
+   "tugs_file": "47-49Searing Gorge.lua",
+   "src": [
+    "https://www.curseforge.com/wow/addons/guidelime_tugs",
+    "https://warcraft.wiki.gg/wiki/World_of_Warcraft:_Forever",
+    "https://www.warcrafttavern.com/forever/guides/dungeons/"
+   ],
+   "date": "2026-11-01",
+   "conf": "derived",
+   "track": "main"
+  },
+  {
+   "level": "49-51",
+   "from": 49,
+   "to": 51,
+   "zone": "Un'Goro Crater",
+   "hub": "Marshal's Refuge",
+   "why": "TUGs Classic: collect 7 crystals of each color. Grind on the plants (67.7, 30.7) to 50, then on the flowers.",
+   "dungeon": null,
+   "flight_paths": [
+    "Marshal's Refuge (45.2, 5.8)"
+   ],
+   "tugs_file": "49-51Un'Goro.lua",
+   "src": [
+    "https://www.curseforge.com/wow/addons/guidelime_tugs"
+   ],
+   "date": "2026-11-01",
+   "conf": "derived",
+   "track": "main"
+  },
+  {
+   "level": "52-55",
+   "from": 52,
+   "to": 55,
+   "zone": "Felwood + Winterspring",
+   "hub": "Talonbranch Glade / Everlook",
+   "why": "TUGs Classic (its '52-53 Felwood' file runs until it flies you to Redridge for Burning Steppes). The Everlook flight path is the only flight into Mount Hyjal (Tainted Foothills), so don't skip it.",
+   "dungeon": null,
+   "flight_paths": [
+    "Talonbranch Glade, Felwood (62.5, 24.2)",
+    "Everlook, Winterspring (61.4, 38.8)"
+   ],
+   "tugs_file": "52-53Felwood.lua",
+   "src": [
+    "https://www.curseforge.com/wow/addons/guidelime_tugs",
+    "https://wago.tools/db2/TaxiPath?build=1.60.1.70707"
+   ],
+   "date": "2026-11-01",
+   "conf": "derived",
+   "track": "main"
+  },
+  {
+   "level": "55-56",
+   "from": 55,
+   "to": 56,
+   "zone": "Burning Steppes + Western Plaguelands",
+   "hub": "Morgan's Vigil / Chillwind Camp",
+   "why": "TUGs Classic. Hearth in the Hinterlands (13.8, 41.6).",
+   "dungeon": null,
+   "tugs_file": "55-56BS,WPL.lua",
+   "src": [
+    "https://www.curseforge.com/wow/addons/guidelime_tugs"
+   ],
+   "date": "2026-11-01",
+   "conf": "derived",
+   "track": "main"
+  },
+  {
+   "level": "55-60",
+   "from": 55,
+   "to": 60,
+   "zone": "Mount Hyjal (new zone)",
+   "hub": "Tainted Foothills / Summit of Eternity (both factions)",
+   "why": "Forever endgame leveling zone (derived). Client Group Finder band is 55-60. Enter by flying Everlook to Tainted Foothills (the approach is from Darkwhisper Gorge). It has questlines, reputations, and solo and group content (BlizzCon reveal). Hyjal Summit raid opens Dec 9.",
+   "dungeon": null,
+   "flight_paths": [
+    "Tainted Foothills, Mount Hyjal",
+    "Summit of Eternity, Mount Hyjal"
+   ],
+   "options": [
+    "Blackmaw Hold (Azshara, 55-60, unverified)",
+    "Shaper's Terrace (Un'Goro, 58-60, unverified)"
+   ],
+   "src": [
+    "https://wago.tools/db2/GroupFinderActivity?build=1.60.1.70707",
+    "https://wago.tools/db2/AreaTable?build=1.60.1.70707",
+    "https://wago.tools/db2/TaxiPath?build=1.60.1.70707",
+    "https://www.warcrafttavern.com/forever/news/all-new-zones-areas-in-wow-forever-revealed-at-blizzcon/",
+    "https://warcraft.wiki.gg/wiki/World_of_Warcraft:_Forever"
+   ],
+   "date": "2026-11-01",
+   "conf": "derived",
+   "track": "option"
+  },
+  {
+   "level": "56-60",
+   "from": 56,
+   "to": 60,
+   "zone": "Western Plaguelands, Eastern Plaguelands, Burning Steppes",
+   "hub": "Chillwind Camp / Light's Hope Chapel",
+   "why": "TUGs Classic: finish the 3 Tirion quests. If you're not 60 by then: the Winterspring quests or a full BRD run (then Stratholme or Scholomance).",
+   "dungeon": null,
+   "tugs_file": "56-60WPL,EPL,BS.lua",
+   "src": [
+    "https://www.curseforge.com/wow/addons/guidelime_tugs"
+   ],
+   "date": "2026-11-01",
+   "conf": "derived",
+   "track": "main"
+  }
+ ],
+ "milestones": [
+  {
+   "level": 40,
+   "what": "Get a mount (mein-mmo: 'Get a mount at level 40'). There's no flying (LFCarry). For the cost, see Legacy & gold.",
+   "src": [
+    "https://mein-mmo.de/wow-forever-level-guide/3/",
+    "https://lfcarry.com/guides/wow-forever-leveling"
+   ],
+   "date": "2026-10-29",
+   "conf": "community"
+  },
+  {
+   "level": 40,
+   "what": "Dual spec unlocks for 10 gold (wiki).",
+   "src": [
+    "https://warcraft.wiki.gg/wiki/World_of_Warcraft:_Forever"
+   ],
+   "date": "2026-11-01",
+   "conf": "community"
+  },
+  {
+   "level": 52,
+   "what": "Get the Everlook flight path: it's the only flight into Mount Hyjal.",
+   "src": [
+    "https://wago.tools/db2/TaxiPath?build=1.60.1.70707",
+    "https://www.curseforge.com/wow/addons/guidelime_tugs"
+   ],
+   "date": "2026-10-30",
+   "conf": "game"
+  }
+ ],
+ "dungeons": [
+  {
+   "name": "Ragefire Chasm",
+   "new_in_forever": false,
+   "location": "Orgrimmar (Horde capital)",
+   "levels": {
+    "group_finder_min": 13,
+    "group_finder_max_suggested": 18,
+    "groupFinderActivityId": 798,
+    "src": "https://wago.tools/db2/GroupFinderActivity?build=1.60.1.70707",
+    "date": "2026-10-30",
+    "conf": "game"
+   },
+   "levels_guides": {
+    "wiki": "13-19",
+    "warcraft_tavern": "13-18"
+   },
+   "alliance_note": "Inside Orgrimmar. Not an Alliance leveling stop.",
+   "quests_first": null,
+   "loot_of_note": null,
+   "src": [
+    "https://wago.tools/db2/GroupFinderActivity?build=1.60.1.70707",
+    "https://warcraft.wiki.gg/wiki/World_of_Warcraft:_Forever",
+    "https://www.warcrafttavern.com/forever/guides/dungeons/"
+   ],
+   "date": "2026-11-01",
+   "conf": "community"
+  },
+  {
+   "name": "The Hall of Thanes",
+   "new_in_forever": true,
+   "location": "Old Ironforge, beneath the High Seat of Ironforge (Dun Morogh)",
+   "levels": {
+    "group_finder_min": 13,
+    "group_finder_max_suggested": 20,
+    "groupFinderActivityId": 1984,
+    "src": "https://wago.tools/db2/GroupFinderActivity?build=1.60.1.70707",
+    "date": "2026-10-30",
+    "conf": "game"
+   },
+   "levels_guides": {
+    "wiki": "13-18",
+    "warcraft_tavern": "13-18",
+    "method": "13-20",
+    "restedxp": "13-18"
+   },
+   "bosses": [
+    "Faldrim Anvilmar",
+    "Magmatus",
+    "Plunder",
+    "Durgen Dirgehammer (Method also spells it Dirgen)"
+   ],
+   "quests_first": [
+    {
+     "name": "Old Ironforge Incursion",
+     "questId": 96393,
+     "giver": "Earthseer Farsen, Dun Morogh 64.8, 58.5",
+     "chain": "Nip 'Em in the Bud (96390): kill 10 Dark Iron Spies around 76.7, 60.7. A spy drops the Dark Iron Map (itemId 274268), which starts the breadcrumb (TUGs questId 96391) back to Farsen.",
+     "turn_in": "King Magni Bronzebeard, Ironforge",
+     "do_before": true
+    },
+    {
+     "name": "Important Heirlooms",
+     "questId": 96403,
+     "giver": "Thom Filch, by the bridge outside the dungeon"
+    },
+    {
+     "name": "The Restless Dead",
+     "questId": 96394,
+     "giver": "Afadra Dunwall, up the stairs on the way in"
+    },
+    {
+     "name": "An Ancient Grudge",
+     "questId": 96395,
+     "giver": "Ghostly Attendant, second room (inside)"
+    },
+    {
+     "name": "The Treaty of Understanding",
+     "questId": 98423,
+     "giver": "tablet behind a vault door in the final boss arena (inside); turn in to Magni"
+    }
+   ],
+   "quest_level": "14 (Method)",
+   "horde_note": "Horde get only 2 of the 5 quests (Method), and their groups travel through Wetlands, Loch Modan and Dun Morogh to get here.",
+   "loot_of_note": [
+    {
+     "item": "Fang of Magmatus",
+     "itemId": 271095,
+     "boss": "Magmatus",
+     "slot": "dagger"
+    },
+    {
+     "item": "Durgen's Crescent Axe",
+     "itemId": 270256,
+     "boss": "Durgen Dirgehammer",
+     "slot": "one-hand axe"
+    },
+    {
+     "item": "Golemheart Stave",
+     "itemId": 270228,
+     "boss": "Plunder",
+     "slot": "staff"
+    },
+    {
+     "item": "Robes of the Disgraced Thane",
+     "itemId": 270261,
+     "boss": "Durgen Dirgehammer",
+     "slot": "cloth chest"
+    },
+    {
+     "item": "Direhammer Leggings",
+     "itemId": 270260,
+     "boss": "Durgen Dirgehammer",
+     "slot": "leather legs"
+    },
+    {
+     "item": "Golemguard Chest",
+     "itemId": 271098,
+     "boss": "Plunder",
+     "slot": "mail chest"
+    },
+    {
+     "item": "Spiritwraith Drape",
+     "itemId": 271097,
+     "boss": "Faldrim Anvilmar",
+     "slot": "back"
+    },
+    {
+     "item": "Ephemeral Choker",
+     "itemId": 270227,
+     "boss": "Faldrim Anvilmar",
+     "slot": "neck"
+    }
+   ],
+   "tip": "TUGs: the end boss fears at about 35%. Clear the adds first and fight it in the previous room.",
+   "src": [
+    "https://wago.tools/db2/GroupFinderActivity?build=1.60.1.70707",
+    "https://wago.tools/db2/Map?build=1.60.1.70707",
+    "https://www.warcrafttavern.com/forever/guides/hall-of-thanes-quests/",
+    "https://www.method.gg/wow-forever/dungeons/hall-of-thanes",
+    "https://www.curseforge.com/wow/addons/guidelime_tugs",
+    "https://warcraft.wiki.gg/wiki/World_of_Warcraft:_Forever",
+    "https://kami-labs.fr/en/wow-forever/guide-donjons-restedxp-wow-forever/"
+   ],
+   "date": "2026-11-01",
+   "conf": "community"
+  },
+  {
+   "name": "Ruins of Lordaeron",
+   "new_in_forever": true,
+   "location": "Tirisfal Glades, just outside Undercity; entrance at 72.4, 11.6 (up the stairs left of the keep)",
+   "levels": {
+    "group_finder_min": 15,
+    "group_finder_max_suggested": 22,
+    "groupFinderActivityId": 1982,
+    "src": "https://wago.tools/db2/GroupFinderActivity?build=1.60.1.70707",
+    "date": "2026-10-30",
+    "conf": "game"
+   },
+   "levels_guides": {
+    "wiki": "15-22",
+    "warcraft_tavern": "15-20",
+    "restedxp": "15-20"
+   },
+   "alliance_access": "Warcraft Tavern: Menethil Harbor, then the Auberdine boat that stops at Southshore, then west by road into Silverpine and north into Tirisfal. 'Rather tricky' on PvP, with sparse spirit healers. Primarily a Horde instance.",
+   "bosses": [
+    "Witherfang",
+    "The Baron",
+    "Viktor the Vile (gauntlet)",
+    "The Abandoned (gauntlet)",
+    "Bjork",
+    "Rath'mael (final)"
+   ],
+   "quests_first": [
+    {
+     "name": "Abominable Creatures",
+     "questId": 95250,
+     "giver": "Captain Truman, inside the entrance"
+    },
+    {
+     "name": "Bloodied Insignia",
+     "questId": 95195,
+     "giver": "drop from undead mobs (itemId 268535)"
+    },
+    {
+     "name": "Crest of Lordaeron",
+     "questId": 95189,
+     "giver": "found at random locations (itemId 268579, Alliance)"
+    },
+    {
+     "name": "Remember That I Love You",
+     "questId": 92415,
+     "giver": "Crumpled Paper in the graveyard with Rath'mael"
+    },
+    {
+     "name": null,
+     "questId": 95161,
+     "giver": "follow-up step in TUGs; name not stated"
+    }
+   ],
+   "quests_note": "TUGs: 'RoL does not need any pre-quests, you get all in the dungeon.'",
+   "loot_of_note": [
+    {
+     "item": "Head of the Baron",
+     "itemId": 268518,
+     "boss": "The Baron",
+     "slot": "quest item (Alliance)"
+    }
+   ],
+   "src": [
+    "https://wago.tools/db2/GroupFinderActivity?build=1.60.1.70707",
+    "https://wago.tools/db2/Map?build=1.60.1.70707",
+    "https://www.warcrafttavern.com/forever/guides/the-ruins-of-lordaeron/",
+    "https://www.curseforge.com/wow/addons/guidelime_tugs",
+    "https://warcraft.wiki.gg/wiki/World_of_Warcraft:_Forever",
+    "https://kami-labs.fr/en/wow-forever/guide-donjons-restedxp-wow-forever/"
+   ],
+   "date": "2026-11-01",
+   "conf": "community"
+  },
+  {
+   "name": "Deadmines",
+   "new_in_forever": false,
+   "location": "Westfall",
+   "levels": {
+    "group_finder_min": 17,
+    "group_finder_max_suggested": 26,
+    "groupFinderActivityId": 799,
+    "src": "https://wago.tools/db2/GroupFinderActivity?build=1.60.1.70707",
+    "date": "2026-10-30",
+    "conf": "game"
+   },
+   "levels_guides": {
+    "wiki": "18-24",
+    "warcraft_tavern": "15-22",
+    "restedxp": "from 10 (changed)"
+   },
+   "quests_first": [
+    {
+     "name": "The Defias Brotherhood",
+     "questId": 166,
+     "giver": "Sentinel Hill chain (TUGs)"
+    },
+    {
+     "name": "Red Silk Bandanas",
+     "questId": 214,
+     "giver": "Sentinel Hill (TUGs)"
+    },
+    {
+     "name": null,
+     "questId": 167,
+     "giver": "completed in the cave before the dungeon (TUGs)"
+    },
+    {
+     "name": null,
+     "questId": 168,
+     "giver": "completed in the cave before the dungeon (TUGs)"
+    },
+    {
+     "name": null,
+     "questId": 2040,
+     "giver": "TUGs step; name not stated"
+    },
+    {
+     "name": null,
+     "questId": 373,
+     "giver": "quest item dropped by the end boss (TUGs)"
+    }
+   ],
+   "loot_of_note": null,
+   "src": [
+    "https://wago.tools/db2/GroupFinderActivity?build=1.60.1.70707",
+    "https://www.curseforge.com/wow/addons/guidelime_tugs",
+    "https://warcraft.wiki.gg/wiki/World_of_Warcraft:_Forever",
+    "https://www.warcrafttavern.com/forever/guides/dungeons/",
+    "https://kami-labs.fr/en/wow-forever/guide-donjons-restedxp-wow-forever/"
+   ],
+   "date": "2026-11-01",
+   "conf": "community"
+  },
+  {
+   "name": "Wailing Caverns",
+   "new_in_forever": false,
+   "location": "The Barrens",
+   "levels": {
+    "group_finder_min": 15,
+    "group_finder_max_suggested": 24,
+    "groupFinderActivityId": 796,
+    "src": "https://wago.tools/db2/GroupFinderActivity?build=1.60.1.70707",
+    "date": "2026-10-30",
+    "conf": "game"
+   },
+   "levels_guides": {
+    "wiki": "19-25",
+    "warcraft_tavern": "17-24"
+   },
+   "alliance_note": "Optional for Alliance (RestedXP). It's in Horde territory.",
+   "quests_first": null,
+   "loot_of_note": null,
+   "src": [
+    "https://wago.tools/db2/GroupFinderActivity?build=1.60.1.70707",
+    "https://warcraft.wiki.gg/wiki/World_of_Warcraft:_Forever",
+    "https://www.warcrafttavern.com/forever/guides/dungeons/",
+    "https://kami-labs.fr/en/wow-forever/guide-donjons-restedxp-wow-forever/"
+   ],
+   "date": "2026-11-01",
+   "conf": "community"
+  },
+  {
+   "name": "Shadowfang Keep",
+   "new_in_forever": false,
+   "location": "Silverpine Forest",
+   "levels": {
+    "group_finder_min": 20,
+    "group_finder_max_suggested": 30,
+    "groupFinderActivityId": 800,
+    "src": "https://wago.tools/db2/GroupFinderActivity?build=1.60.1.70707",
+    "date": "2026-10-30",
+    "conf": "game"
+   },
+   "levels_guides": {
+    "wiki": "23-29",
+    "warcraft_tavern": "20-26"
+   },
+   "alliance_note": "Optional for Alliance (RestedXP). It's in Horde territory.",
+   "quests_first": null,
+   "loot_of_note": null,
+   "src": [
+    "https://wago.tools/db2/GroupFinderActivity?build=1.60.1.70707",
+    "https://warcraft.wiki.gg/wiki/World_of_Warcraft:_Forever",
+    "https://www.warcrafttavern.com/forever/guides/dungeons/",
+    "https://kami-labs.fr/en/wow-forever/guide-donjons-restedxp-wow-forever/"
+   ],
+   "date": "2026-11-01",
+   "conf": "community"
+  },
+  {
+   "name": "Excavation Site: Wetlands",
+   "new_in_forever": true,
+   "location": "South-east Wetlands, near the Dun Algaz entrance at the base of the mountain, with a Meeting Stone. Alliance reach it from Thelsamar or Menethil.",
+   "levels": {
+    "group_finder_min": 26,
+    "group_finder_max_suggested": 33,
+    "groupFinderActivityId": 1981,
+    "src": "https://wago.tools/db2/GroupFinderActivity?build=1.60.1.70707",
+    "date": "2026-10-30",
+    "conf": "game"
+   },
+   "levels_guides": {
+    "blizzard_2026-10-01": "26-31",
+    "wiki": "24-29",
+    "warcraft_tavern_list": "24-29",
+    "warcraft_tavern_quests": "26-33",
+    "method": "26-33",
+    "restedxp": "24-29"
+   },
+   "bosses": [
+    "Saltspine",
+    "Shadetooth",
+    "Highland Horror (Alliance quest boss, no loot)",
+    "Relic Guardian (final)"
+   ],
+   "clear_time": "20-35 min (Method)",
+   "quests_first": [
+    {
+     "name": "Songblade Search",
+     "questId": 95772,
+     "giver": "Dorin Songblade, Lakeshire 25.6, 46.6",
+     "xp_beta": 6150
+    },
+    {
+     "name": "Lost in the Thicket Things",
+     "questId": 95647,
+     "giver": "Caitlin Grassman, Menethil Harbor 11.9, 58.8",
+     "xp_beta": 4900,
+     "breadcrumb": "Seeking Caitlin (95737) from Llana, Astranaar 35.0, 48.5"
+    },
+    {
+     "name": "Horrors in the Highland",
+     "questId": 95646,
+     "giver": "Rethiel the Greenwarden, Wetlands 56.3, 40.3",
+     "xp_beta": 6150,
+     "prereqs": "Tramping Paws (276), Fire Taboo (277), Blisters on the Land (275)"
+    },
+    {
+     "name": "Highland Hides",
+     "questId": 98815,
+     "giver": "James Halloran, Menethil Harbor 8.6, 55.7",
+     "xp_beta": 1150,
+     "prereqs": "Young Crocolisk Skins (484)",
+     "note": "Warcraft Tavern: bugged on the beta and not a real dungeon quest (low XP)"
+    },
+    {
+     "name": "Lost Relic Carry",
+     "questId": 95810,
+     "giver": "starts from the Titan Relic (itemId 270865), dropped by the Relic Guardian",
+     "xp_beta": 1150,
+     "next": "Prehistoric Prism (98824) via Prospector Whelgar 38.8, 52.3, then High Explorer Magellas, Ironforge 69.4, 19.1"
+    }
+   ],
+   "loot_of_note": [
+    {
+     "item": "Golemsight Long Gun",
+     "itemId": 273029,
+     "boss": "Relic Guardian",
+     "slot": "gun"
+    },
+    {
+     "item": "Ring of Power Regulation",
+     "itemId": 273030,
+     "boss": "Relic Guardian",
+     "slot": "finger"
+    },
+    {
+     "item": "Reliquary Mantle",
+     "itemId": 273028,
+     "boss": "Relic Guardian",
+     "slot": "mail shoulder"
+    },
+    {
+     "item": "Raptor's Gaze",
+     "itemId": 273027,
+     "boss": "Shadetooth",
+     "slot": "off-hand"
+    },
+    {
+     "item": "Garb of Florid Feathers",
+     "itemId": 273026,
+     "boss": "Shadetooth",
+     "slot": "leather chest"
+    },
+    {
+     "item": "Supple Bellyskin Leggings",
+     "itemId": 273022,
+     "boss": "Saltspine",
+     "slot": "leather legs"
+    }
+   ],
+   "src": [
+    "https://wago.tools/db2/GroupFinderActivity?build=1.60.1.70707",
+    "https://wago.tools/db2/Map?build=1.60.1.70707",
+    "https://www.method.gg/wow-forever/dungeons/excavation-site-wetlands",
+    "https://www.warcrafttavern.com/forever/guides/excavation-site-wetlands-quests/",
+    "https://us.forums.blizzard.com/en/wow/t/2360696",
+    "https://kami-labs.fr/en/wow-forever/leveling-donjons-wow-forever/",
+    "https://warcraft.wiki.gg/wiki/World_of_Warcraft:_Forever"
+   ],
+   "date": "2026-10-15",
+   "conf": "community"
+  },
+  {
+   "name": "Stormwind Stockade",
+   "new_in_forever": false,
+   "location": "Stormwind City",
+   "levels": {
+    "group_finder_min": 24,
+    "group_finder_max_suggested": 32,
+    "groupFinderActivityId": 802,
+    "src": "https://wago.tools/db2/GroupFinderActivity?build=1.60.1.70707",
+    "date": "2026-10-30",
+    "conf": "game"
+   },
+   "levels_guides": {
+    "wiki": "26-32",
+    "warcraft_tavern": "25-29",
+    "restedxp": "from 15 (changed)"
+   },
+   "quests_first": [
+    {
+     "name": null,
+     "questId": 387,
+     "giver": "Stormwind (TUGs)"
+    },
+    {
+     "name": null,
+     "questId": 391,
+     "giver": "Stormwind (TUGs)"
+    },
+    {
+     "name": null,
+     "questId": 388,
+     "giver": "Stormwind (TUGs)"
+    },
+    {
+     "name": "Crime And Punishment",
+     "questId": 377,
+     "giver": "Duskwood (TUGs flies there for it)"
+    },
+    {
+     "name": "What Comes Around...",
+     "questId": 386,
+     "giver": "Redridge Mountains (TUGs flies there for it)"
+    }
+   ],
+   "loot_of_note": null,
+   "src": [
+    "https://wago.tools/db2/GroupFinderActivity?build=1.60.1.70707",
+    "https://www.curseforge.com/wow/addons/guidelime_tugs",
+    "https://warcraft.wiki.gg/wiki/World_of_Warcraft:_Forever",
+    "https://www.warcrafttavern.com/forever/guides/dungeons/",
+    "https://kami-labs.fr/en/wow-forever/guide-donjons-restedxp-wow-forever/"
+   ],
+   "date": "2026-11-01",
+   "conf": "community"
+  },
+  {
+   "name": "City of Dalaran",
+   "new_in_forever": true,
+   "location": "Dalaran, relocated to Alterac Mountains. The Alliance quest NPC is at the sewer entrance, Silverpine Forest 68.5, 45.1.",
+   "levels": {
+    "group_finder_min": 28,
+    "group_finder_max_suggested": 35,
+    "groupFinderActivityId": 1983,
+    "src": "https://wago.tools/db2/GroupFinderActivity?build=1.60.1.70707",
+    "date": "2026-10-30",
+    "conf": "game"
+   },
+   "levels_guides": {
+    "wiki": "28-33",
+    "warcraft_tavern": "28-33"
+   },
+   "quests_first": [
+    {
+     "name": "Power Overwhelming",
+     "questId": 92489,
+     "giver": "High Sorcerer Andromath, Wizard's Sanctum, Stormwind 48.9, 87.7"
+    },
+    {
+     "name": "A Green Sample",
+     "questId": 92456,
+     "giver": "Shylamiir, The Park, Stormwind 31.4, 63.0"
+    },
+    {
+     "name": "An Alarming Request",
+     "questId": 92432,
+     "giver": "Emissary Jaques, Southshore 48.3, 60.1",
+     "unlocks": "Starving Arcane (92457) and Heart of Disruption (92458) from the Image of Archmage Modera"
+    },
+    {
+     "name": "Starving Arcane",
+     "questId": 92457,
+     "giver": "Image of Archmage Modera, sewer entrance",
+     "note": "can't all be done in one run"
+    },
+    {
+     "name": "Heart of Disruption",
+     "questId": 92458,
+     "giver": "Image of Archmage Modera",
+     "note": "Arcane Mote (itemId 251961) from the Shade of the Archmage; follow-up Friend of the Kirin Tor"
+    }
+   ],
+   "notes": [
+    "Horde players are attacked on sight in Dalaran (Blizzard dev notes, Oct 16).",
+    "TUGs routes Horde through it (34-35 Dalaran City), but not Alliance."
+   ],
+   "loot_of_note": null,
+   "src": [
+    "https://wago.tools/db2/GroupFinderActivity?build=1.60.1.70707",
+    "https://wago.tools/db2/Map?build=1.60.1.70707",
+    "https://www.warcrafttavern.com/forever/guides/city-of-dalaran-quests/",
+    "https://warcraft.wiki.gg/wiki/World_of_Warcraft:_Forever",
+    "https://us.forums.blizzard.com/en/wow/t/2360696",
+    "https://www.curseforge.com/wow/addons/guidelime_tugs"
+   ],
+   "date": "2026-11-01",
+   "conf": "community"
+  },
+  {
+   "name": "Blackfathom Deeps",
+   "new_in_forever": false,
+   "location": "Ashenvale",
+   "levels": {
+    "group_finder_min": 24,
+    "group_finder_max_suggested": 32,
+    "groupFinderActivityId": 801,
+    "src": "https://wago.tools/db2/GroupFinderActivity?build=1.60.1.70707",
+    "date": "2026-10-30",
+    "conf": "game"
+   },
+   "levels_guides": {
+    "wiki": "25-31",
+    "warcraft_tavern": "22-28"
+   },
+   "quests_first": null,
+   "quests_note": "TUGs 28-29 BFD steps are placeholders.",
+   "loot_of_note": null,
+   "src": [
+    "https://wago.tools/db2/GroupFinderActivity?build=1.60.1.70707",
+    "https://warcraft.wiki.gg/wiki/World_of_Warcraft:_Forever",
+    "https://www.warcrafttavern.com/forever/guides/dungeons/",
+    "https://www.curseforge.com/wow/addons/guidelime_tugs"
+   ],
+   "date": "2026-11-01",
+   "conf": "community"
+  },
+  {
+   "name": "Razorfen Kraul",
+   "new_in_forever": false,
+   "location": "The Barrens",
+   "levels": {
+    "group_finder_min": 29,
+    "group_finder_max_suggested": 38,
+    "groupFinderActivityId": 804,
+    "src": "https://wago.tools/db2/GroupFinderActivity?build=1.60.1.70707",
+    "date": "2026-10-30",
+    "conf": "game"
+   },
+   "levels_guides": {
+    "wiki": "30-36",
+    "warcraft_tavern": "29-38"
+   },
+   "quests_first": null,
+   "loot_of_note": null,
+   "src": [
+    "https://wago.tools/db2/GroupFinderActivity?build=1.60.1.70707",
+    "https://warcraft.wiki.gg/wiki/World_of_Warcraft:_Forever",
+    "https://www.warcrafttavern.com/forever/guides/dungeons/"
+   ],
+   "date": "2026-11-01",
+   "conf": "community"
+  },
+  {
+   "name": "Gnomeregan",
+   "new_in_forever": false,
+   "location": "Dun Morogh",
+   "levels": {
+    "group_finder_min": 29,
+    "group_finder_max_suggested": 38,
+    "groupFinderActivityId": 803,
+    "src": "https://wago.tools/db2/GroupFinderActivity?build=1.60.1.70707",
+    "date": "2026-10-30",
+    "conf": "game"
+   },
+   "levels_guides": {
+    "wiki": "31-37",
+    "warcraft_tavern": "29-38"
+   },
+   "quests_first": [
+    {
+     "name": null,
+     "questId": 2922,
+     "giver": "TUGs optional elite quest; name not stated"
+    },
+    {
+     "name": null,
+     "questId": 2923,
+     "giver": "TUGs optional elite quest; name not stated"
+    },
+    {
+     "name": null,
+     "questId": 2924,
+     "giver": "TUGs optional elite quest; name not stated"
+    },
+    {
+     "name": null,
+     "questId": 2926,
+     "giver": "TUGs optional elite quest; name not stated"
+    },
+    {
+     "name": null,
+     "questId": 2927,
+     "giver": "TUGs optional elite quest; name not stated"
+    },
+    {
+     "name": null,
+     "questId": 2929,
+     "giver": "TUGs optional elite quest; name not stated"
+    },
+    {
+     "name": null,
+     "questId": 2930,
+     "giver": "TUGs optional elite quest; name not stated"
+    }
+   ],
+   "loot_of_note": null,
+   "src": [
+    "https://wago.tools/db2/GroupFinderActivity?build=1.60.1.70707",
+    "https://warcraft.wiki.gg/wiki/World_of_Warcraft:_Forever",
+    "https://www.warcrafttavern.com/forever/guides/dungeons/",
+    "https://www.curseforge.com/wow/addons/guidelime_tugs"
+   ],
+   "date": "2026-11-01",
+   "conf": "community"
+  },
+  {
+   "name": "Scarlet Monastery: Graveyard",
+   "new_in_forever": false,
+   "location": "Tirisfal Glades",
+   "levels": {
+    "group_finder_min": 30,
+    "group_finder_max_suggested": 38,
+    "groupFinderActivityId": 805,
+    "src": "https://wago.tools/db2/GroupFinderActivity?build=1.60.1.70707",
+    "date": "2026-10-30",
+    "conf": "game"
+   },
+   "levels_guides": {
+    "wiki": "31-37",
+    "warcraft_tavern": "30-38"
+   },
+   "quests_first": null,
+   "loot_of_note": null,
+   "src": [
+    "https://wago.tools/db2/GroupFinderActivity?build=1.60.1.70707",
+    "https://warcraft.wiki.gg/wiki/World_of_Warcraft:_Forever",
+    "https://www.warcrafttavern.com/forever/guides/dungeons/"
+   ],
+   "date": "2026-11-01",
+   "conf": "community"
+  },
+  {
+   "name": "Scarlet Monastery: Library",
+   "new_in_forever": false,
+   "location": "Tirisfal Glades",
+   "levels": {
+    "group_finder_min": 33,
+    "group_finder_max_suggested": 41,
+    "groupFinderActivityId": 829,
+    "src": "https://wago.tools/db2/GroupFinderActivity?build=1.60.1.70707",
+    "date": "2026-10-30",
+    "conf": "game"
+   },
+   "levels_guides": {
+    "wiki": "34-40",
+    "warcraft_tavern": "33-41"
+   },
+   "quests_first": null,
+   "loot_of_note": null,
+   "src": [
+    "https://wago.tools/db2/GroupFinderActivity?build=1.60.1.70707",
+    "https://warcraft.wiki.gg/wiki/World_of_Warcraft:_Forever",
+    "https://www.warcrafttavern.com/forever/guides/dungeons/"
+   ],
+   "date": "2026-11-01",
+   "conf": "community"
+  },
+  {
+   "name": "The Drowned City",
+   "new_in_forever": true,
+   "location": "Stranglethorn Vale (LFCarry: off the coast)",
+   "levels_guides": {
+    "wiki": "35-40",
+    "warcraft_tavern": "35-40"
+   },
+   "client_data": "No Map, GroupFinderActivity or LFGDungeons row in build 70707. Six pages of the wago hotfix feed showed none either.",
+   "quests_first": null,
+   "loot_of_note": null,
+   "src": [
+    "https://warcraft.wiki.gg/wiki/World_of_Warcraft:_Forever",
+    "https://www.warcrafttavern.com/forever/guides/dungeons/",
+    "https://lfcarry.com/guides/wow-forever-leveling",
+    "https://wago.tools/db2/Map?build=1.60.1.70707",
+    "https://wago.tools/hotfixes?product=wowf"
+   ],
+   "date": "2026-11-01",
+   "conf": "unverified"
+  },
+  {
+   "name": "Scarlet Monastery: Armory",
+   "new_in_forever": false,
+   "location": "Tirisfal Glades",
+   "levels": {
+    "group_finder_min": 36,
+    "group_finder_max_suggested": 44,
+    "groupFinderActivityId": 827,
+    "src": "https://wago.tools/db2/GroupFinderActivity?build=1.60.1.70707",
+    "date": "2026-10-30",
+    "conf": "game"
+   },
+   "levels_guides": {
+    "wiki": "37-43",
+    "warcraft_tavern": "36-44"
+   },
+   "quests_first": null,
+   "loot_of_note": null,
+   "src": [
+    "https://wago.tools/db2/GroupFinderActivity?build=1.60.1.70707",
+    "https://warcraft.wiki.gg/wiki/World_of_Warcraft:_Forever",
+    "https://www.warcrafttavern.com/forever/guides/dungeons/"
+   ],
+   "date": "2026-11-01",
+   "conf": "community"
+  },
+  {
+   "name": "Razorfen Downs",
+   "new_in_forever": false,
+   "location": "The Barrens",
+   "levels": {
+    "group_finder_min": 37,
+    "group_finder_max_suggested": 46,
+    "groupFinderActivityId": 806,
+    "src": "https://wago.tools/db2/GroupFinderActivity?build=1.60.1.70707",
+    "date": "2026-10-30",
+    "conf": "game"
+   },
+   "levels_guides": {
+    "wiki": "38-44",
+    "warcraft_tavern": "37-46",
+    "blizzard_2026-10-01": "available 25+"
+   },
+   "quests_first": null,
+   "loot_of_note": null,
+   "src": [
+    "https://wago.tools/db2/GroupFinderActivity?build=1.60.1.70707",
+    "https://warcraft.wiki.gg/wiki/World_of_Warcraft:_Forever",
+    "https://www.warcrafttavern.com/forever/guides/dungeons/",
+    "https://us.forums.blizzard.com/en/wow/t/2360696"
+   ],
+   "date": "2026-11-01",
+   "conf": "community"
+  },
+  {
+   "name": "Scarlet Monastery: Cathedral",
+   "new_in_forever": false,
+   "location": "Tirisfal Glades",
+   "levels": {
+    "group_finder_min": 38,
+    "group_finder_max_suggested": 46,
+    "groupFinderActivityId": 828,
+    "src": "https://wago.tools/db2/GroupFinderActivity?build=1.60.1.70707",
+    "date": "2026-10-30",
+    "conf": "game"
+   },
+   "levels_guides": {
+    "wiki": "39-45",
+    "warcraft_tavern": "38-46"
+   },
+   "quests_first": null,
+   "loot_of_note": null,
+   "src": [
+    "https://wago.tools/db2/GroupFinderActivity?build=1.60.1.70707",
+    "https://warcraft.wiki.gg/wiki/World_of_Warcraft:_Forever",
+    "https://www.warcrafttavern.com/forever/guides/dungeons/"
+   ],
+   "date": "2026-11-01",
+   "conf": "community"
+  },
+  {
+   "name": "Uldaman",
+   "new_in_forever": false,
+   "location": "Badlands",
+   "levels": {
+    "group_finder_min": 41,
+    "group_finder_max_suggested": 51,
+    "groupFinderActivityId": 807,
+    "src": "https://wago.tools/db2/GroupFinderActivity?build=1.60.1.70707",
+    "date": "2026-10-30",
+    "conf": "game"
+   },
+   "levels_guides": {
+    "wiki": "44-50",
+    "warcraft_tavern": "36-45",
+    "blizzard_2026-10-01": "available 30+"
+   },
+   "quests_note": "TUGs 40-43: the Uldaman quests need several trips between Uldaman and Ironforge.",
+   "quests_first": null,
+   "loot_of_note": null,
+   "src": [
+    "https://wago.tools/db2/GroupFinderActivity?build=1.60.1.70707",
+    "https://warcraft.wiki.gg/wiki/World_of_Warcraft:_Forever",
+    "https://www.warcrafttavern.com/forever/guides/dungeons/",
+    "https://us.forums.blizzard.com/en/wow/t/2360696",
+    "https://www.curseforge.com/wow/addons/guidelime_tugs"
+   ],
+   "date": "2026-11-01",
+   "conf": "community"
+  },
+  {
+   "name": "Zul'Farrak",
+   "new_in_forever": false,
+   "location": "Tanaris",
+   "levels": {
+    "group_finder_min": 44,
+    "group_finder_max_suggested": 54,
+    "groupFinderActivityId": 808,
+    "src": "https://wago.tools/db2/GroupFinderActivity?build=1.60.1.70707",
+    "date": "2026-10-30",
+    "conf": "game"
+   },
+   "levels_guides": {
+    "wiki": "45-51",
+    "warcraft_tavern": "40-47"
+   },
+   "quests_note": "TUGs 45-47: 'Grind in Zul'Farrak till level 48.'",
+   "quests_first": null,
+   "loot_of_note": null,
+   "src": [
+    "https://wago.tools/db2/GroupFinderActivity?build=1.60.1.70707",
+    "https://warcraft.wiki.gg/wiki/World_of_Warcraft:_Forever",
+    "https://www.warcrafttavern.com/forever/guides/dungeons/",
+    "https://www.curseforge.com/wow/addons/guidelime_tugs"
+   ],
+   "date": "2026-11-01",
+   "conf": "community"
+  },
+  {
+   "name": "Krol'dok Stronghold",
+   "new_in_forever": true,
+   "location": "Riverglades (client subzone 'Krol'dok Stronghold', areaId 17780, exploration level 42)",
+   "levels_guides": {
+    "wiki": "40-45",
+    "warcraft_tavern": "40-45",
+    "warcraft_tavern_blizzcon": "40 to 55, 'contested dungeon'",
+    "lfcarry": "40-45, outdoors"
+   },
+   "client_data": "It's a Riverglades subzone in AreaTable, with no instance Map row. That fits LFCarry calling it outdoors.",
+   "quests_first": null,
+   "loot_of_note": null,
+   "src": [
+    "https://warcraft.wiki.gg/wiki/World_of_Warcraft:_Forever",
+    "https://www.warcrafttavern.com/forever/guides/dungeons/",
+    "https://www.warcrafttavern.com/forever/news/all-new-zones-areas-in-wow-forever-revealed-at-blizzcon/",
+    "https://lfcarry.com/guides/wow-forever-leveling",
+    "https://wago.tools/db2/AreaTable?build=1.60.1.70707",
+    "https://wago.tools/db2/Map?build=1.60.1.70707"
+   ],
+   "date": "2026-11-01",
+   "conf": "unverified"
+  },
+  {
+   "name": "Maraudon",
+   "new_in_forever": false,
+   "location": "Desolace",
+   "levels": {
+    "group_finder_min": 46,
+    "group_finder_max_suggested": 55,
+    "groupFinderActivityId": 809,
+    "src": "https://wago.tools/db2/GroupFinderActivity?build=1.60.1.70707",
+    "date": "2026-10-30",
+    "conf": "game"
+   },
+   "levels_guides": {
+    "wiki": "48-54",
+    "warcraft_tavern": "45-51"
+   },
+   "quests_first": null,
+   "loot_of_note": null,
+   "src": [
+    "https://wago.tools/db2/GroupFinderActivity?build=1.60.1.70707",
+    "https://warcraft.wiki.gg/wiki/World_of_Warcraft:_Forever",
+    "https://www.warcrafttavern.com/forever/guides/dungeons/"
+   ],
+   "date": "2026-11-01",
+   "conf": "community"
+  },
+  {
+   "name": "Alcaz Island Prison",
+   "new_in_forever": true,
+   "location": "Dustwallow Marsh",
+   "levels_guides": {
+    "wiki": "48-53 (as 'Alcaz Prison')",
+    "warcraft_tavern": "48-53"
+   },
+   "client_data": "No Map, GroupFinderActivity or LFGDungeons row in build 70707.",
+   "quests_first": null,
+   "loot_of_note": null,
+   "src": [
+    "https://warcraft.wiki.gg/wiki/World_of_Warcraft:_Forever",
+    "https://www.warcrafttavern.com/forever/guides/dungeons/",
+    "https://wago.tools/db2/Map?build=1.60.1.70707"
+   ],
+   "date": "2026-11-01",
+   "conf": "unverified"
+  },
+  {
+   "name": "Sunken Temple (Temple of Atal'Hakkar)",
+   "new_in_forever": false,
+   "location": "Swamp of Sorrows",
+   "levels": {
+    "group_finder_min": 50,
+    "group_finder_max_suggested": 60,
+    "groupFinderActivityId": 810,
+    "src": "https://wago.tools/db2/GroupFinderActivity?build=1.60.1.70707",
+    "date": "2026-10-30",
+    "conf": "game"
+   },
+   "levels_guides": {
+    "wiki": "52-58",
+    "warcraft_tavern": "50-55"
+   },
+   "quests_first": null,
+   "loot_of_note": null,
+   "src": [
+    "https://wago.tools/db2/GroupFinderActivity?build=1.60.1.70707",
+    "https://warcraft.wiki.gg/wiki/World_of_Warcraft:_Forever",
+    "https://www.warcrafttavern.com/forever/guides/dungeons/"
+   ],
+   "date": "2026-11-01",
+   "conf": "community"
+  },
+  {
+   "name": "Blackrock Depths",
+   "new_in_forever": false,
+   "location": "Blackrock Mountain",
+   "levels": {
+    "group_finder_min": 52,
+    "group_finder_max_suggested": 60,
+    "groupFinderActivityId": 811,
+    "src": "https://wago.tools/db2/GroupFinderActivity?build=1.60.1.70707",
+    "date": "2026-10-30",
+    "conf": "game"
+   },
+   "levels_guides": {
+    "wiki": "52-60",
+    "warcraft_tavern": "52-60"
+   },
+   "quests_first": null,
+   "loot_of_note": null,
+   "src": [
+    "https://wago.tools/db2/GroupFinderActivity?build=1.60.1.70707",
+    "https://warcraft.wiki.gg/wiki/World_of_Warcraft:_Forever",
+    "https://www.warcrafttavern.com/forever/guides/dungeons/"
+   ],
+   "date": "2026-11-01",
+   "conf": "community"
+  },
+  {
+   "name": "Lower Blackrock Spire",
+   "new_in_forever": false,
+   "location": "Blackrock Mountain",
+   "levels": {
+    "group_finder_min": 55,
+    "group_finder_max_suggested": 60,
+    "groupFinderActivityId": 812,
+    "src": "https://wago.tools/db2/GroupFinderActivity?build=1.60.1.70707",
+    "date": "2026-10-30",
+    "conf": "game"
+   },
+   "levels_guides": {
+    "wiki": "55-60",
+    "warcraft_tavern": "57-60"
+   },
+   "quests_first": null,
+   "loot_of_note": null,
+   "src": [
+    "https://wago.tools/db2/GroupFinderActivity?build=1.60.1.70707",
+    "https://warcraft.wiki.gg/wiki/World_of_Warcraft:_Forever",
+    "https://www.warcrafttavern.com/forever/guides/dungeons/"
+   ],
+   "date": "2026-11-01",
+   "conf": "community"
+  },
+  {
+   "name": "Upper Blackrock Spire",
+   "new_in_forever": false,
+   "location": "Blackrock Mountain (10-player in the Group Finder)",
+   "levels": {
+    "group_finder_min": 59,
+    "group_finder_max_suggested": 60,
+    "groupFinderActivityId": 837,
+    "src": "https://wago.tools/db2/GroupFinderActivity?build=1.60.1.70707",
+    "date": "2026-10-30",
+    "conf": "game"
+   },
+   "levels_guides": {
+    "warcraft_tavern": "60"
+   },
+   "quests_first": null,
+   "loot_of_note": null,
+   "src": [
+    "https://wago.tools/db2/GroupFinderActivity?build=1.60.1.70707",
+    "https://www.warcrafttavern.com/forever/guides/dungeons/"
+   ],
+   "date": "2026-11-01",
+   "conf": "community"
+  },
+  {
+   "name": "Dire Maul: East (Warpwood Quarter)",
+   "new_in_forever": false,
+   "location": "Feralas",
+   "levels": {
+    "group_finder_min": 54,
+    "group_finder_max_suggested": 60,
+    "groupFinderActivityId": 813,
+    "src": "https://wago.tools/db2/GroupFinderActivity?build=1.60.1.70707",
+    "date": "2026-10-30",
+    "conf": "game"
+   },
+   "levels_guides": {
+    "wiki": "55-60",
+    "warcraft_tavern": "58-60"
+   },
+   "quests_first": null,
+   "loot_of_note": null,
+   "src": [
+    "https://wago.tools/db2/GroupFinderActivity?build=1.60.1.70707",
+    "https://warcraft.wiki.gg/wiki/World_of_Warcraft:_Forever",
+    "https://www.warcrafttavern.com/forever/guides/dungeons/"
+   ],
+   "date": "2026-11-01",
+   "conf": "community"
+  },
+  {
+   "name": "Dire Maul: West (Capital Gardens)",
+   "new_in_forever": false,
+   "location": "Feralas",
+   "levels": {
+    "group_finder_min": 56,
+    "group_finder_max_suggested": 60,
+    "groupFinderActivityId": 814,
+    "src": "https://wago.tools/db2/GroupFinderActivity?build=1.60.1.70707",
+    "date": "2026-10-30",
+    "conf": "game"
+   },
+   "levels_guides": {
+    "wiki": "58-60",
+    "warcraft_tavern": "60"
+   },
+   "quests_first": null,
+   "loot_of_note": null,
+   "src": [
+    "https://wago.tools/db2/GroupFinderActivity?build=1.60.1.70707",
+    "https://warcraft.wiki.gg/wiki/World_of_Warcraft:_Forever",
+    "https://www.warcrafttavern.com/forever/guides/dungeons/"
+   ],
+   "date": "2026-11-01",
+   "conf": "community"
+  },
+  {
+   "name": "Dire Maul: North (Gordok Commons)",
+   "new_in_forever": false,
+   "location": "Feralas",
+   "levels": {
+    "group_finder_min": 56,
+    "group_finder_max_suggested": 60,
+    "groupFinderActivityId": 815,
+    "src": "https://wago.tools/db2/GroupFinderActivity?build=1.60.1.70707",
+    "date": "2026-10-30",
+    "conf": "game"
+   },
+   "levels_guides": {
+    "wiki": "58-60",
+    "warcraft_tavern": "60"
+   },
+   "quests_first": null,
+   "loot_of_note": null,
+   "src": [
+    "https://wago.tools/db2/GroupFinderActivity?build=1.60.1.70707",
+    "https://warcraft.wiki.gg/wiki/World_of_Warcraft:_Forever",
+    "https://www.warcrafttavern.com/forever/guides/dungeons/"
+   ],
+   "date": "2026-11-01",
+   "conf": "community"
+  },
+  {
+   "name": "Blackmaw Hold",
+   "new_in_forever": true,
+   "location": "Azshara (client subzone 'Blackmaw Hold', areaId 1216, hotfixed 2026-10-31)",
+   "levels_guides": {
+    "wiki": "55-60",
+    "warcraft_tavern": "55-60"
+   },
+   "client_data": "No instance Map or Group Finder row in build 70707.",
+   "quests_first": null,
+   "loot_of_note": null,
+   "src": [
+    "https://warcraft.wiki.gg/wiki/World_of_Warcraft:_Forever",
+    "https://www.warcrafttavern.com/forever/guides/dungeons/",
+    "https://wago.tools/hotfixes?product=wowf",
+    "https://wago.tools/db2/Map?build=1.60.1.70707"
+   ],
+   "date": "2026-11-01",
+   "conf": "unverified"
+  },
+  {
+   "name": "Shaper's Terrace",
+   "new_in_forever": true,
+   "location": "Un'Goro Crater (client subzone 'The Shaper's Terrace', areaId 16985)",
+   "levels_guides": {
+    "wiki": "58-60",
+    "warcraft_tavern": "58-60"
+   },
+   "client_data": "No instance Map or Group Finder row in build 70707.",
+   "quests_first": null,
+   "loot_of_note": null,
+   "src": [
+    "https://warcraft.wiki.gg/wiki/World_of_Warcraft:_Forever",
+    "https://www.warcrafttavern.com/forever/guides/dungeons/",
+    "https://wago.tools/db2/AreaTable?build=1.60.1.70707",
+    "https://wago.tools/db2/Map?build=1.60.1.70707"
+   ],
+   "date": "2026-11-01",
+   "conf": "unverified"
+  },
+  {
+   "name": "Stratholme: Main Gate (Living)",
+   "new_in_forever": false,
+   "location": "Eastern Plaguelands",
+   "levels": {
+    "group_finder_min": 58,
+    "group_finder_max_suggested": 60,
+    "groupFinderActivityId": 816,
+    "src": "https://wago.tools/db2/GroupFinderActivity?build=1.60.1.70707",
+    "date": "2026-10-30",
+    "conf": "game"
+   },
+   "levels_guides": {
+    "wiki": "58-60",
+    "warcraft_tavern": "58-60"
+   },
+   "quests_first": null,
+   "loot_of_note": null,
+   "src": [
+    "https://wago.tools/db2/GroupFinderActivity?build=1.60.1.70707",
+    "https://warcraft.wiki.gg/wiki/World_of_Warcraft:_Forever",
+    "https://www.warcrafttavern.com/forever/guides/dungeons/"
+   ],
+   "date": "2026-11-01",
+   "conf": "community"
+  },
+  {
+   "name": "Stratholme: Service Gate (Undead)",
+   "new_in_forever": false,
+   "location": "Eastern Plaguelands",
+   "levels": {
+    "group_finder_min": 58,
+    "group_finder_max_suggested": 60,
+    "groupFinderActivityId": 1603,
+    "src": "https://wago.tools/db2/GroupFinderActivity?build=1.60.1.70707",
+    "date": "2026-10-30",
+    "conf": "game"
+   },
+   "levels_guides": {
+    "wiki": "58-60",
+    "warcraft_tavern": "58-60"
+   },
+   "quests_first": null,
+   "loot_of_note": null,
+   "src": [
+    "https://wago.tools/db2/GroupFinderActivity?build=1.60.1.70707",
+    "https://warcraft.wiki.gg/wiki/World_of_Warcraft:_Forever",
+    "https://www.warcrafttavern.com/forever/guides/dungeons/"
+   ],
+   "date": "2026-11-01",
+   "conf": "community"
+  },
+  {
+   "name": "Scholomance",
+   "new_in_forever": false,
+   "location": "Western Plaguelands",
+   "levels": {
+    "group_finder_min": 58,
+    "group_finder_max_suggested": 60,
+    "groupFinderActivityId": 797,
+    "src": "https://wago.tools/db2/GroupFinderActivity?build=1.60.1.70707",
+    "date": "2026-10-30",
+    "conf": "game"
+   },
+   "levels_guides": {
+    "wiki": "58-60",
+    "warcraft_tavern": "58-60"
+   },
+   "quests_first": null,
+   "loot_of_note": null,
+   "src": [
+    "https://wago.tools/db2/GroupFinderActivity?build=1.60.1.70707",
+    "https://warcraft.wiki.gg/wiki/World_of_Warcraft:_Forever",
+    "https://www.warcrafttavern.com/forever/guides/dungeons/"
+   ],
+   "date": "2026-11-01",
+   "conf": "community"
+  }
+ ],
+ "dungeons_notes": [
+  {
+   "fact": "Enter each dungeon once, with all its quests. Kills pay little, and repeat runs pay much less than open-world questing. Each first clear also counts toward the Novice, Experienced and Master Spelunker Legacy challenges.",
+   "src": [
+    "https://www.warcrafttavern.com/forever/guides/dungeons/",
+    "https://kami-labs.fr/en/wow-forever/leveling-donjons-wow-forever/"
+   ],
+   "date": null,
+   "conf": "community"
+  },
+  {
+   "fact": "There's no automated dungeon finder. Groups form through the Looking for Group board.",
+   "src": [
+    "https://lfcarry.com/guides/wow-forever-leveling"
+   ],
+   "date": "2026-10-25",
+   "conf": "community"
+  },
+  {
+   "fact": "Dungeon quests listed without a quest ID weren't verified for Forever: no Forever source lists them, and Classic memory isn't used.",
+   "src": [
+    "https://www.curseforge.com/wow/addons/guidelime_tugs",
+    "https://www.warcrafttavern.com/forever/guides/dungeons/"
+   ],
+   "date": "2026-11-01",
+   "conf": "derived"
+  },
+  {
+   "fact": "Classic dungeons have no loot list here: Forever overhauled dungeon rewards with a new itemization rule (every dropped item also unlocks its appearance for eligible looters), so Classic loot tables don't apply.",
+   "src": [
+    "https://www.warcrafttavern.com/forever/guides/dungeons/"
+   ],
+   "date": null,
+   "conf": "community"
+  },
+  {
+   "fact": "Where a TUGs line names quests but not IDs (166/214, 377/386, 55/228), the name-to-ID pairing follows TUGs' step order.",
+   "src": [
+    "https://www.curseforge.com/wow/addons/guidelime_tugs"
+   ],
+   "date": "2026-11-01",
+   "conf": "derived"
+  }
+ ],
+ "new_zones": [
+  {
+   "name": "Riverglades",
+   "areaId": 16591,
+   "continent": "Eastern Kingdoms",
+   "location": "East coast of the Eastern Kingdoms, bordered by Redridge Mountains, Swamp of Sorrows and Badlands (Warcraft Tavern). Client subzones include Eastwind Shore and The Forbidding Sea.",
+   "levels": {
+    "group_finder_min": 33,
+    "group_finder_max_suggested": 54,
+    "groupFinderActivityId": 1989,
+    "src": "https://wago.tools/db2/GroupFinderActivity?build=1.60.1.70707",
+    "date": "2026-10-30",
+    "conf": "game"
+   },
+   "levels_guides": {
+    "hub_exploration_levels": "36-44 (client AreaTable)",
+    "boostroom": "35-50 (pre-beta)",
+    "mein_mmo": "30-45",
+    "lfcarry": "from the mid-30s"
+   },
+   "hubs": {
+    "alliance": "Farholde Keep (flight path, exploration level 38)",
+    "horde": "Rog'mar (exploration level 38)",
+    "neutral": "Powderfuse Port (goblin port, exploration level 38)"
+   },
+   "subzones": [
+    {
+     "name": "Meadowsbrook",
+     "areaId": 16735,
+     "exploration_level": 36
+    },
+    {
+     "name": "Southern Watch",
+     "areaId": 16744,
+     "exploration_level": 36
+    },
+    {
+     "name": "Wheeler's Grange",
+     "areaId": 16725,
+     "exploration_level": 36
+    },
+    {
+     "name": "Bristle Hills",
+     "areaId": 16737,
+     "exploration_level": 37
+    },
+    {
+     "name": "Ashwood's Fall",
+     "areaId": 17808,
+     "exploration_level": 38
+    },
+    {
+     "name": "Elbrim's Farm",
+     "areaId": 16734,
+     "exploration_level": 38
+    },
+    {
+     "name": "Farholde Keep",
+     "areaId": 16724,
+     "exploration_level": 38
+    },
+    {
+     "name": "Powderfuse Port",
+     "areaId": 16727,
+     "exploration_level": 38
+    },
+    {
+     "name": "Rog'mar",
+     "areaId": 16743,
+     "exploration_level": 38
+    },
+    {
+     "name": "Sunnyglade",
+     "areaId": 16723,
+     "exploration_level": 38
+    },
+    {
+     "name": "Terral's Watch",
+     "areaId": 16729,
+     "exploration_level": 38
+    },
+    {
+     "name": "Turner's Logging Camp",
+     "areaId": 16736,
+     "exploration_level": 38
+    },
+    {
+     "name": "Eastwind Shore",
+     "areaId": 16728,
+     "exploration_level": 40
+    },
+    {
+     "name": "Twilight Hollow",
+     "areaId": 17847,
+     "exploration_level": 41
+    },
+    {
+     "name": "Windstead",
+     "areaId": 16731,
+     "exploration_level": 41
+    },
+    {
+     "name": "Bolder'ok",
+     "areaId": 16726,
+     "exploration_level": 42
+    },
+    {
+     "name": "Krol'dok Stronghold",
+     "areaId": 17780,
+     "exploration_level": 42
+    },
+    {
+     "name": "Forlorn Pit",
+     "areaId": 17809,
+     "exploration_level": 44
+    },
+    {
+     "name": "Twilight's Shroud",
+     "areaId": 16685,
+     "exploration_level": 44
+    },
+    {
+     "name": "The Forbidding Sea",
+     "areaId": 16820,
+     "exploration_level": null
+    }
+   ],
+   "quests": "150+ according to the devs (Warcraft Tavern, Sept 13); LFCarry says 'nearly 200' (Oct 25)",
+   "dungeon": "Krol'dok Stronghold (contested, 40-45)",
+   "flight": "Farholde Keep links only to Lakeshire, Thelsamar, Morgan's Vigil and Powderfuse Port (client TaxiPath)",
+   "pvp": "very high: both factions have flight paths (Farholde Keep, Rog'mar) around a neutral goblin port. Warcraft Tavern says it 'includes PvP'.",
+   "crowding_at_launch": "Not reached on launch night. Derived: the launch-week racing wave from both factions will converge here at 35-45.",
+   "src": [
+    "https://wago.tools/db2/GroupFinderActivity?build=1.60.1.70707",
+    "https://wago.tools/db2/AreaTable?build=1.60.1.70707",
+    "https://wago.tools/db2/TaxiNodes?build=1.60.1.70707",
+    "https://wago.tools/db2/TaxiPath?build=1.60.1.70707",
+    "https://www.warcrafttavern.com/forever/news/all-new-zones-areas-in-wow-forever-revealed-at-blizzcon/",
+    "https://lfcarry.com/guides/wow-forever-leveling",
+    "https://boostroom.com/blog/wow-forever-leveling-guide-best-route-from-level-1-to-60",
+    "https://mein-mmo.de/wow-forever-level-guide/2/"
+   ],
+   "date": "2026-11-01",
+   "conf": "derived"
+  },
+  {
+   "name": "Mount Hyjal",
+   "areaId": 616,
+   "continent": "Kalimdor",
+   "location": "Approached from Darkwhisper Gorge in Winterspring (Warcraft Tavern). Flight entry: Everlook to Tainted Foothills (client TaxiPath).",
+   "levels": {
+    "group_finder_min": 55,
+    "group_finder_max_suggested": 60,
+    "groupFinderActivityId": 1991,
+    "src": "https://wago.tools/db2/GroupFinderActivity?build=1.60.1.70707",
+    "date": "2026-10-30",
+    "conf": "game"
+   },
+   "levels_guides": {
+    "mein_mmo": "60"
+   },
+   "subzones": [
+    {
+     "name": "Cradle of Tranquility",
+     "areaId": 17145,
+     "exploration_level": null
+    },
+    {
+     "name": "Dae'gun",
+     "areaId": 16866,
+     "exploration_level": null
+    },
+    {
+     "name": "Elderwild",
+     "areaId": 16848,
+     "exploration_level": null
+    },
+    {
+     "name": "Felblood Scar",
+     "areaId": 17050,
+     "exploration_level": null
+    },
+    {
+     "name": "Malorne's Retreat",
+     "areaId": 17144,
+     "exploration_level": null
+    },
+    {
+     "name": "Mourning's Rest",
+     "areaId": 16868,
+     "exploration_level": null
+    },
+    {
+     "name": "Shrine of Aviana",
+     "areaId": 16867,
+     "exploration_level": null
+    },
+    {
+     "name": "Summit of Eternity",
+     "areaId": 16849,
+     "exploration_level": null
+    },
+    {
+     "name": "Tainted Foothills",
+     "areaId": 16853,
+     "exploration_level": null
+    }
+   ],
+   "content": "Endgame leveling zone with multiple questlines, a few reputations, and solo and group content (BlizzCon reveal). Raids: Hyjal Summit (20-player); Barrow Deeps (10-player) also opens Dec 9.",
+   "flight": "Tainted Foothills and Summit of Eternity, both shared by both factions",
+   "client_extra": "A separate world map named 'Hyjal Crater' (mapId 2995) is also in the client.",
+   "pvp": "very high: every flight path here is shared by both factions.",
+   "crowding_at_launch": "Not a launch-night zone.",
+   "src": [
+    "https://wago.tools/db2/GroupFinderActivity?build=1.60.1.70707",
+    "https://wago.tools/db2/AreaTable?build=1.60.1.70707",
+    "https://wago.tools/db2/TaxiNodes?build=1.60.1.70707",
+    "https://wago.tools/db2/TaxiPath?build=1.60.1.70707",
+    "https://wago.tools/db2/Map?build=1.60.1.70707",
+    "https://www.warcrafttavern.com/forever/news/all-new-zones-areas-in-wow-forever-revealed-at-blizzcon/",
+    "https://warcraft.wiki.gg/wiki/World_of_Warcraft:_Forever",
+    "https://mein-mmo.de/wow-forever-level-guide/2/"
+   ],
+   "date": "2026-11-01",
+   "conf": "derived"
+  },
+  {
+   "name": "Shen'dralas",
+   "areaId": 16651,
+   "continent": "Kalimdor",
+   "location": "Warcraft Tavern: hidden between Desolace and Mulgore. The wiki, as seen in search, says south-east of Desolace, between Feralas and Mulgore.",
+   "levels": null,
+   "levels_guides": {
+    "warcraft_tavern": "assumed ~30-50",
+    "mein_mmo": "45-55",
+    "lfcarry": "no announced range"
+   },
+   "subzones": [
+    {
+     "name": "Bristleback Retreat",
+     "areaId": 16677,
+     "exploration_level": null
+    },
+    {
+     "name": "Evenshade's Overlook",
+     "areaId": 16678,
+     "exploration_level": null
+    },
+    {
+     "name": "Forlorn Gardens",
+     "areaId": 16742,
+     "exploration_level": null
+    },
+    {
+     "name": "Magram Front",
+     "areaId": 16675,
+     "exploration_level": null
+    },
+    {
+     "name": "Outcast Hideaway",
+     "areaId": 16676,
+     "exploration_level": null
+    },
+    {
+     "name": "Valley of Bones",
+     "areaId": 2657,
+     "exploration_level": null
+    }
+   ],
+   "content": "No dungeon inside. Quests tie to Razorfen Downs, Maraudon, Dire Maul and Prince Tortheldrin (Warcraft Tavern).",
+   "client_data": "No Group Finder row, exploration level 0 in every subzone, and no flight node in build 70707.",
+   "pvp": null,
+   "crowding_at_launch": null,
+   "src": [
+    "https://wago.tools/db2/AreaTable?build=1.60.1.70707",
+    "https://wago.tools/db2/GroupFinderActivity?build=1.60.1.70707",
+    "https://www.warcrafttavern.com/forever/news/all-new-zones-areas-in-wow-forever-revealed-at-blizzcon/",
+    "https://warcraft.wiki.gg/wiki/Shen'dralas",
+    "https://mein-mmo.de/wow-forever-level-guide/2/",
+    "https://lfcarry.com/guides/wow-forever-leveling"
+   ],
+   "date": "2026-11-01",
+   "conf": "unverified"
+  },
+  {
+   "name": "Zephras Isle",
+   "mapId": 2991,
+   "continent": "own map",
+   "location": "Skyborne starting island. Skyships connect Valanaar to Dalaran.",
+   "levels": {
+    "group_finder_min": 1,
+    "group_finder_max_suggested": 14,
+    "groupFinderActivityId": 1990,
+    "src": "https://wago.tools/db2/GroupFinderActivity?build=1.60.1.70707",
+    "date": "2026-10-30",
+    "conf": "game"
+   },
+   "levels_guides": {
+    "wiki": "1-12",
+    "warcraft_tavern": "1-12",
+    "restedxp_route": "1-14"
+   },
+   "subzones": [
+    {
+     "name": "Thendal Standing Stones",
+     "areaId": 17678,
+     "exploration_level": 3
+    },
+    {
+     "name": "Thendal Cave",
+     "areaId": 16673,
+     "exploration_level": 4
+    },
+    {
+     "name": "Shen'dar Highlands",
+     "areaId": 16623,
+     "exploration_level": 5
+    },
+    {
+     "name": "Shen'dar Village",
+     "areaId": 16624,
+     "exploration_level": 5
+    },
+    {
+     "name": "Bandit Hideout",
+     "areaId": 16674,
+     "exploration_level": 6
+    },
+    {
+     "name": "Falaath Village",
+     "areaId": 16636,
+     "exploration_level": 6
+    },
+    {
+     "name": "Overlook Standing Stones",
+     "areaId": 17677,
+     "exploration_level": 6
+    },
+    {
+     "name": "Windsong Lake",
+     "areaId": 16625,
+     "exploration_level": 6
+    },
+    {
+     "name": "Windsong Standing Stones",
+     "areaId": 17676,
+     "exploration_level": 6
+    },
+    {
+     "name": "East Pylon Watchtower",
+     "areaId": 17675,
+     "exploration_level": 7
+    },
+    {
+     "name": "West Pylon Watchtower",
+     "areaId": 17674,
+     "exploration_level": 7
+    },
+    {
+     "name": "Fairweather Stables",
+     "areaId": 17684,
+     "exploration_level": 8
+    },
+    {
+     "name": "Gustberry Lowlands",
+     "areaId": 16626,
+     "exploration_level": 8
+    },
+    {
+     "name": "Shriekling Den",
+     "areaId": 16672,
+     "exploration_level": 8
+    },
+    {
+     "name": "Windfield Orchard",
+     "areaId": 16663,
+     "exploration_level": 8
+    },
+    {
+     "name": "Nightclaw Cavern",
+     "areaId": 16720,
+     "exploration_level": 10
+    },
+    {
+     "name": "Rohashi Spires",
+     "areaId": 16630,
+     "exploration_level": 10
+    },
+    {
+     "name": "Sanctum of Storms",
+     "areaId": 16679,
+     "exploration_level": 10
+    },
+    {
+     "name": "Shrine of Akir",
+     "areaId": 16629,
+     "exploration_level": 10
+    },
+    {
+     "name": "Valanaar",
+     "areaId": 16638,
+     "exploration_level": 10
+    },
+    {
+     "name": "Valanaar Skydocks",
+     "areaId": 16628,
+     "exploration_level": 10
+    },
+    {
+     "name": "Ruins of Ban'aethal",
+     "areaId": 16833,
+     "exploration_level": 12
+    },
+    {
+     "name": "Shadowgale Forest",
+     "areaId": 16631,
+     "exploration_level": 12
+    },
+    {
+     "name": "Rise of Spirits",
+     "areaId": 16988,
+     "exploration_level": null
+    },
+    {
+     "name": "Skywall",
+     "areaId": 17221,
+     "exploration_level": null
+    },
+    {
+     "name": "Thendal Grove",
+     "areaId": 16622,
+     "exploration_level": null
+    },
+    {
+     "name": "Thendal Village",
+     "areaId": 16635,
+     "exploration_level": null
+    }
+   ],
+   "access": "Skyborne Heroic or Epic Pack only (wiki)",
+   "crowding_at_launch": "lower than the classic starts (pack-gated)",
+   "src": [
+    "https://wago.tools/db2/GroupFinderActivity?build=1.60.1.70707",
+    "https://wago.tools/db2/AreaTable?build=1.60.1.70707",
+    "https://wago.tools/db2/Map?build=1.60.1.70707",
+    "https://warcraft.wiki.gg/wiki/World_of_Warcraft:_Forever",
+    "https://warcraft.wiki.gg/wiki/Zephras_Isle",
+    "https://www.warcrafttavern.com/forever/guides/how-to-get-to-ironforge-from-the-zephras-isle/",
+    "https://kami-labs.fr/en/wow-forever/mise-a-jour-restedxp-wow-forever/"
+   ],
+   "date": "2026-11-01",
+   "conf": "derived"
+  },
+  {
+   "name": "Dalaran (relocated)",
+   "continent": "Eastern Kingdoms",
+   "location": "Relocated to Alterac Mountains (wiki). The client has subzones 'Dalaran' and 'Old Dalaran Ruins' (Alterac Mountains, exploration level 30) and a 'Dalaran City' map (2980).",
+   "levels": null,
+   "content": "City of Dalaran dungeon (Group Finder 28-35). Portal to Stormwind in the Violet Citadel. Skyships to Zephras Isle.",
+   "pvp": "Horde players are attacked on sight (Blizzard dev notes, Oct 16), so it's a safe-ish hub for Alliance.",
+   "src": [
+    "https://warcraft.wiki.gg/wiki/World_of_Warcraft:_Forever",
+    "https://wago.tools/db2/AreaTable?build=1.60.1.70707",
+    "https://wago.tools/db2/Map?build=1.60.1.70707",
+    "https://us.forums.blizzard.com/en/wow/t/2360696",
+    "https://www.warcrafttavern.com/forever/guides/how-to-get-to-ironforge-from-the-zephras-isle/"
+   ],
+   "date": "2026-11-01",
+   "conf": "community"
+  },
+  {
+   "name": "Expanded original zones (new client subzones)",
+   "continent": "both",
+   "items": [
+    "Wetlands: Dragonmaw Retreat (25), Excavation Site: Wetlands (26), The Drunken Dwarf",
+    "Alterac Mountains: Old Dalaran Ruins (30)",
+    "Stormwind City: Stormwind Harbor",
+    "Tirisfal Glades: Bandarion Keep, Whispering Forest, Shadowvale (8)",
+    "Un'Goro Crater: Stomping Grounds (48), The Shaper's Terrace, Pillar of Assimilation",
+    "Azshara: Thalassian Vanguard Camp (49)",
+    "Burning Steppes: Poacher's Den (56)",
+    "The Hinterlands: Martsirt (56)",
+    "Dun Morogh: Ironforge Submarine Facility (56)",
+    "Stranglethorn Vale: Sunken Hollow"
+   ],
+   "note": "Numbers are client exploration levels. The wiki says the original zones were expanded, and Blizzard says there are 1,000+ new quests.",
+   "src": [
+    "https://wago.tools/db2/AreaTable?build=1.60.1.70707",
+    "https://warcraft.wiki.gg/wiki/World_of_Warcraft:_Forever"
+   ],
+   "date": "2026-10-30",
+   "conf": "game"
+  },
+  {
+   "name": "Ruins of Gilneas",
+   "areaId": 16756,
+   "continent": "Eastern Kingdoms",
+   "note": "A zone with 9 subzones (Gilneas City, Emberstone Village, The Blackwald...) exists in the client, and so does a 'Battle for Gilneas' battleground map. No source says Gilneas is open for leveling at launch.",
+   "src": [
+    "https://wago.tools/db2/AreaTable?build=1.60.1.70707",
+    "https://wago.tools/db2/Map?build=1.60.1.70707"
+   ],
+   "date": "2026-10-30",
+   "conf": "unverified"
+  }
+ ],
+ "flight_paths": {
+  "method": "Alliance node = a TaxiNodes row with an Alliance mount (MountCreatureID_1; Stormwind is the positive control) and at least one TaxiPath link. zzOLD, Quest Path, Transport and Generic nodes are excluded.",
+  "pickup_order": [
+   {
+    "n": 1,
+    "level": "6-9",
+    "name": "Lakeshire, Redridge",
+    "taxiNodeId": 5,
+    "where": "Redridge Mountains 25.5, 59.4",
+    "who": "Human",
+    "src": [
+     "https://www.curseforge.com/wow/addons/guidelime_tugs",
+     "https://wago.tools/db2/TaxiNodes?build=1.60.1.70707"
+    ],
+    "date": "2026-11-01",
+    "conf": "community"
+   },
+   {
+    "n": 2,
+    "level": "6-11",
+    "name": "Stormwind, Elwynn",
+    "taxiNodeId": 2,
+    "where": "Stormwind City 71.3, 72.3",
+    "who": "Night Elf (after the Auberdine-Stormwind boat)",
+    "src": [
+     "https://www.curseforge.com/wow/addons/guidelime_tugs",
+     "https://wago.tools/db2/TaxiNodes?build=1.60.1.70707"
+    ],
+    "date": "2026-11-01",
+    "conf": "community"
+   },
+   {
+    "n": 3,
+    "level": "6-11",
+    "name": "Ironforge, Dun Morogh",
+    "taxiNodeId": 6,
+    "where": "Ironforge 55.5, 47.8",
+    "who": "Human and Night Elf, by tram (TUGs has no pickup step for Dwarf and Gnome)",
+    "src": [
+     "https://www.curseforge.com/wow/addons/guidelime_tugs",
+     "https://wago.tools/db2/TaxiNodes?build=1.60.1.70707"
+    ],
+    "date": "2026-11-01",
+    "conf": "community"
+   },
+   {
+    "n": 4,
+    "level": "9-11",
+    "name": "Thelsamar, Loch Modan",
+    "taxiNodeId": 8,
+    "where": "Loch Modan 33.9, 51",
+    "who": "all",
+    "src": [
+     "https://www.curseforge.com/wow/addons/guidelime_tugs",
+     "https://wago.tools/db2/TaxiNodes?build=1.60.1.70707"
+    ],
+    "date": "2026-11-01",
+    "conf": "community"
+   },
+   {
+    "n": 5,
+    "level": "11-14",
+    "name": "Auberdine, Darkshore",
+    "taxiNodeId": 26,
+    "where": "Darkshore 36.3, 45.6",
+    "who": "Human, Dwarf, Gnome",
+    "src": [
+     "https://www.curseforge.com/wow/addons/guidelime_tugs",
+     "https://wago.tools/db2/TaxiNodes?build=1.60.1.70707"
+    ],
+    "date": "2026-11-01",
+    "conf": "community"
+   },
+   {
+    "n": 6,
+    "level": "14-15",
+    "name": "Stormwind, Elwynn",
+    "taxiNodeId": 2,
+    "where": "Stormwind City 66.2, 62.4",
+    "who": "Night Elf, Gnome, Dwarf (if not yet)",
+    "src": [
+     "https://www.curseforge.com/wow/addons/guidelime_tugs",
+     "https://wago.tools/db2/TaxiNodes?build=1.60.1.70707"
+    ],
+    "date": "2026-11-01",
+    "conf": "community"
+   },
+   {
+    "n": 7,
+    "level": "14-15",
+    "name": "Sentinel Hill, Westfall",
+    "taxiNodeId": 4,
+    "where": "Westfall 56.6, 52.6",
+    "who": "all",
+    "src": [
+     "https://www.curseforge.com/wow/addons/guidelime_tugs",
+     "https://wago.tools/db2/TaxiNodes?build=1.60.1.70707"
+    ],
+    "date": "2026-11-01",
+    "conf": "community"
+   },
+   {
+    "n": 8,
+    "level": "18-20",
+    "name": "Rut'theran Village, Teldrassil",
+    "taxiNodeId": 27,
+    "where": "Teldrassil 58.4, 94",
+    "who": "Human, Dwarf, Gnome",
+    "src": [
+     "https://www.curseforge.com/wow/addons/guidelime_tugs",
+     "https://wago.tools/db2/TaxiNodes?build=1.60.1.70707"
+    ],
+    "date": "2026-11-01",
+    "conf": "community"
+   },
+   {
+    "n": 9,
+    "level": "20-22",
+    "name": "Lakeshire, Redridge",
+    "taxiNodeId": 5,
+    "where": "Redridge Mountains 30.6, 59.4",
+    "who": "Night Elf, Gnome, Dwarf",
+    "src": [
+     "https://www.curseforge.com/wow/addons/guidelime_tugs",
+     "https://wago.tools/db2/TaxiNodes?build=1.60.1.70707"
+    ],
+    "date": "2026-11-01",
+    "conf": "community"
+   },
+   {
+    "n": 10,
+    "level": "23-24",
+    "name": "Astranaar, Ashenvale",
+    "taxiNodeId": 28,
+    "where": "Ashenvale 34.59, 48.01",
+    "who": "all",
+    "src": [
+     "https://www.curseforge.com/wow/addons/guidelime_tugs",
+     "https://wago.tools/db2/TaxiNodes?build=1.60.1.70707"
+    ],
+    "date": "2026-11-01",
+    "conf": "community"
+   },
+   {
+    "n": 11,
+    "level": "24-25",
+    "name": "Darkshire, Duskwood",
+    "taxiNodeId": 12,
+    "where": "Duskwood 77.12, 44.17",
+    "who": "all",
+    "src": [
+     "https://www.curseforge.com/wow/addons/guidelime_tugs",
+     "https://wago.tools/db2/TaxiNodes?build=1.60.1.70707"
+    ],
+    "date": "2026-11-01",
+    "conf": "community"
+   },
+   {
+    "n": 12,
+    "level": "27-28",
+    "name": "Stonetalon Peak, Stonetalon Mountains",
+    "taxiNodeId": 33,
+    "where": "Stonetalon Mountains 36.45, 7.07",
+    "who": "all",
+    "src": [
+     "https://www.curseforge.com/wow/addons/guidelime_tugs",
+     "https://wago.tools/db2/TaxiNodes?build=1.60.1.70707"
+    ],
+    "date": "2026-11-01",
+    "conf": "community"
+   },
+   {
+    "n": 13,
+    "level": "29-30",
+    "name": "Menethil Harbor, Wetlands",
+    "taxiNodeId": 7,
+    "where": "Wetlands 9.5, 59.7",
+    "who": "all",
+    "src": [
+     "https://www.curseforge.com/wow/addons/guidelime_tugs",
+     "https://wago.tools/db2/TaxiNodes?build=1.60.1.70707"
+    ],
+    "date": "2026-11-01",
+    "conf": "community"
+   },
+   {
+    "n": 14,
+    "level": "29-30",
+    "name": "Refuge Pointe, Arathi",
+    "taxiNodeId": 16,
+    "where": "Arathi Highlands 45.7, 46.1",
+    "who": "all",
+    "src": [
+     "https://www.curseforge.com/wow/addons/guidelime_tugs",
+     "https://wago.tools/db2/TaxiNodes?build=1.60.1.70707"
+    ],
+    "date": "2026-11-01",
+    "conf": "community"
+   },
+   {
+    "n": 15,
+    "level": "31-32",
+    "name": "Southshore, Hillsbrad",
+    "taxiNodeId": 14,
+    "where": "Hillsbrad Foothills 49.4, 52.4",
+    "who": "all",
+    "src": [
+     "https://www.curseforge.com/wow/addons/guidelime_tugs",
+     "https://wago.tools/db2/TaxiNodes?build=1.60.1.70707"
+    ],
+    "date": "2026-11-01",
+    "conf": "community"
+   },
+   {
+    "n": 16,
+    "level": "32-33",
+    "name": "Booty Bay, Stranglethorn",
+    "taxiNodeId": 19,
+    "where": "Stranglethorn Vale 27.4, 77.6",
+    "who": "all",
+    "src": [
+     "https://www.curseforge.com/wow/addons/guidelime_tugs",
+     "https://wago.tools/db2/TaxiNodes?build=1.60.1.70707"
+    ],
+    "date": "2026-11-01",
+    "conf": "community"
+   },
+   {
+    "n": 17,
+    "level": "32-33",
+    "name": "Ratchet, The Barrens",
+    "taxiNodeId": 80,
+    "where": "The Barrens 63.0, 37.2",
+    "who": "all",
+    "src": [
+     "https://www.curseforge.com/wow/addons/guidelime_tugs",
+     "https://wago.tools/db2/TaxiNodes?build=1.60.1.70707"
+    ],
+    "date": "2026-11-01",
+    "conf": "community"
+   },
+   {
+    "n": 18,
+    "level": "34-35",
+    "name": "Talrendis Point, Azshara",
+    "taxiNodeId": 64,
+    "where": "Azshara 11.9, 77.6",
+    "who": "all",
+    "src": [
+     "https://www.curseforge.com/wow/addons/guidelime_tugs",
+     "https://wago.tools/db2/TaxiNodes?build=1.60.1.70707"
+    ],
+    "date": "2026-11-01",
+    "conf": "community"
+   },
+   {
+    "n": 19,
+    "level": "34-35",
+    "name": "Thalanaar, Feralas",
+    "taxiNodeId": 31,
+    "where": "Feralas 89.5, 45.9",
+    "who": "all",
+    "src": [
+     "https://www.curseforge.com/wow/addons/guidelime_tugs",
+     "https://wago.tools/db2/TaxiNodes?build=1.60.1.70707"
+    ],
+    "date": "2026-11-01",
+    "conf": "community"
+   },
+   {
+    "n": 20,
+    "level": "36-44",
+    "name": "Farholde Keep, Riverglades",
+    "taxiNodeId": 3276,
+    "where": null,
+    "who": "all (Forever; derived step)",
+    "src": [
+     "https://wago.tools/db2/TaxiNodes?build=1.60.1.70707",
+     "https://wago.tools/db2/TaxiPath?build=1.60.1.70707"
+    ],
+    "date": "2026-10-30",
+    "conf": "derived"
+   },
+   {
+    "n": 21,
+    "level": "36-44",
+    "name": "Powderfuse Port, Riverglades",
+    "taxiNodeId": 3275,
+    "where": null,
+    "who": "all (Forever; derived step)",
+    "src": [
+     "https://wago.tools/db2/TaxiNodes?build=1.60.1.70707",
+     "https://wago.tools/db2/TaxiPath?build=1.60.1.70707"
+    ],
+    "date": "2026-10-30",
+    "conf": "derived"
+   },
+   {
+    "n": 22,
+    "level": "38-39",
+    "name": "Theramore, Dustwallow Marsh",
+    "taxiNodeId": 32,
+    "where": "Dustwallow Marsh 67, 51",
+    "who": "all",
+    "src": [
+     "https://www.curseforge.com/wow/addons/guidelime_tugs",
+     "https://wago.tools/db2/TaxiNodes?build=1.60.1.70707"
+    ],
+    "date": "2026-11-01",
+    "conf": "community"
+   },
+   {
+    "n": 23,
+    "level": "49-51",
+    "name": "Marshal's Refuge, Un'Goro Crater",
+    "taxiNodeId": 79,
+    "where": "Un'Goro Crater 45.2, 5.8",
+    "who": "all",
+    "src": [
+     "https://www.curseforge.com/wow/addons/guidelime_tugs",
+     "https://wago.tools/db2/TaxiNodes?build=1.60.1.70707"
+    ],
+    "date": "2026-11-01",
+    "conf": "community"
+   },
+   {
+    "n": 24,
+    "level": "52-55",
+    "name": "Talonbranch Glade, Felwood",
+    "taxiNodeId": 65,
+    "where": "Felwood 62.5, 24.2",
+    "who": "all",
+    "src": [
+     "https://www.curseforge.com/wow/addons/guidelime_tugs",
+     "https://wago.tools/db2/TaxiNodes?build=1.60.1.70707"
+    ],
+    "date": "2026-11-01",
+    "conf": "community"
+   },
+   {
+    "n": 25,
+    "level": "52-55",
+    "name": "Everlook, Winterspring",
+    "taxiNodeId": 52,
+    "where": "Winterspring 61.4, 38.8",
+    "who": "all (the only way to fly into Mount Hyjal)",
+    "src": [
+     "https://www.curseforge.com/wow/addons/guidelime_tugs",
+     "https://wago.tools/db2/TaxiNodes?build=1.60.1.70707"
+    ],
+    "date": "2026-11-01",
+    "conf": "community"
+   },
+   {
+    "n": 26,
+    "level": "55-60",
+    "name": "Tainted Foothills, Mount Hyjal",
+    "taxiNodeId": 3242,
+    "where": null,
+    "who": "all (Forever; derived step)",
+    "src": [
+     "https://wago.tools/db2/TaxiNodes?build=1.60.1.70707",
+     "https://wago.tools/db2/TaxiPath?build=1.60.1.70707"
+    ],
+    "date": "2026-10-30",
+    "conf": "derived"
+   },
+   {
+    "n": 27,
+    "level": "55-60",
+    "name": "Summit of Eternity, Mount Hyjal",
+    "taxiNodeId": 559,
+    "where": null,
+    "who": "all (Forever; derived step)",
+    "src": [
+     "https://wago.tools/db2/TaxiNodes?build=1.60.1.70707",
+     "https://wago.tools/db2/TaxiPath?build=1.60.1.70707"
+    ],
+    "date": "2026-10-30",
+    "conf": "derived"
+   }
+  ],
+  "key_facts": [
+   {
+    "fact": "There's no direct flight from Stormwind to Farholde Keep. Farholde links only to Lakeshire, Thelsamar and Morgan's Vigil (630 copper each in TaxiPath.Cost) and to Powderfuse Port (330).",
+    "src": [
+     "https://wago.tools/db2/TaxiPath?build=1.60.1.70707",
+     "https://wago.tools/db2/TaxiNodes?build=1.60.1.70707"
+    ],
+    "date": "2026-10-30",
+    "conf": "game"
+   },
+   {
+    "fact": "Mount Hyjal's only flight in is Everlook to Tainted Foothills. Tainted Foothills links only to Everlook and Summit of Eternity, and both Hyjal nodes are shared with the Horde.",
+    "src": [
+     "https://wago.tools/db2/TaxiPath?build=1.60.1.70707",
+     "https://wago.tools/db2/TaxiNodes?build=1.60.1.70707"
+    ],
+    "date": "2026-10-30",
+    "conf": "game"
+   },
+   {
+    "fact": "The Alliance Powderfuse Port node (3275) links only to Farholde Keep.",
+    "src": [
+     "https://wago.tools/db2/TaxiPath?build=1.60.1.70707"
+    ],
+    "date": "2026-10-30",
+    "conf": "game"
+   },
+   {
+    "fact": "'Tidegear Coast, Dun Morogh' (node 3205) has an Alliance mount but no paths and a hide-from-map flag, so treat it as inactive.",
+    "src": [
+     "https://wago.tools/db2/TaxiNodes?build=1.60.1.70707",
+     "https://wago.tools/db2/TaxiPath?build=1.60.1.70707"
+    ],
+    "date": "2026-10-30",
+    "conf": "game"
+   },
+   {
+    "fact": "There are no flying mounts. Flight paths, boats and the mount at 40 are the travel tools.",
+    "src": [
+     "https://boostroom.com/blog/wow-forever-leveling-guide-best-route-from-level-1-to-60",
+     "https://lfcarry.com/guides/wow-forever-leveling",
+     "https://mein-mmo.de/wow-forever-level-guide/3/"
+    ],
+    "date": "2026-10-25",
+    "conf": "community"
+   },
+   {
+    "fact": "Long flight routes need their intermediate stops activated first, so pick up every flight path you pass.",
+    "src": [
+     "https://mein-mmo.de/wow-forever-level-guide/3/"
+    ],
+    "date": "2026-10-29",
+    "conf": "community"
+   }
+  ],
+  "alliance_nodes_db2": [
+   {
+    "taxiNodeId": 43,
+    "name": "Aerie Peak, The Hinterlands",
+    "continent": "Eastern Kingdoms",
+    "shared_with_horde": false,
+    "links": [
+     {
+      "to": "Chillwind Camp, Western Plaguelands",
+      "cost_copper_db2": 1020
+     },
+     {
+      "to": "Ironforge, Dun Morogh",
+      "cost_copper_db2": 730
+     },
+     {
+      "to": "Light's Hope Chapel, Eastern Plaguelands",
+      "cost_copper_db2": 1020
+     },
+     {
+      "to": "Refuge Pointe, Arathi",
+      "cost_copper_db2": 530
+     },
+     {
+      "to": "Southshore, Hillsbrad",
+      "cost_copper_db2": 330
+     }
+    ]
+   },
+   {
+    "taxiNodeId": 19,
+    "name": "Booty Bay, Stranglethorn",
+    "continent": "Eastern Kingdoms",
+    "shared_with_horde": false,
+    "links": [
+     {
+      "to": "Darkshire, Duskwood",
+      "cost_copper_db2": 330
+     },
+     {
+      "to": "Sentinel Hill, Westfall",
+      "cost_copper_db2": 530
+     },
+     {
+      "to": "Stormwind, Elwynn",
+      "cost_copper_db2": 630
+     }
+    ]
+   },
+   {
+    "taxiNodeId": 66,
+    "name": "Chillwind Camp, Western Plaguelands",
+    "continent": "Eastern Kingdoms",
+    "shared_with_horde": false,
+    "links": [
+     {
+      "to": "Aerie Peak, The Hinterlands",
+      "cost_copper_db2": 730
+     },
+     {
+      "to": "Ironforge, Dun Morogh",
+      "cost_copper_db2": 1020
+     },
+     {
+      "to": "Light's Hope Chapel, Eastern Plaguelands",
+      "cost_copper_db2": 1020
+     },
+     {
+      "to": "Southshore, Hillsbrad",
+      "cost_copper_db2": 330
+     }
+    ]
+   },
+   {
+    "taxiNodeId": 87,
+    "name": "Crown Guard Tower, Eastern Plaguelands",
+    "continent": "Eastern Kingdoms",
+    "shared_with_horde": true,
+    "links": []
+   },
+   {
+    "taxiNodeId": 12,
+    "name": "Darkshire, Duskwood",
+    "continent": "Eastern Kingdoms",
+    "shared_with_horde": false,
+    "links": [
+     {
+      "to": "Booty Bay, Stranglethorn",
+      "cost_copper_db2": 630
+     },
+     {
+      "to": "Lakeshire, Redridge",
+      "cost_copper_db2": 210
+     },
+     {
+      "to": "Nethergarde Keep, Blasted Lands",
+      "cost_copper_db2": 830
+     },
+     {
+      "to": "Sentinel Hill, Westfall",
+      "cost_copper_db2": 110
+     },
+     {
+      "to": "Stormwind, Elwynn",
+      "cost_copper_db2": 330
+     }
+    ]
+   },
+   {
+    "taxiNodeId": 86,
+    "name": "Eastwall Tower, Eastern Plaguelands",
+    "continent": "Eastern Kingdoms",
+    "shared_with_horde": true,
+    "links": []
+   },
+   {
+    "taxiNodeId": 3276,
+    "name": "Farholde Keep, Riverglades",
+    "continent": "Eastern Kingdoms",
+    "shared_with_horde": false,
+    "links": [
+     {
+      "to": "Lakeshire, Redridge",
+      "cost_copper_db2": 630
+     },
+     {
+      "to": "Morgan's Vigil, Burning Steppes",
+      "cost_copper_db2": 630
+     },
+     {
+      "to": "Powderfuse Port, Riverglades",
+      "cost_copper_db2": 330
+     },
+     {
+      "to": "Thelsamar, Loch Modan",
+      "cost_copper_db2": 630
+     }
+    ]
+   },
+   {
+    "taxiNodeId": 6,
+    "name": "Ironforge, Dun Morogh",
+    "continent": "Eastern Kingdoms",
+    "shared_with_horde": false,
+    "links": [
+     {
+      "to": "Aerie Peak, The Hinterlands",
+      "cost_copper_db2": 730
+     },
+     {
+      "to": "Chillwind Camp, Western Plaguelands",
+      "cost_copper_db2": 1020
+     },
+     {
+      "to": "Dun Baldar, Alterac Valley",
+      "cost_copper_db2": 1020
+     },
+     {
+      "to": "Light's Hope Chapel, Eastern Plaguelands",
+      "cost_copper_db2": 1020
+     },
+     {
+      "to": "Menethil Harbor, Wetlands",
+      "cost_copper_db2": 330
+     },
+     {
+      "to": "Refuge Pointe, Arathi",
+      "cost_copper_db2": 530
+     },
+     {
+      "to": "Southshore, Hillsbrad",
+      "cost_copper_db2": 330
+     },
+     {
+      "to": "Stormwind, Elwynn",
+      "cost_copper_db2": 50
+     },
+     {
+      "to": "Thelsamar, Loch Modan",
+      "cost_copper_db2": 110
+     },
+     {
+      "to": "Thorium Point, Searing Gorge",
+      "cost_copper_db2": 830
+     }
+    ]
+   },
+   {
+    "taxiNodeId": 5,
+    "name": "Lakeshire, Redridge",
+    "continent": "Eastern Kingdoms",
+    "shared_with_horde": false,
+    "links": [
+     {
+      "to": "Darkshire, Duskwood",
+      "cost_copper_db2": 330
+     },
+     {
+      "to": "Farholde Keep, Riverglades",
+      "cost_copper_db2": 630
+     },
+     {
+      "to": "Morgan's Vigil, Burning Steppes",
+      "cost_copper_db2": 830
+     },
+     {
+      "to": "Sentinel Hill, Westfall",
+      "cost_copper_db2": 110
+     },
+     {
+      "to": "Stormwind, Elwynn",
+      "cost_copper_db2": 210
+     }
+    ]
+   },
+   {
+    "taxiNodeId": 67,
+    "name": "Light's Hope Chapel, Eastern Plaguelands",
+    "continent": "Eastern Kingdoms",
+    "shared_with_horde": false,
+    "links": [
+     {
+      "to": "Aerie Peak, The Hinterlands",
+      "cost_copper_db2": 730
+     },
+     {
+      "to": "Chillwind Camp, Western Plaguelands",
+      "cost_copper_db2": 1020
+     },
+     {
+      "to": "Ironforge, Dun Morogh",
+      "cost_copper_db2": 1020
+     }
+    ]
+   },
+   {
+    "taxiNodeId": 7,
+    "name": "Menethil Harbor, Wetlands",
+    "continent": "Eastern Kingdoms",
+    "shared_with_horde": false,
+    "links": [
+     {
+      "to": "Ironforge, Dun Morogh",
+      "cost_copper_db2": 330
+     },
+     {
+      "to": "Refuge Pointe, Arathi",
+      "cost_copper_db2": 530
+     },
+     {
+      "to": "Southshore, Hillsbrad",
+      "cost_copper_db2": 330
+     },
+     {
+      "to": "Thelsamar, Loch Modan",
+      "cost_copper_db2": 110
+     }
+    ]
+   },
+   {
+    "taxiNodeId": 71,
+    "name": "Morgan's Vigil, Burning Steppes",
+    "continent": "Eastern Kingdoms",
+    "shared_with_horde": false,
+    "links": [
+     {
+      "to": "Farholde Keep, Riverglades",
+      "cost_copper_db2": 630
+     },
+     {
+      "to": "Lakeshire, Redridge",
+      "cost_copper_db2": 210
+     },
+     {
+      "to": "Nethergarde Keep, Blasted Lands",
+      "cost_copper_db2": 830
+     },
+     {
+      "to": "Stormwind, Elwynn",
+      "cost_copper_db2": 830
+     },
+     {
+      "to": "Thorium Point, Searing Gorge",
+      "cost_copper_db2": 830
+     }
+    ]
+   },
+   {
+    "taxiNodeId": 45,
+    "name": "Nethergarde Keep, Blasted Lands",
+    "continent": "Eastern Kingdoms",
+    "shared_with_horde": false,
+    "links": [
+     {
+      "to": "Darkshire, Duskwood",
+      "cost_copper_db2": 330
+     },
+     {
+      "to": "Morgan's Vigil, Burning Steppes",
+      "cost_copper_db2": 830
+     },
+     {
+      "to": "Stormwind, Elwynn",
+      "cost_copper_db2": 830
+     }
+    ]
+   },
+   {
+    "taxiNodeId": 85,
+    "name": "Northpass Tower, Eastern Plaguelands",
+    "continent": "Eastern Kingdoms",
+    "shared_with_horde": true,
+    "links": []
+   },
+   {
+    "taxiNodeId": 84,
+    "name": "Plaguewood Tower, Eastern Plaguelands",
+    "continent": "Eastern Kingdoms",
+    "shared_with_horde": true,
+    "links": [
+     {
+      "to": "Crown Guard Tower, Eastern Plaguelands",
+      "cost_copper_db2": 0
+     },
+     {
+      "to": "Eastwall Tower, Eastern Plaguelands",
+      "cost_copper_db2": 0
+     },
+     {
+      "to": "Northpass Tower, Eastern Plaguelands",
+      "cost_copper_db2": 0
+     }
+    ]
+   },
+   {
+    "taxiNodeId": 3275,
+    "name": "Powderfuse Port, Riverglades",
+    "continent": "Eastern Kingdoms",
+    "shared_with_horde": false,
+    "links": [
+     {
+      "to": "Farholde Keep, Riverglades",
+      "cost_copper_db2": 330
+     }
+    ]
+   },
+   {
+    "taxiNodeId": 16,
+    "name": "Refuge Pointe, Arathi",
+    "continent": "Eastern Kingdoms",
+    "shared_with_horde": false,
+    "links": [
+     {
+      "to": "Aerie Peak, The Hinterlands",
+      "cost_copper_db2": 730
+     },
+     {
+      "to": "Ironforge, Dun Morogh",
+      "cost_copper_db2": 530
+     },
+     {
+      "to": "Menethil Harbor, Wetlands",
+      "cost_copper_db2": 330
+     },
+     {
+      "to": "Southshore, Hillsbrad",
+      "cost_copper_db2": 330
+     },
+     {
+      "to": "Thelsamar, Loch Modan",
+      "cost_copper_db2": 110
+     }
+    ]
+   },
+   {
+    "taxiNodeId": 4,
+    "name": "Sentinel Hill, Westfall",
+    "continent": "Eastern Kingdoms",
+    "shared_with_horde": false,
+    "links": [
+     {
+      "to": "Booty Bay, Stranglethorn",
+      "cost_copper_db2": 630
+     },
+     {
+      "to": "Darkshire, Duskwood",
+      "cost_copper_db2": 330
+     },
+     {
+      "to": "Lakeshire, Redridge",
+      "cost_copper_db2": 210
+     },
+     {
+      "to": "Stormwind, Elwynn",
+      "cost_copper_db2": 110
+     }
+    ]
+   },
+   {
+    "taxiNodeId": 14,
+    "name": "Southshore, Hillsbrad",
+    "continent": "Eastern Kingdoms",
+    "shared_with_horde": false,
+    "links": [
+     {
+      "to": "Aerie Peak, The Hinterlands",
+      "cost_copper_db2": 730
+     },
+     {
+      "to": "Chillwind Camp, Western Plaguelands",
+      "cost_copper_db2": 830
+     },
+     {
+      "to": "Ironforge, Dun Morogh",
+      "cost_copper_db2": 330
+     },
+     {
+      "to": "Menethil Harbor, Wetlands",
+      "cost_copper_db2": 330
+     },
+     {
+      "to": "Refuge Pointe, Arathi",
+      "cost_copper_db2": 530
+     }
+    ]
+   },
+   {
+    "taxiNodeId": 2,
+    "name": "Stormwind, Elwynn",
+    "continent": "Eastern Kingdoms",
+    "shared_with_horde": false,
+    "links": [
+     {
+      "to": "Booty Bay, Stranglethorn",
+      "cost_copper_db2": 630
+     },
+     {
+      "to": "Darkshire, Duskwood",
+      "cost_copper_db2": 330
+     },
+     {
+      "to": "Ironforge, Dun Morogh",
+      "cost_copper_db2": 50
+     },
+     {
+      "to": "Lakeshire, Redridge",
+      "cost_copper_db2": 210
+     },
+     {
+      "to": "Morgan's Vigil, Burning Steppes",
+      "cost_copper_db2": 830
+     },
+     {
+      "to": "Nethergarde Keep, Blasted Lands",
+      "cost_copper_db2": 830
+     },
+     {
+      "to": "Sentinel Hill, Westfall",
+      "cost_copper_db2": 110
+     }
+    ]
+   },
+   {
+    "taxiNodeId": 8,
+    "name": "Thelsamar, Loch Modan",
+    "continent": "Eastern Kingdoms",
+    "shared_with_horde": false,
+    "links": [
+     {
+      "to": "Farholde Keep, Riverglades",
+      "cost_copper_db2": 630
+     },
+     {
+      "to": "Ironforge, Dun Morogh",
+      "cost_copper_db2": 110
+     },
+     {
+      "to": "Menethil Harbor, Wetlands",
+      "cost_copper_db2": 330
+     },
+     {
+      "to": "Refuge Pointe, Arathi",
+      "cost_copper_db2": 530
+     }
+    ]
+   },
+   {
+    "taxiNodeId": 74,
+    "name": "Thorium Point, Searing Gorge",
+    "continent": "Eastern Kingdoms",
+    "shared_with_horde": false,
+    "links": [
+     {
+      "to": "Ironforge, Dun Morogh",
+      "cost_copper_db2": 830
+     },
+     {
+      "to": "Morgan's Vigil, Burning Steppes",
+      "cost_copper_db2": 830
+     }
+    ]
+   },
+   {
+    "taxiNodeId": 28,
+    "name": "Astranaar, Ashenvale",
+    "continent": "Kalimdor",
+    "shared_with_horde": false,
+    "links": [
+     {
+      "to": "Auberdine, Darkshore",
+      "cost_copper_db2": 330
+     },
+     {
+      "to": "Stonetalon Peak, Stonetalon Mountains",
+      "cost_copper_db2": 330
+     },
+     {
+      "to": "Talrendis Point, Azshara",
+      "cost_copper_db2": 730
+     }
+    ]
+   },
+   {
+    "taxiNodeId": 26,
+    "name": "Auberdine, Darkshore",
+    "continent": "Kalimdor",
+    "shared_with_horde": false,
+    "links": [
+     {
+      "to": "Astranaar, Ashenvale",
+      "cost_copper_db2": 330
+     },
+     {
+      "to": "Feathermoon, Feralas",
+      "cost_copper_db2": 730
+     },
+     {
+      "to": "Moonglade",
+      "cost_copper_db2": 830
+     },
+     {
+      "to": "Nijel's Point, Desolace",
+      "cost_copper_db2": 530
+     },
+     {
+      "to": "Rut'theran Village, Teldrassil",
+      "cost_copper_db2": 0
+     },
+     {
+      "to": "Stonetalon Peak, Stonetalon Mountains",
+      "cost_copper_db2": 330
+     },
+     {
+      "to": "Talonbranch Glade, Felwood",
+      "cost_copper_db2": 730
+     },
+     {
+      "to": "Talrendis Point, Azshara",
+      "cost_copper_db2": 730
+     },
+     {
+      "to": "Theramore, Dustwallow Marsh",
+      "cost_copper_db2": 630
+     }
+    ]
+   },
+   {
+    "taxiNodeId": 73,
+    "name": "Cenarion Hold, Silithus",
+    "continent": "Kalimdor",
+    "shared_with_horde": false,
+    "links": [
+     {
+      "to": "Feathermoon, Feralas",
+      "cost_copper_db2": 730
+     },
+     {
+      "to": "Gadgetzan, Tanaris",
+      "cost_copper_db2": 730
+     },
+     {
+      "to": "Marshal's Refuge, Un'Goro Crater",
+      "cost_copper_db2": 830
+     }
+    ]
+   },
+   {
+    "taxiNodeId": 52,
+    "name": "Everlook, Winterspring",
+    "continent": "Kalimdor",
+    "shared_with_horde": false,
+    "links": [
+     {
+      "to": "Moonglade",
+      "cost_copper_db2": 830
+     },
+     {
+      "to": "Tainted Foothills, Mount Hyjal",
+      "cost_copper_db2": 330
+     },
+     {
+      "to": "Talonbranch Glade, Felwood",
+      "cost_copper_db2": 730
+     },
+     {
+      "to": "Talrendis Point, Azshara",
+      "cost_copper_db2": 730
+     }
+    ]
+   },
+   {
+    "taxiNodeId": 41,
+    "name": "Feathermoon, Feralas",
+    "continent": "Kalimdor",
+    "shared_with_horde": false,
+    "links": [
+     {
+      "to": "Auberdine, Darkshore",
+      "cost_copper_db2": 730
+     },
+     {
+      "to": "Cenarion Hold, Silithus",
+      "cost_copper_db2": 1030
+     },
+     {
+      "to": "Nijel's Point, Desolace",
+      "cost_copper_db2": 730
+     },
+     {
+      "to": "Thalanaar, Feralas",
+      "cost_copper_db2": 430
+     }
+    ]
+   },
+   {
+    "taxiNodeId": 39,
+    "name": "Gadgetzan, Tanaris",
+    "continent": "Kalimdor",
+    "shared_with_horde": false,
+    "links": [
+     {
+      "to": "Cenarion Hold, Silithus",
+      "cost_copper_db2": 1020
+     },
+     {
+      "to": "Marshal's Refuge, Un'Goro Crater",
+      "cost_copper_db2": 830
+     },
+     {
+      "to": "Thalanaar, Feralas",
+      "cost_copper_db2": 430
+     },
+     {
+      "to": "Theramore, Dustwallow Marsh",
+      "cost_copper_db2": 630
+     }
+    ]
+   },
+   {
+    "taxiNodeId": 79,
+    "name": "Marshal's Refuge, Un'Goro Crater",
+    "continent": "Kalimdor",
+    "shared_with_horde": true,
+    "links": [
+     {
+      "to": "Cenarion Hold, Silithus",
+      "cost_copper_db2": 1030
+     },
+     {
+      "to": "Gadgetzan, Tanaris",
+      "cost_copper_db2": 730
+     }
+    ]
+   },
+   {
+    "taxiNodeId": 49,
+    "name": "Moonglade",
+    "continent": "Kalimdor",
+    "shared_with_horde": false,
+    "links": [
+     {
+      "to": "Auberdine, Darkshore",
+      "cost_copper_db2": 830
+     },
+     {
+      "to": "Everlook, Winterspring",
+      "cost_copper_db2": 1020
+     },
+     {
+      "to": "Talonbranch Glade, Felwood",
+      "cost_copper_db2": 730
+     }
+    ]
+   },
+   {
+    "taxiNodeId": 62,
+    "name": "Nighthaven, Moonglade",
+    "continent": "Kalimdor",
+    "shared_with_horde": false,
+    "links": [
+     {
+      "to": "Rut'theran Village, Teldrassil",
+      "cost_copper_db2": 0
+     }
+    ]
+   },
+   {
+    "taxiNodeId": 37,
+    "name": "Nijel's Point, Desolace",
+    "continent": "Kalimdor",
+    "shared_with_horde": false,
+    "links": [
+     {
+      "to": "Auberdine, Darkshore",
+      "cost_copper_db2": 530
+     },
+     {
+      "to": "Feathermoon, Feralas",
+      "cost_copper_db2": 730
+     },
+     {
+      "to": "Stonetalon Peak, Stonetalon Mountains",
+      "cost_copper_db2": 330
+     },
+     {
+      "to": "Theramore, Dustwallow Marsh",
+      "cost_copper_db2": 530
+     }
+    ]
+   },
+   {
+    "taxiNodeId": 80,
+    "name": "Ratchet, The Barrens",
+    "continent": "Kalimdor",
+    "shared_with_horde": true,
+    "links": [
+     {
+      "to": "Talrendis Point, Azshara",
+      "cost_copper_db2": 730
+     },
+     {
+      "to": "Theramore, Dustwallow Marsh",
+      "cost_copper_db2": 630
+     }
+    ]
+   },
+   {
+    "taxiNodeId": 27,
+    "name": "Rut'theran Village, Teldrassil",
+    "continent": "Kalimdor",
+    "shared_with_horde": false,
+    "links": [
+     {
+      "to": "Auberdine, Darkshore",
+      "cost_copper_db2": 0
+     }
+    ]
+   },
+   {
+    "taxiNodeId": 33,
+    "name": "Stonetalon Peak, Stonetalon Mountains",
+    "continent": "Kalimdor",
+    "shared_with_horde": false,
+    "links": [
+     {
+      "to": "Astranaar, Ashenvale",
+      "cost_copper_db2": 330
+     },
+     {
+      "to": "Auberdine, Darkshore",
+      "cost_copper_db2": 330
+     },
+     {
+      "to": "Nijel's Point, Desolace",
+      "cost_copper_db2": 530
+     }
+    ]
+   },
+   {
+    "taxiNodeId": 559,
+    "name": "Summit of Eternity, Mount Hyjal",
+    "continent": "Kalimdor",
+    "shared_with_horde": true,
+    "links": [
+     {
+      "to": "Tainted Foothills, Mount Hyjal",
+      "cost_copper_db2": 510
+     }
+    ]
+   },
+   {
+    "taxiNodeId": 3242,
+    "name": "Tainted Foothills, Mount Hyjal",
+    "continent": "Kalimdor",
+    "shared_with_horde": true,
+    "links": [
+     {
+      "to": "Everlook, Winterspring",
+      "cost_copper_db2": 1020
+     },
+     {
+      "to": "Summit of Eternity, Mount Hyjal",
+      "cost_copper_db2": 510
+     }
+    ]
+   },
+   {
+    "taxiNodeId": 65,
+    "name": "Talonbranch Glade, Felwood",
+    "continent": "Kalimdor",
+    "shared_with_horde": false,
+    "links": [
+     {
+      "to": "Auberdine, Darkshore",
+      "cost_copper_db2": 730
+     },
+     {
+      "to": "Everlook, Winterspring",
+      "cost_copper_db2": 1020
+     },
+     {
+      "to": "Moonglade",
+      "cost_copper_db2": 1020
+     },
+     {
+      "to": "Talrendis Point, Azshara",
+      "cost_copper_db2": 730
+     }
+    ]
+   },
+   {
+    "taxiNodeId": 64,
+    "name": "Talrendis Point, Azshara",
+    "continent": "Kalimdor",
+    "shared_with_horde": false,
+    "links": [
+     {
+      "to": "Astranaar, Ashenvale",
+      "cost_copper_db2": 330
+     },
+     {
+      "to": "Auberdine, Darkshore",
+      "cost_copper_db2": 730
+     },
+     {
+      "to": "Everlook, Winterspring",
+      "cost_copper_db2": 1030
+     },
+     {
+      "to": "Ratchet, The Barrens",
+      "cost_copper_db2": 110
+     },
+     {
+      "to": "Talonbranch Glade, Felwood",
+      "cost_copper_db2": 730
+     },
+     {
+      "to": "Theramore, Dustwallow Marsh",
+      "cost_copper_db2": 630
+     }
+    ]
+   },
+   {
+    "taxiNodeId": 31,
+    "name": "Thalanaar, Feralas",
+    "continent": "Kalimdor",
+    "shared_with_horde": false,
+    "links": [
+     {
+      "to": "Feathermoon, Feralas",
+      "cost_copper_db2": 630
+     },
+     {
+      "to": "Gadgetzan, Tanaris",
+      "cost_copper_db2": 730
+     },
+     {
+      "to": "Theramore, Dustwallow Marsh",
+      "cost_copper_db2": 730
+     }
+    ]
+   },
+   {
+    "taxiNodeId": 32,
+    "name": "Theramore, Dustwallow Marsh",
+    "continent": "Kalimdor",
+    "shared_with_horde": false,
+    "links": [
+     {
+      "to": "Auberdine, Darkshore",
+      "cost_copper_db2": 630
+     },
+     {
+      "to": "Gadgetzan, Tanaris",
+      "cost_copper_db2": 730
+     },
+     {
+      "to": "Nijel's Point, Desolace",
+      "cost_copper_db2": 530
+     },
+     {
+      "to": "Ratchet, The Barrens",
+      "cost_copper_db2": 110
+     },
+     {
+      "to": "Talrendis Point, Azshara",
+      "cost_copper_db2": 730
+     },
+     {
+      "to": "Thalanaar, Feralas",
+      "cost_copper_db2": 430
+     }
+    ]
+   }
+  ],
+  "src": [
+   "https://wago.tools/db2/TaxiNodes?build=1.60.1.70707",
+   "https://wago.tools/db2/TaxiPath?build=1.60.1.70707",
+   "https://www.curseforge.com/wow/addons/guidelime_tugs"
+  ],
+  "date": "2026-10-30",
+  "conf": "game"
+ },
+ "boats_and_portals": [
+  {
+   "route": "Stormwind Harbor <-> Auberdine (Darkshore)",
+   "new_in_forever": true,
+   "note": "Used at 9-11, 16-18 and 22-23 in TUGs; the Darkshore dock is at 30.8, 41. The client has a 'Stormwind Harbor' subzone.",
+   "src": [
+    "https://warcraft.wiki.gg/wiki/World_of_Warcraft:_Forever",
+    "https://www.curseforge.com/wow/addons/guidelime_tugs",
+    "https://lfcarry.com/guides/wow-forever-leveling",
+    "https://wago.tools/db2/AreaTable?build=1.60.1.70707"
+   ],
+   "date": "2026-11-01",
+   "conf": "community"
+  },
+  {
+   "route": "Southshore <-> Auberdine / Menethil",
+   "new_in_forever": true,
+   "note": "Wiki: 'Southshore -> Auberdine/Darkshore' is new. Warcraft Tavern: the Menethil-Auberdine boat stops at Southshore. TUGs 31-32 takes 'the boat to Southshore' from Wetlands.",
+   "src": [
+    "https://warcraft.wiki.gg/wiki/World_of_Warcraft:_Forever",
+    "https://www.warcrafttavern.com/forever/guides/the-ruins-of-lordaeron/",
+    "https://www.curseforge.com/wow/addons/guidelime_tugs"
+   ],
+   "date": "2026-11-01",
+   "conf": "community"
+  },
+  {
+   "route": "Theramore Isle <-> Southshore",
+   "new_in_forever": true,
+   "note": "Listed as new on the wiki.",
+   "src": [
+    "https://warcraft.wiki.gg/wiki/World_of_Warcraft:_Forever"
+   ],
+   "date": "2026-11-01",
+   "conf": "community"
+  },
+  {
+   "route": "Valanaar Skydocks (Zephras Isle) <-> Dalaran",
+   "new_in_forever": true,
+   "note": "Skyship. The client has 'Dalaran Skycuter' (3217) and 'Mulgore Skycuter' (3218) map rows.",
+   "src": [
+    "https://warcraft.wiki.gg/wiki/World_of_Warcraft:_Forever",
+    "https://www.warcrafttavern.com/forever/guides/how-to-get-to-ironforge-from-the-zephras-isle/",
+    "https://www.curseforge.com/wow/addons/guidelime_tugs",
+    "https://wago.tools/db2/Map?build=1.60.1.70707"
+   ],
+   "date": "2026-11-01",
+   "conf": "community"
+  },
+  {
+   "route": "Dalaran -> Stormwind portal",
+   "new_in_forever": true,
+   "note": "Violet Citadel, north side near the dock. You arrive in the Stormwind Mage Tower. Whether there's a portal from Stormwind to Dalaran is not confirmed.",
+   "src": [
+    "https://www.warcrafttavern.com/forever/guides/how-to-get-to-ironforge-from-the-zephras-isle/"
+   ],
+   "date": null,
+   "conf": "community"
+  },
+  {
+   "route": "Powderfuse Port (Riverglades)",
+   "new_in_forever": true,
+   "note": "Neutral goblin port; the wiki lists it as a neutral transport. Its sea destination isn't stated in any source read.",
+   "src": [
+    "https://warcraft.wiki.gg/wiki/World_of_Warcraft:_Forever",
+    "https://www.warcrafttavern.com/forever/news/all-new-zones-areas-in-wow-forever-revealed-at-blizzcon/"
+   ],
+   "date": "2026-11-01",
+   "conf": "unverified"
+  },
+  {
+   "route": "Classic routes still running",
+   "new_in_forever": false,
+   "note": "Menethil <-> Auberdine, Menethil <-> Theramore, Booty Bay <-> Ratchet, Rut'theran <-> Auberdine, the Feathermoon ferry and the Deeprun Tram. TUGs uses all of them.",
+   "src": [
+    "https://warcraft.wiki.gg/wiki/World_of_Warcraft:_Forever",
+    "https://www.curseforge.com/wow/addons/guidelime_tugs"
+   ],
+   "date": "2026-11-01",
+   "conf": "community"
+  }
+ ],
+ "pvp_danger_zones": {
+  "method": "Derived from client flight nodes: 'contested' means both factions have an active flight path in the zone; 'enemy home' means only the Horde has one. Forever-specific Horde traffic from dungeon access routes (Method, Warcraft Tavern) is added on top.",
+  "zones": [
+   {
+    "zone": "Silverpine Forest + Tirisfal Glades (Ruins of Lordaeron trip)",
+    "rating": "very high",
+    "why": "Horde-only flight paths (The Sepulcher, Undercity). Warcraft Tavern calls the Alliance trip 'rather tricky' on PvP, with sparse spirit healers.",
+    "on_route": "20-22 (optional)",
+    "group_finder_band": "8-24",
+    "src": [
+     "https://wago.tools/db2/TaxiNodes?build=1.60.1.70707",
+     "https://wago.tools/db2/GroupFinderActivity?build=1.60.1.70707",
+     "https://www.warcrafttavern.com/forever/guides/the-ruins-of-lordaeron/"
+    ],
+    "date": "2026-10-30",
+    "conf": "derived"
+   },
+   {
+    "zone": "Riverglades",
+    "rating": "very high",
+    "why": "Alliance Farholde Keep vs Horde Rog'mar flight paths, around the neutral goblin Powderfuse Port. Krol'dok is a 'contested dungeon' (Warcraft Tavern).",
+    "on_route": "36-44",
+    "group_finder_band": "33-54",
+    "src": [
+     "https://wago.tools/db2/TaxiNodes?build=1.60.1.70707",
+     "https://wago.tools/db2/TaxiPath?build=1.60.1.70707",
+     "https://wago.tools/db2/GroupFinderActivity?build=1.60.1.70707",
+     "https://www.warcrafttavern.com/forever/news/all-new-zones-areas-in-wow-forever-revealed-at-blizzcon/"
+    ],
+    "date": "2026-10-30",
+    "conf": "derived"
+   },
+   {
+    "zone": "Mount Hyjal",
+    "rating": "very high",
+    "why": "Both flight paths are shared by both factions, and it's the 60 endgame zone everyone goes to.",
+    "on_route": "55-60",
+    "group_finder_band": "55-60",
+    "src": [
+     "https://wago.tools/db2/TaxiNodes?build=1.60.1.70707",
+     "https://wago.tools/db2/TaxiPath?build=1.60.1.70707",
+     "https://wago.tools/db2/GroupFinderActivity?build=1.60.1.70707"
+    ],
+    "date": "2026-10-30",
+    "conf": "derived"
+   },
+   {
+    "zone": "Stranglethorn Vale",
+    "rating": "very high",
+    "why": "Booty Bay is shared, and the Horde also has Grom'gol.",
+    "on_route": "32-34, 38-39, 41-44",
+    "group_finder_band": "28-50",
+    "src": [
+     "https://wago.tools/db2/TaxiNodes?build=1.60.1.70707",
+     "https://wago.tools/db2/TaxiPath?build=1.60.1.70707",
+     "https://wago.tools/db2/GroupFinderActivity?build=1.60.1.70707"
+    ],
+    "date": "2026-10-30",
+    "conf": "derived"
+   },
+   {
+    "zone": "Badlands",
+    "rating": "very high",
+    "why": "Horde-only flight path (Kargath).",
+    "on_route": "40-43 (Uldaman)",
+    "group_finder_band": "33-50",
+    "src": [
+     "https://wago.tools/db2/TaxiNodes?build=1.60.1.70707",
+     "https://wago.tools/db2/TaxiPath?build=1.60.1.70707",
+     "https://wago.tools/db2/GroupFinderActivity?build=1.60.1.70707"
+    ],
+    "date": "2026-10-30",
+    "conf": "derived"
+   },
+   {
+    "zone": "Swamp of Sorrows",
+    "rating": "very high",
+    "why": "Horde-only flight path (Stonard).",
+    "on_route": "41-44",
+    "group_finder_band": "33-50",
+    "src": [
+     "https://wago.tools/db2/TaxiNodes?build=1.60.1.70707",
+     "https://wago.tools/db2/TaxiPath?build=1.60.1.70707",
+     "https://wago.tools/db2/GroupFinderActivity?build=1.60.1.70707"
+    ],
+    "date": "2026-10-30",
+    "conf": "derived"
+   },
+   {
+    "zone": "Burning Steppes",
+    "rating": "very high",
+    "why": "Morgan's Vigil vs Flame Crest, at the Blackrock Mountain dungeons.",
+    "on_route": "55-60",
+    "group_finder_band": "48-60",
+    "src": [
+     "https://wago.tools/db2/TaxiNodes?build=1.60.1.70707",
+     "https://wago.tools/db2/TaxiPath?build=1.60.1.70707",
+     "https://wago.tools/db2/GroupFinderActivity?build=1.60.1.70707"
+    ],
+    "date": "2026-10-30",
+    "conf": "derived"
+   },
+   {
+    "zone": "Hillsbrad Foothills",
+    "rating": "high",
+    "why": "Southshore vs Tarren Mill. The City of Dalaran quest giver is in Southshore.",
+    "on_route": "31-32",
+    "group_finder_band": "18-34",
+    "src": [
+     "https://wago.tools/db2/TaxiNodes?build=1.60.1.70707",
+     "https://wago.tools/db2/TaxiPath?build=1.60.1.70707",
+     "https://wago.tools/db2/GroupFinderActivity?build=1.60.1.70707"
+    ],
+    "date": "2026-10-30",
+    "conf": "derived"
+   },
+   {
+    "zone": "Arathi Highlands",
+    "rating": "high",
+    "why": "Refuge Pointe vs Hammerfall. Horde Excavation Site groups set out from Hammerfall (Method).",
+    "on_route": "29-30, 35-37",
+    "group_finder_band": "28-44",
+    "src": [
+     "https://wago.tools/db2/TaxiNodes?build=1.60.1.70707",
+     "https://wago.tools/db2/GroupFinderActivity?build=1.60.1.70707",
+     "https://www.method.gg/wow-forever/dungeons/excavation-site-wetlands"
+    ],
+    "date": "2026-10-30",
+    "conf": "derived"
+   },
+   {
+    "zone": "Ashenvale",
+    "rating": "high",
+    "why": "Astranaar vs Zoram'gar and Splintertree.",
+    "on_route": "23-24, 27-28, 34-35",
+    "group_finder_band": "18-34",
+    "src": [
+     "https://wago.tools/db2/TaxiNodes?build=1.60.1.70707",
+     "https://wago.tools/db2/TaxiPath?build=1.60.1.70707",
+     "https://wago.tools/db2/GroupFinderActivity?build=1.60.1.70707"
+    ],
+    "date": "2026-10-30",
+    "conf": "derived"
+   },
+   {
+    "zone": "Stonetalon Mountains",
+    "rating": "high",
+    "why": "Stonetalon Peak vs Sun Rock Retreat.",
+    "on_route": "27-28 (flight path)",
+    "group_finder_band": "13-32",
+    "src": [
+     "https://wago.tools/db2/TaxiNodes?build=1.60.1.70707",
+     "https://wago.tools/db2/TaxiPath?build=1.60.1.70707",
+     "https://wago.tools/db2/GroupFinderActivity?build=1.60.1.70707"
+    ],
+    "date": "2026-10-30",
+    "conf": "derived"
+   },
+   {
+    "zone": "The Barrens (Ratchet)",
+    "rating": "high",
+    "why": "Ratchet is shared; Crossroads and Camp Taurajo are Horde.",
+    "on_route": "32-33 (flight path)",
+    "group_finder_band": "8-30",
+    "src": [
+     "https://wago.tools/db2/TaxiNodes?build=1.60.1.70707",
+     "https://wago.tools/db2/TaxiPath?build=1.60.1.70707",
+     "https://wago.tools/db2/GroupFinderActivity?build=1.60.1.70707"
+    ],
+    "date": "2026-10-30",
+    "conf": "derived"
+   },
+   {
+    "zone": "Thousand Needles",
+    "rating": "high",
+    "why": "Horde-only flight path (Freewind Post).",
+    "on_route": "34-35",
+    "group_finder_band": "23-40",
+    "src": [
+     "https://wago.tools/db2/TaxiNodes?build=1.60.1.70707",
+     "https://wago.tools/db2/TaxiPath?build=1.60.1.70707",
+     "https://wago.tools/db2/GroupFinderActivity?build=1.60.1.70707"
+    ],
+    "date": "2026-10-30",
+    "conf": "derived"
+   },
+   {
+    "zone": "Desolace",
+    "rating": "high",
+    "why": "Nijel's Point vs Shadowprey. The Gelkis and Magram quests now require 35 (Blizzard, Oct 8).",
+    "on_route": "off route",
+    "group_finder_band": "28-44",
+    "src": [
+     "https://wago.tools/db2/TaxiNodes?build=1.60.1.70707",
+     "https://wago.tools/db2/GroupFinderActivity?build=1.60.1.70707",
+     "https://us.forums.blizzard.com/en/wow/t/2360696"
+    ],
+    "date": "2026-10-30",
+    "conf": "derived"
+   },
+   {
+    "zone": "Dustwallow Marsh",
+    "rating": "high",
+    "why": "Theramore vs Brackenwall.",
+    "on_route": "38-39",
+    "group_finder_band": "33-50",
+    "src": [
+     "https://wago.tools/db2/TaxiNodes?build=1.60.1.70707",
+     "https://wago.tools/db2/TaxiPath?build=1.60.1.70707",
+     "https://wago.tools/db2/GroupFinderActivity?build=1.60.1.70707"
+    ],
+    "date": "2026-10-30",
+    "conf": "derived"
+   },
+   {
+    "zone": "Tanaris",
+    "rating": "high",
+    "why": "Gadgetzan is shared.",
+    "on_route": "41-47",
+    "group_finder_band": "38-54",
+    "src": [
+     "https://wago.tools/db2/TaxiNodes?build=1.60.1.70707",
+     "https://wago.tools/db2/TaxiPath?build=1.60.1.70707",
+     "https://wago.tools/db2/GroupFinderActivity?build=1.60.1.70707"
+    ],
+    "date": "2026-10-30",
+    "conf": "derived"
+   },
+   {
+    "zone": "Feralas",
+    "rating": "high",
+    "why": "Feathermoon and Thalanaar vs Camp Mojache.",
+    "on_route": "44-45",
+    "group_finder_band": "38-54",
+    "src": [
+     "https://wago.tools/db2/TaxiNodes?build=1.60.1.70707",
+     "https://wago.tools/db2/TaxiPath?build=1.60.1.70707",
+     "https://wago.tools/db2/GroupFinderActivity?build=1.60.1.70707"
+    ],
+    "date": "2026-10-30",
+    "conf": "derived"
+   },
+   {
+    "zone": "The Hinterlands",
+    "rating": "high",
+    "why": "Aerie Peak vs Revantusk.",
+    "on_route": "45-47",
+    "group_finder_band": "38-54",
+    "src": [
+     "https://wago.tools/db2/TaxiNodes?build=1.60.1.70707",
+     "https://wago.tools/db2/TaxiPath?build=1.60.1.70707",
+     "https://wago.tools/db2/GroupFinderActivity?build=1.60.1.70707"
+    ],
+    "date": "2026-10-30",
+    "conf": "derived"
+   },
+   {
+    "zone": "Searing Gorge",
+    "rating": "high",
+    "why": "Thorium Point is shared.",
+    "on_route": "47-49",
+    "group_finder_band": "43-60",
+    "src": [
+     "https://wago.tools/db2/TaxiNodes?build=1.60.1.70707",
+     "https://wago.tools/db2/TaxiPath?build=1.60.1.70707",
+     "https://wago.tools/db2/GroupFinderActivity?build=1.60.1.70707"
+    ],
+    "date": "2026-10-30",
+    "conf": "derived"
+   },
+   {
+    "zone": "Un'Goro Crater",
+    "rating": "high",
+    "why": "Marshal's Refuge is shared.",
+    "on_route": "49-51",
+    "group_finder_band": "45-60",
+    "src": [
+     "https://wago.tools/db2/TaxiNodes?build=1.60.1.70707",
+     "https://wago.tools/db2/TaxiPath?build=1.60.1.70707",
+     "https://wago.tools/db2/GroupFinderActivity?build=1.60.1.70707"
+    ],
+    "date": "2026-10-30",
+    "conf": "derived"
+   },
+   {
+    "zone": "Felwood + Winterspring",
+    "rating": "high",
+    "why": "Talonbranch vs Bloodvenom; Everlook is shared.",
+    "on_route": "52-55",
+    "group_finder_band": "46-60",
+    "src": [
+     "https://wago.tools/db2/TaxiNodes?build=1.60.1.70707",
+     "https://wago.tools/db2/TaxiPath?build=1.60.1.70707",
+     "https://wago.tools/db2/GroupFinderActivity?build=1.60.1.70707"
+    ],
+    "date": "2026-10-30",
+    "conf": "derived"
+   },
+   {
+    "zone": "Azshara",
+    "rating": "high",
+    "why": "Talrendis Point vs Valormok.",
+    "on_route": "34-35 (flight path), Blackmaw Hold",
+    "group_finder_band": "43-60",
+    "src": [
+     "https://wago.tools/db2/TaxiNodes?build=1.60.1.70707",
+     "https://wago.tools/db2/TaxiPath?build=1.60.1.70707",
+     "https://wago.tools/db2/GroupFinderActivity?build=1.60.1.70707"
+    ],
+    "date": "2026-10-30",
+    "conf": "derived"
+   },
+   {
+    "zone": "Eastern Plaguelands + Silithus",
+    "rating": "high",
+    "why": "Light's Hope, the EPL towers and Cenarion Hold are shared.",
+    "on_route": "56-60",
+    "group_finder_band": "53-63",
+    "src": [
+     "https://wago.tools/db2/TaxiNodes?build=1.60.1.70707",
+     "https://wago.tools/db2/TaxiPath?build=1.60.1.70707",
+     "https://wago.tools/db2/GroupFinderActivity?build=1.60.1.70707"
+    ],
+    "date": "2026-10-30",
+    "conf": "derived"
+   },
+   {
+    "zone": "Wetlands, Loch Modan, Dun Morogh",
+    "rating": "medium (new in Forever)",
+    "why": "Alliance-only flight paths, but Horde Hall of Thanes groups cross Silverpine, Hillsbrad, Arathi, Wetlands, Loch Modan and Dun Morogh, and Horde Excavation Site groups come into Wetlands (Method).",
+    "on_route": "9-18, 29-33",
+    "group_finder_band": "18-34",
+    "src": [
+     "https://wago.tools/db2/TaxiNodes?build=1.60.1.70707",
+     "https://wago.tools/db2/GroupFinderActivity?build=1.60.1.70707",
+     "https://www.method.gg/wow-forever/dungeons/hall-of-thanes",
+     "https://www.method.gg/wow-forever/dungeons/excavation-site-wetlands"
+    ],
+    "date": "2026-10-30",
+    "conf": "derived"
+   },
+   {
+    "zone": "Elwynn, Westfall, Redridge, Duskwood, Darkshore, Teldrassil",
+    "rating": "low",
+    "why": "Alliance-only flight paths. Low isn't safe: Horde can still walk in.",
+    "on_route": "1-31",
+    "src": [
+     "https://wago.tools/db2/TaxiNodes?build=1.60.1.70707"
+    ],
+    "date": "2026-10-30",
+    "conf": "derived"
+   }
+  ],
+  "safe_spots": [
+   {
+    "fact": "Dalaran: Horde players are attacked on sight (Blizzard, Oct 16).",
+    "src": [
+     "https://us.forums.blizzard.com/en/wow/t/2360696"
+    ],
+    "date": "2026-10-16",
+    "conf": "blizzard"
+   }
+  ],
+  "layering": {
+   "fact": "Layering stays at launch ('there will always be some amount of layering', Clay Stone, Oct 23). Layer assignment weighs friends, language and PvP balance, so a group or guild usually shares a layer. Zone borders and leaving a group can still move you to another layer.",
+   "src": [
+    "https://kami-labs.fr/en/wow-forever/wow-forever-layering-correctifs/"
+   ],
+   "date": "2026-10-25",
+   "conf": "community"
+  }
+ },
+ "xp_facts": {
+  "total_xp_1_to_60": {
+   "value": 4084700,
+   "src": [
+    "https://www.warcrafttavern.com/forever/guides/experience/"
+   ],
+   "date": null,
+   "conf": "community"
+  },
+  "rested": [
+   {
+    "fact": "Rested XP builds at 5% of your current level's requirement per 8 hours in an inn or city. It caps at 150% (30 bubbles) and takes about 10 days to fill.",
+    "src": [
+     "https://www.warcrafttavern.com/forever/guides/experience/",
+     "https://mein-mmo.de/wow-forever-level-guide/3/"
+    ],
+    "date": "2026-10-29",
+    "conf": "community"
+   },
+   {
+    "fact": "Rested doubles XP from kills only. Quest turn-ins and exploration don't use it, so for a 6+ hour-a-day quester it's a small factor. It matters most on grind segments and alts.",
+    "src": [
+     "https://www.warcrafttavern.com/forever/guides/experience/",
+     "https://mein-mmo.de/wow-forever-level-guide/"
+    ],
+    "date": "2026-10-29",
+    "conf": "community"
+   },
+   {
+    "fact": "The Legacy talent 'Well Rested' is in the client (spellId 1225478). Warcraft Tavern: +4% per rank to build rate and cap. mein-mmo: +20% cap and +20% build rate.",
+    "spellId": 1225478,
+    "src": [
+     "https://wago.tools/db2/SpellName?build=1.60.1.70707",
+     "https://www.warcrafttavern.com/forever/guides/experience/",
+     "https://mein-mmo.de/wow-forever-level-guide/3/"
+    ],
+    "date": "2026-10-29",
+    "conf": "community",
+    "ids_conf": "game"
+   },
+   {
+    "fact": "Cozy Sleeping Bag (itemId 211527, in client). Its buff Well-Rested (spellId 429959) is +1% XP per stack in the client (aura 200, value 1), up to 3 stacks (Warcraft Tavern). It lasts through death, and the bag counts as a rested area while you're logged out. It comes from a scavenger hunt starting at level 14 in Westfall for Alliance.",
+    "itemId": 211527,
+    "spellId": 429959,
+    "src": [
+     "https://wago.tools/db2/ItemSparse?build=1.60.1.70707",
+     "https://wago.tools/db2/SpellEffect?build=1.60.1.70707",
+     "https://www.warcrafttavern.com/forever/guides/experience/",
+     "https://warcraft.wiki.gg/wiki/World_of_Warcraft:_Forever",
+     "https://mein-mmo.de/wow-forever-level-guide/3/"
+    ],
+    "date": "2026-11-01",
+    "conf": "community",
+    "ids_conf": "game"
+   },
+   {
+    "fact": "Camp Tent (Leatherworking, spellId 1307230 in client) gives a rested-XP buff at camp. Warcraft Tavern: lasts through death, 1 hour. mein-mmo: 5% of a level, refreshable every hour.",
+    "spellId": 1307230,
+    "src": [
+     "https://wago.tools/db2/SpellName?build=1.60.1.70707",
+     "https://www.warcrafttavern.com/forever/guides/experience/",
+     "https://mein-mmo.de/wow-forever-level-guide/3/"
+    ],
+    "date": "2026-10-29",
+    "conf": "community",
+    "ids_conf": "game"
+   }
+  ],
+  "food": {
+   "fact": "Client spell 'Well Fed XP Boost' (spellId 1243969): 'Experience gained from kills increased by 5%' (aura 200, value 5). Warcraft Tavern: about 15 minutes, lost on death. mein-mmo: most cook-made food gives it.",
+   "spellId": 1243969,
+   "src": [
+    "https://wago.tools/db2/SpellEffect?build=1.60.1.70707",
+    "https://wago.tools/db2/SpellName?build=1.60.1.70707",
+    "https://www.warcrafttavern.com/forever/guides/experience/",
+    "https://mein-mmo.de/wow-forever-level-guide/3/",
+    "https://lfcarry.com/guides/wow-forever-leveling"
+   ],
+   "date": "2026-10-29",
+   "conf": "game"
+  },
+  "dungeon": [
+   {
+    "fact": "'Dungeon quests now reward 50% less extra experience beyond normal quest values.' Only the Forever bonus was cut; base quest XP is unchanged.",
+    "date": "2026-10-01",
+    "src": [
+     "https://us.forums.blizzard.com/en/wow/t/2360696",
+     "https://kami-labs.fr/en/wow-forever/beta-wow-forever-xp-donjons-coupee/"
+    ],
+    "conf": "blizzard"
+   },
+   {
+    "fact": "XP from dungeon creature kills went up about 20%. A bug that awarded party kill XP by the highest-level member was fixed: XP now uses your own level, as in Classic Era. A member far above the mob's level still gets none.",
+    "date": "2026-10-08",
+    "src": [
+     "https://us.forums.blizzard.com/en/wow/t/2360696",
+     "https://www.warcrafttavern.com/forever/news/experience-from-dungeon-kills-is-going-up-in-the-wow-forever-beta/"
+    ],
+    "conf": "blizzard"
+   },
+   {
+    "fact": "Aggrend: with the fix and the 20% increase, 'the leveling rates in dungeons will be very close, if not equal to the speed you can level with optimal questing play.'",
+    "date": "2026-10-08",
+    "src": [
+     "https://www.warcrafttavern.com/forever/news/experience-from-dungeon-kills-is-going-up-in-the-wow-forever-beta/",
+     "https://x.com/AggrendWoW/status/2108238985848123826"
+    ],
+    "conf": "blizzard"
+   },
+   {
+    "fact": "Most dungeon XP comes from its one-time quests. Without them a run pays a fraction, and repeat runs pay much less than questing.",
+    "src": [
+     "https://www.warcrafttavern.com/forever/guides/dungeons/",
+     "https://kami-labs.fr/en/wow-forever/leveling-donjons-wow-forever/",
+     "https://kami-labs.fr/en/wow-forever/guide-donjons-restedxp-wow-forever/"
+    ],
+    "date": "2026-10-18",
+    "conf": "community"
+   },
+   {
+    "fact": "Beta quest XP for Excavation Site (Method): Songblade Search 6,150; Horrors in the Highland 6,150; Lost in the Thicket Things 4,900; Highland Hides 1,150; Lost Relic Carry 1,150.",
+    "src": [
+     "https://www.method.gg/wow-forever/dungeons/excavation-site-wetlands"
+    ],
+    "date": "2026-10-15",
+    "conf": "community"
+   }
+  ],
+  "quest_vs_grind": [
+   {
+    "fact": "Questing is the main method; dungeons and rested XP supplement it (Boostroom, LFCarry). Warcraft Tavern: AoE grinding is 'reduced' compared to Classic, especially for Mages.",
+    "src": [
+     "https://www.warcrafttavern.com/forever/guides/experience/",
+     "https://boostroom.com/blog/wow-forever-leveling-guide-best-route-from-level-1-to-60",
+     "https://lfcarry.com/guides/wow-forever-leveling"
+    ],
+    "date": "2026-10-25",
+    "conf": "community"
+   },
+   {
+    "fact": "Quests more than 5 levels below you lose 10-20% XP for each extra level. Gray mobs give 0 XP. Repeatable quests usually give none.",
+    "src": [
+     "https://www.warcrafttavern.com/forever/guides/experience/"
+    ],
+    "date": null,
+    "conf": "community"
+   },
+   {
+    "fact": "Kill credit goes to the first player or group to damage a mob, so in a crowded zone, group up to share tags.",
+    "src": [
+     "https://www.warcrafttavern.com/forever/guides/experience/",
+     "https://mein-mmo.de/wow-forever-level-guide/"
+    ],
+    "date": "2026-10-29",
+    "conf": "community"
+   },
+   {
+    "fact": "Party of 5: kill XP is divided by 5 and multiplied by 1.4 (a 100 XP solo kill gives 28 each). Quest turn-in XP isn't affected by grouping.",
+    "src": [
+     "https://www.warcrafttavern.com/forever/guides/experience/"
+    ],
+    "date": null,
+    "conf": "community"
+   },
+   {
+    "fact": "TUGs adds short targeted grinds from 36 on ('grind till 36 and 3/4', 'grind on the elementals for 6-10 bars'), because its 36-60 is the Classic route.",
+    "src": [
+     "https://www.curseforge.com/wow/addons/guidelime_tugs"
+    ],
+    "date": "2026-11-01",
+    "conf": "community"
+   },
+   {
+    "fact": "Under level 10, releasing at the spirit healer is free. From 10 on, run back to your corpse to avoid resurrection sickness and extra durability loss. TUGs uses deliberate death-skips early.",
+    "src": [
+     "https://mein-mmo.de/wow-forever-level-guide/3/",
+     "https://www.curseforge.com/wow/addons/guidelime_tugs"
+    ],
+    "date": "2026-10-29",
+    "conf": "community"
+   }
+  ]
+ },
+ "launch_night_plan": {
+  "launch": {
+   "pst": "2026-11-04 15:00",
+   "central": "2026-11-04 17:00",
+   "utc": "2026-11-04 23:00",
+   "early_access": false,
+   "src": [
+    "https://warcraft.wiki.gg/wiki/World_of_Warcraft:_Forever",
+    "https://lfcarry.com/guides/wow-forever-leveling"
+   ],
+   "date": "2026-10-25",
+   "conf": "community"
+  },
+  "before_launch": [
+   {
+    "step": "Install Guidelime (CurseForge 327139) and the TUGs guide (CurseForge 335816; Forever file updated 2026-11-01).",
+    "src": [
+     "https://www.curseforge.com/wow/addons/guidelime_tugs",
+     "https://www.curseforge.com/wow/addons/guidelime"
+    ],
+    "date": "2026-11-01",
+    "conf": "community"
+   },
+   {
+    "step": "Don't rely on Questie for new quests: its quest data comes from Classic, so new Forever quests have no markers.",
+    "src": [
+     "https://kami-labs.fr/en/wow-forever/addons-leveling-wow-forever/"
+    ],
+    "date": "2026-10-11",
+    "conf": "community"
+   },
+   {
+    "step": "Decide your start: Skyborne (Zephras Isle) should be less crowded because it's pack-gated (it needs the Heroic pack or higher). All other Alliance starts share three classic zones.",
+    "src": [
+     "https://warcraft.wiki.gg/wiki/World_of_Warcraft:_Forever",
+     "https://kami-labs.fr/en/wow-forever/wow-forever-layering-correctifs/"
+    ],
+    "date": "2026-11-01",
+    "conf": "derived"
+   },
+   {
+    "step": "Group with Olympus guildmates from the first minute: layer assignment weighs friends and guild.",
+    "src": [
+     "https://kami-labs.fr/en/wow-forever/wow-forever-layering-correctifs/"
+    ],
+    "date": "2026-10-25",
+    "conf": "derived"
+   }
+  ],
+  "first_2_hours": [
+   {
+    "step": "Log in at 15:00 PST and load the TUGs 1-6 guide for your race (Northshire, Coldridge Valley, Shadowglen or Skyborne).",
+    "src": [
+     "https://www.curseforge.com/wow/addons/guidelime_tugs"
+    ],
+    "date": "2026-11-01",
+    "conf": "community"
+   },
+   {
+    "step": "Join a group with whoever is next to you for kill quests, because kill credit goes to the first player or group to tag. In a full start zone this saves the most time.",
+    "src": [
+     "https://www.warcrafttavern.com/forever/guides/experience/"
+    ],
+    "date": null,
+    "conf": "derived"
+   },
+   {
+    "step": "Take the profession-card quest reward TUGs names (Skinning or Mining) and learn it. TUGs also has you train First Aid, and Cooking on Teldrassil.",
+    "src": [
+     "https://www.curseforge.com/wow/addons/guidelime_tugs"
+    ],
+    "date": "2026-11-01",
+    "conf": "community"
+   },
+   {
+    "step": "Use the death-skips TUGs marks ('Die on purpose and ress up at the Ghost Healer'). They're free before level 10.",
+    "src": [
+     "https://www.curseforge.com/wow/addons/guidelime_tugs",
+     "https://mein-mmo.de/wow-forever-level-guide/3/"
+    ],
+    "date": "2026-11-01",
+    "conf": "community"
+   },
+   {
+    "step": "Set your hearthstone where TUGs says: Elwynn 43.8, 65.8 / Dun Morogh 47.4, 52.5 / Teldrassil 55.6, 59.8 / Zephras Isle 43, 43.2.",
+    "src": [
+     "https://www.curseforge.com/wow/addons/guidelime_tugs"
+    ],
+    "date": "2026-11-01",
+    "conf": "community"
+   },
+   {
+    "step": "Keep cooked food on hand for Well Fed XP Boost (+5% kill XP, spellId 1243969). Camping unlocks around level 5, and profession camp buffs need skill 20, so push one profession to 20 early.",
+    "src": [
+     "https://wago.tools/db2/SpellEffect?build=1.60.1.70707",
+     "https://warcraft.wiki.gg/wiki/World_of_Warcraft:_Forever",
+     "https://mein-mmo.de/wow-forever-level-guide/3/"
+    ],
+    "date": "2026-10-29",
+    "conf": "community"
+   },
+   {
+    "step": "Take every flight path you pass. Human: Lakeshire during 6-9 Elwynn. Night Elf: Auberdine, then the boat to Stormwind.",
+    "src": [
+     "https://www.curseforge.com/wow/addons/guidelime_tugs"
+    ],
+    "date": "2026-11-01",
+    "conf": "community"
+   },
+   {
+    "step": "Checkpoints: (A) finish TUGs 1-6, then (B) work through the 6-9, 6-11 or 6-12 guide. No source has timed Forever launch-night pace, so there's no level-per-hour target here.",
+    "src": [
+     "https://www.curseforge.com/wow/addons/guidelime_tugs",
+     "https://kami-labs.fr/en/wow-forever/addons-leveling-wow-forever/"
+    ],
+    "date": "2026-11-01",
+    "conf": "derived"
+   }
+  ]
+ },
+ "conflicts": [
+  {
+   "topic": "Dungeon level ranges",
+   "detail": "Client Group Finder bands differ from the wiki and Warcraft Tavern (Deadmines 17-26 / 18-24 / 15-22; Stockade 24-32 / 26-32 / 25-29; Uldaman 41-51 / 44-50 / 36-45).",
+   "kept": "Both. Group Finder is the in-game listing band; the guide ranges are 'recommended'.",
+   "src": [
+    "https://wago.tools/db2/GroupFinderActivity?build=1.60.1.70707",
+    "https://warcraft.wiki.gg/wiki/World_of_Warcraft:_Forever",
+    "https://www.warcrafttavern.com/forever/guides/dungeons/"
+   ]
+  },
+  {
+   "topic": "Excavation Site: Wetlands range",
+   "detail": "Blizzard Oct 1: 26-31. Wiki, Warcraft Tavern list, RestedXP: 24-29. Method and the client: 26-33.",
+   "kept": "client 26-33 (newest build)",
+   "src": [
+    "https://wago.tools/db2/GroupFinderActivity?build=1.60.1.70707",
+    "https://us.forums.blizzard.com/en/wow/t/2360696",
+    "https://www.method.gg/wow-forever/dungeons/excavation-site-wetlands",
+    "https://warcraft.wiki.gg/wiki/World_of_Warcraft:_Forever"
+   ]
+  },
+  {
+   "topic": "Hall of Thanes range",
+   "detail": "13-18 (wiki, Warcraft Tavern, RestedXP) vs 13-20 (client, Method).",
+   "kept": "client 13-20",
+   "src": [
+    "https://wago.tools/db2/GroupFinderActivity?build=1.60.1.70707",
+    "https://www.method.gg/wow-forever/dungeons/hall-of-thanes",
+    "https://warcraft.wiki.gg/wiki/World_of_Warcraft:_Forever"
+   ]
+  },
+  {
+   "topic": "City of Dalaran range",
+   "detail": "28-33 (wiki, Warcraft Tavern list) vs 28-35 (client).",
+   "kept": "client 28-35",
+   "src": [
+    "https://wago.tools/db2/GroupFinderActivity?build=1.60.1.70707",
+    "https://warcraft.wiki.gg/wiki/World_of_Warcraft:_Forever",
+    "https://www.warcrafttavern.com/forever/guides/dungeons/"
+   ]
+  },
+  {
+   "topic": "Group XP penalty",
+   "detail": "The Warcraft Tavern XP guide says Forever added bigger penalties for higher-level group members. Blizzard's Oct 8 notes fixed exactly that (the highest-level bug); XP now uses your own level, as in Classic Era.",
+   "kept": "Blizzard (newer, official)",
+   "src": [
+    "https://www.warcrafttavern.com/forever/guides/experience/",
+    "https://us.forums.blizzard.com/en/wow/t/2360696"
+   ]
+  },
+  {
+   "topic": "Well Rested Legacy values",
+   "detail": "+4% per rank (Warcraft Tavern) vs +20% cap and rate (mein-mmo). These agree if it has 5 ranks, which is unverified.",
+   "kept": "both, as community",
+   "src": [
+    "https://www.warcrafttavern.com/forever/guides/experience/",
+    "https://mein-mmo.de/wow-forever-level-guide/3/",
+    "https://wago.tools/db2/SpellName?build=1.60.1.70707"
+   ]
+  },
+  {
+   "topic": "Skyborne start range",
+   "detail": "1-12 (wiki, Warcraft Tavern, LFCarry, TUGs 6-12) vs 1-14 (client Group Finder, RestedXP route) vs 1-10 (mein-mmo).",
+   "kept": "plan around 1-12 per TUGs; the client lists up to 14",
+   "src": [
+    "https://wago.tools/db2/GroupFinderActivity?build=1.60.1.70707",
+    "https://warcraft.wiki.gg/wiki/World_of_Warcraft:_Forever",
+    "https://kami-labs.fr/en/wow-forever/mise-a-jour-restedxp-wow-forever/",
+    "https://mein-mmo.de/wow-forever-level-guide/2/",
+    "https://www.curseforge.com/wow/addons/guidelime_tugs"
+   ]
+  },
+  {
+   "topic": "Riverglades levels and quest count",
+   "detail": "Client Group Finder 33-54, hub exploration 36-44, guides 35-45 or 30-45. Devs said 150+ quests (Sept); LFCarry says nearly 200 (Oct 25).",
+   "kept": "client levels; '150+' quests",
+   "src": [
+    "https://wago.tools/db2/GroupFinderActivity?build=1.60.1.70707",
+    "https://wago.tools/db2/AreaTable?build=1.60.1.70707",
+    "https://www.warcrafttavern.com/forever/news/all-new-zones-areas-in-wow-forever-revealed-at-blizzcon/",
+    "https://lfcarry.com/guides/wow-forever-leveling",
+    "https://mein-mmo.de/wow-forever-level-guide/2/"
+   ]
+  },
+  {
+   "topic": "Mount Hyjal level",
+   "detail": "Client Group Finder 55-60 vs mein-mmo '60'.",
+   "kept": "client 55-60",
+   "src": [
+    "https://wago.tools/db2/GroupFinderActivity?build=1.60.1.70707",
+    "https://mein-mmo.de/wow-forever-level-guide/2/"
+   ]
+  },
+  {
+   "topic": "Shen'dralas level",
+   "detail": "~30-50 (Warcraft Tavern, assumed), 45-55 (mein-mmo), none announced (LFCarry). The client has no level data.",
+   "kept": "no level yet; treat it as unknown until launch",
+   "src": [
+    "https://www.warcrafttavern.com/forever/news/all-new-zones-areas-in-wow-forever-revealed-at-blizzcon/",
+    "https://mein-mmo.de/wow-forever-level-guide/2/",
+    "https://lfcarry.com/guides/wow-forever-leveling",
+    "https://wago.tools/db2/AreaTable?build=1.60.1.70707"
+   ]
+  },
+  {
+   "topic": "Hall of Thanes map drop",
+   "detail": "Dark Iron Spy (Warcraft Tavern, matching TUGs' Dark Iron Map step) vs Ironband's Compound Dark Iron dwarves (Mobalytics, seen only in search).",
+   "kept": "Warcraft Tavern + TUGs",
+   "src": [
+    "https://www.warcrafttavern.com/forever/guides/hall-of-thanes-quests/",
+    "https://www.curseforge.com/wow/addons/guidelime_tugs"
+   ]
+  }
+ ],
+ "open_questions": [
+  "The Drowned City, Krol'dok Stronghold, Alcaz Island Prison, Blackmaw Hold and Shaper's Terrace have no instance Map, GroupFinderActivity or LFGDungeons rows in build 1.60.1.70707, and 6 pages of the wago hotfix feed showed none. Their level ranges are pre-launch guide numbers (unverified) until launch data appears.",
+  "No Forever-specific route exists above 35: TUGs 36-60 has zero Forever-range quest IDs (Classic fallback) and RestedXP ships its 35-60 Forever routes after launch. Riverglades and Mount Hyjal as route steps are derived, not tested.",
+  "TUGs Blackfathom Deeps and Excavation Site steps are placeholders, 34-35 Ashenvale has gaps, and no TUGs file covers 35-36 or 53-55.",
+  "No measured Forever 1-60 time exists (Kami Labs). The LFCarry ~150 h figure is a Classic analogue, and launch-night pace is unknown.",
+  "Shen'dralas: level range, entrance, hubs and flight paths are unknown. The client has no Group Finder row and exploration level 0 everywhere.",
+  "Fastest Alliance access to Ruins of Lordaeron: Warcraft Tavern gives the Southshore-Silverpine-Tirisfal road. Whether there's a portal from Stormwind to Dalaran (which would shorten it) is unconfirmed.",
+  "Powderfuse Port's boat destination isn't stated in any source read.",
+  "The Tidegear Coast (Dun Morogh) flight node exists but is unlinked and hidden from the map. Is it inactive, or for later content?",
+  "Ruins of Gilneas (zone plus subzones) and a 'Manor Mistmantle' instance map (3109) are in the client, but no source says either is open at launch.",
+  "Season of Discovery-era instances (Demon Fall Canyon, Karazhan Crypts, Crystal Vale and others) are in the client Group Finder table, but no Forever source lists them. They're treated as not in Forever.",
+  "The Playfulls Oct 30 datamine wasn't found by search, so the newest hotfix-level changes to routes or XP may be missing.",
+  "Mobalytics and Icy Veins returned HTTP 403 and Reddit refused the fetch, so they're not read (source policy: no bypass).",
+  "Whether Meeting Stones can summon (that would change the Ruins of Lordaeron plan on PvP) isn't stated by any source read. Method only notes that one exists at Excavation Site.",
+  "Spell 'Talented' (1225474) is in the client: is the Legacy 'talents from level 9' perk live at launch? That's for the class agents.",
+  "Crowding ratings are derived. No population or layer-cap numbers are published."
+ ]
+}

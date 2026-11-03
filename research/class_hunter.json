@@ -1,0 +1,1064 @@
+{
+ "class": "Hunter",
+ "checked": "2026-11-01",
+ "summary": "Forever's Hunter is a pet-and-hawk class. Beast Mastery's Summon Hawk (16th point, level 25) keeps two hawks fighting next to your pet. Aimed Shot is baseline at 20 (2 s cast, 6 s cooldown shared with Multi-Shot). Survival is now a real melee spec (Predator's Edge, Expose Prey, Lacerating Strikes). The Oct 28 hotfix roughly halved Aspect of the Hawk ranks 1-5 and Trueshot Aura ranks 1-4. That is a leveling nerf. Whether the level-60 ranks changed too (older data: Hawk 120, Trueshot 50) is unresolved, so check the tooltips at 58 and 60. Guides still rate BM the best leveling spec. Hunter was also the most-played beta class, so expect competition for gear and raid spots.",
+ "ratings": {
+  "leveling": "S",
+  "solo_safety_pvp_realm": "A",
+  "raid_dps_or_role": "A",
+  "gold_farming": "A",
+  "group_demand": "C",
+  "notes": "leveling: conquestcapped (Oct 29) rates BM S, 'best leveling spec in the game'; WT, Method, maxroll and wowforeverguides all level BM. raid: conquestcapped rates Survival S and BM/MM A for PvE, but it graded before the Oct 28 hotfix and the beta never went past 30. the solo-safety, gold-farming and group-demand grades are derived from the kit: pet tank, Feign Death (30 s), in-combat traps (30 s), no interrupts (Blizzard), and LFCarry's Mining/Skinning gold path. the group-demand grade is C because Hunter was ~15.5% of the beta, the most-played class (GameRant, unnamed stats), and raid-wide Trueshot Aura only adds Ranged Attack Power, so it mainly helps other hunters.",
+  "src": [
+   "https://conquestcapped.com/guides/wow-forever/wow-forever-tier-list/",
+   "https://conquestcapped.com/guides/wow-forever/wow-forever-hunter-leveling/",
+   "https://www.warcrafttavern.com/forever/guides/hunter-leveling/",
+   "https://www.method.gg/wow-forever/wow-forever-hunter-leveling-guide-and-talents",
+   "https://maxroll.gg/wow-forever/class-guides/hunter-leveling-guide",
+   "https://wowforeverguides.com/leveling/hunter",
+   "https://lfcarry.com/guides/wow-forever-hunter-pve",
+   "https://gamerant.com/world-of-warcraft-wow-forever-hunter-nerfs/",
+   "https://news.blizzard.com/en-us/article/24301515/"
+  ]
+ },
+ "alliance_races": [
+  {
+   "race": "Human",
+   "verdict": "best",
+   "why": "Best fit for a PvP-realm racer. Method's top Alliance pick; maxroll picks Human for leveling and world PvP. Ruthless crit also reaches your pet, since pets inherit 100% of your crit. Will to Survive breaks a rogue's stun-lock. The Human Hunter combo is new in Forever.",
+   "racials": [
+    "Ruthless: +1% crit chance with all spells and attacks (was 2%, Oct 26)",
+    "The Human Spirit: +10% Spirit (was 5%, Oct 26)",
+    "Will to Survive: instant, 3 min cooldown, removes all Stun effects",
+    "Perception: instant, 3 min cooldown, greatly increases stealth detection for 20 sec"
+   ],
+   "start_zone": "Elwynn Forest",
+   "src": [
+    "https://www.method.gg/wow-forever/wow-forever-hunter-leveling-guide-and-talents",
+    "https://maxroll.gg/wow-forever/class-guides/hunter-leveling-guide",
+    "https://www.warcrafttavern.com/forever/guides/hunter/",
+    "https://www.warcrafttavern.com/forever/news/changes-to-racial-abilities-in-wow-forever-ahead-of-name-reservations/",
+    "wago.tools DB2 1.60.1.70707 + client DBCache.bin 2026-11-01",
+    "https://talentsforever.com/export/hunter.json"
+   ],
+   "conf": "community"
+  },
+  {
+   "race": "Night Elf",
+   "verdict": "good",
+   "why": "A close second; the pick for raw PvE damage. conquestcapped calls it the strongest race for pure leveling speed, maxroll the best for level-60 DPS, and WT lists it for PvE. Elune's Light is a 3 min burst that your pet's crit inherits. Shadowmeld hides you from passing gankers and drops threat.",
+   "racials": [
+    "Elune's Light: instant, 3 min cooldown, +10% crit chance with all spells and attacks for 15 sec",
+    "Shadowmeld: 10 sec cooldown out of combat, 2 min if used in combat; lasts until you move",
+    "Quickness: +1% dodge, +2% movement speed",
+    "Wisp Spirit: +75% movement speed as a wisp after death"
+   ],
+   "start_zone": "Teldrassil",
+   "src": [
+    "https://conquestcapped.com/guides/wow-forever/wow-forever-hunter-leveling/",
+    "https://maxroll.gg/wow-forever/class-guides/hunter-leveling-guide",
+    "https://www.warcrafttavern.com/forever/guides/hunter/",
+    "wago.tools DB2 1.60.1.70707 + client DBCache.bin 2026-11-01",
+    "https://talentsforever.com/export/hunter.json"
+   ],
+   "conf": "community"
+  },
+  {
+   "race": "Dwarf",
+   "verdict": "good",
+   "why": "Big Game Hunter adds 5% damage against beasts, which conquestcapped calls the most common leveling mobs. WT rates the reworked Stoneform very good in PvP: it cleanses rogue bleeds and poisons. The vanilla Gun Specialization and Frost Resistance are gone.",
+   "racials": [
+    "Big Game Hunter: +5% damage dealt versus Beasts",
+    "Artisan's Precision: +1% hit with spells and attacks (added Oct 26; replaced Earth Fury)",
+    "Stoneform: instant, 3 min cooldown, removes and grants immunity to Bleed/Poison/Disease, -10% Physical damage taken for 8 sec",
+    "Find Treasure: shows nearby treasure on the minimap"
+   ],
+   "start_zone": "Dun Morogh",
+   "src": [
+    "https://conquestcapped.com/guides/wow-forever/wow-forever-hunter-leveling/",
+    "https://www.warcrafttavern.com/forever/guides/hunter/",
+    "https://lfcarry.com/guides/wow-forever-hunter",
+    "https://www.warcrafttavern.com/forever/news/changes-to-racial-abilities-in-wow-forever-ahead-of-name-reservations/",
+    "wago.tools DB2 1.60.1.70707 + client DBCache.bin 2026-11-01",
+    "https://talentsforever.com/export/hunter.json"
+   ],
+   "conf": "community"
+  },
+  {
+   "race": "High Order Skyborne",
+   "verdict": "good",
+   "why": "The Alliance Skyborne; the Heroic pack unlocks it, so it's open if you own one. conquestcapped lists it for faster regen between pulls (Read Leyline) plus 2% haste. It is the least proven option: maxroll doesn't recommend it. It starts on its own island for levels 1-12 (LFCarry).",
+   "racials": [
+    "Wind Blessed: +2% spell, melee and ranged haste (was 3%, Oct 26)",
+    "Read Leyline: 2 sec cast, 2 min cooldown, +50% health and mana regen for 15 sec; at a Ley Line also grants Attuned (100%; 1 hour per the Oct 26 dev notes, but the client tooltip says 15 min); not usable with Innervate; Attuned is removed on entering a raid",
+    "Walk on Air: instant, 1.5 min cooldown, glide for 10 sec",
+    "Elemental Insight: +5% damage dealt versus Elementals"
+   ],
+   "start_zone": "Zephras Isle",
+   "src": [
+    "https://conquestcapped.com/guides/wow-forever/wow-forever-hunter-leveling/",
+    "https://lfcarry.com/guides/wow-forever-hunter",
+    "https://www.warcrafttavern.com/forever/news/changes-to-racial-abilities-in-wow-forever-ahead-of-name-reservations/",
+    "https://us.forums.blizzard.com/en/wow/t/wow-forever-beta-development-notes-%E2%80%93-updated-october-26/2360696",
+    "wago.tools DB2 1.60.1.70707 + client DBCache.bin 2026-11-01",
+    "https://talentsforever.com/export/hunter.json",
+    "https://warcraft.wiki.gg/wiki/Patch_1.60.1"
+   ],
+   "conf": "community"
+  }
+ ],
+ "leveling": {
+  "spec": "Beast Mastery (33) into Marksmanship (18)",
+  "why": "Every written guide levels BM: your pet tanks, and from 25 two hawks fight beside it. The milestones match WT and conquestcapped: Summon Hawk at 25 (gold medal, 'best single point in the tree'), Intimidation at 30, Bestial Wrath at 40. Pathfinding moved to row 3 in the Oct 30 hotfix, so it goes at 20-21, the level you learn Aspect of the Cheetah. Older orders that take it in the first 10 points no longer fit the tree. After 40, MM crit and Intellect talents (Lethal Attacks, Careful Aim, Mortal Shots) also feed your pet, which inherits 100% of your crit. Talented (Legacy perk, 5 ranks) grants points at levels 9/8/7/6/5, but the class total stays capped at 51 (TraitCurrency SourcedMax=51). With N ranks, take entry k at level (10+k-N) and finish at 60-N.",
+  "talent_order": [
+   {
+    "level": 10,
+    "tree": "Beast Mastery",
+    "talent": "Deadly Aspects",
+    "rank": 1
+   },
+   {
+    "level": 11,
+    "tree": "Beast Mastery",
+    "talent": "Deadly Aspects",
+    "rank": 2
+   },
+   {
+    "level": 12,
+    "tree": "Beast Mastery",
+    "talent": "Deadly Aspects",
+    "rank": 3
+   },
+   {
+    "level": 13,
+    "tree": "Beast Mastery",
+    "talent": "Deadly Aspects",
+    "rank": 4
+   },
+   {
+    "level": 14,
+    "tree": "Beast Mastery",
+    "talent": "Deadly Aspects",
+    "rank": 5
+   },
+   {
+    "level": 15,
+    "tree": "Beast Mastery",
+    "talent": "Focused Fire",
+    "rank": 1
+   },
+   {
+    "level": 16,
+    "tree": "Beast Mastery",
+    "talent": "Focused Fire",
+    "rank": 2
+   },
+   {
+    "level": 17,
+    "tree": "Beast Mastery",
+    "talent": "Improved Revive Pet",
+    "rank": 1
+   },
+   {
+    "level": 18,
+    "tree": "Beast Mastery",
+    "talent": "Improved Revive Pet",
+    "rank": 2
+   },
+   {
+    "level": 19,
+    "tree": "Beast Mastery",
+    "talent": "Endurance Training",
+    "rank": 1
+   },
+   {
+    "level": 20,
+    "tree": "Beast Mastery",
+    "talent": "Pathfinding",
+    "rank": 1
+   },
+   {
+    "level": 21,
+    "tree": "Beast Mastery",
+    "talent": "Pathfinding",
+    "rank": 2
+   },
+   {
+    "level": 22,
+    "tree": "Beast Mastery",
+    "talent": "Unleashed Fury",
+    "rank": 1
+   },
+   {
+    "level": 23,
+    "tree": "Beast Mastery",
+    "talent": "Unleashed Fury",
+    "rank": 2
+   },
+   {
+    "level": 24,
+    "tree": "Beast Mastery",
+    "talent": "Unleashed Fury",
+    "rank": 3
+   },
+   {
+    "level": 25,
+    "tree": "Beast Mastery",
+    "talent": "Summon Hawk",
+    "rank": 1
+   },
+   {
+    "level": 26,
+    "tree": "Beast Mastery",
+    "talent": "Unleashed Fury",
+    "rank": 4
+   },
+   {
+    "level": 27,
+    "tree": "Beast Mastery",
+    "talent": "Unleashed Fury",
+    "rank": 5
+   },
+   {
+    "level": 28,
+    "tree": "Beast Mastery",
+    "talent": "Bestial Swiftness",
+    "rank": 1
+   },
+   {
+    "level": 29,
+    "tree": "Beast Mastery",
+    "talent": "Ferocity",
+    "rank": 1
+   },
+   {
+    "level": 30,
+    "tree": "Beast Mastery",
+    "talent": "Intimidation",
+    "rank": 1
+   },
+   {
+    "level": 31,
+    "tree": "Beast Mastery",
+    "talent": "Bestial Discipline",
+    "rank": 1
+   },
+   {
+    "level": 32,
+    "tree": "Beast Mastery",
+    "talent": "Bestial Discipline",
+    "rank": 2
+   },
+   {
+    "level": 33,
+    "tree": "Beast Mastery",
+    "talent": "Ferocity",
+    "rank": 2
+   },
+   {
+    "level": 34,
+    "tree": "Beast Mastery",
+    "talent": "Ferocity",
+    "rank": 3
+   },
+   {
+    "level": 35,
+    "tree": "Beast Mastery",
+    "talent": "Ferocity",
+    "rank": 4
+   },
+   {
+    "level": 36,
+    "tree": "Beast Mastery",
+    "talent": "Ferocity",
+    "rank": 5
+   },
+   {
+    "level": 37,
+    "tree": "Beast Mastery",
+    "talent": "Frenzy",
+    "rank": 1
+   },
+   {
+    "level": 38,
+    "tree": "Beast Mastery",
+    "talent": "Frenzy",
+    "rank": 2
+   },
+   {
+    "level": 39,
+    "tree": "Beast Mastery",
+    "talent": "Frenzy",
+    "rank": 3
+   },
+   {
+    "level": 40,
+    "tree": "Beast Mastery",
+    "talent": "Bestial Wrath",
+    "rank": 1
+   },
+   {
+    "level": 41,
+    "tree": "Beast Mastery",
+    "talent": "Frenzy",
+    "rank": 4
+   },
+   {
+    "level": 42,
+    "tree": "Beast Mastery",
+    "talent": "Frenzy",
+    "rank": 5
+   },
+   {
+    "level": 43,
+    "tree": "Marksmanship",
+    "talent": "Lethal Attacks",
+    "rank": 1
+   },
+   {
+    "level": 44,
+    "tree": "Marksmanship",
+    "talent": "Lethal Attacks",
+    "rank": 2
+   },
+   {
+    "level": 45,
+    "tree": "Marksmanship",
+    "talent": "Lethal Attacks",
+    "rank": 3
+   },
+   {
+    "level": 46,
+    "tree": "Marksmanship",
+    "talent": "Lethal Attacks",
+    "rank": 4
+   },
+   {
+    "level": 47,
+    "tree": "Marksmanship",
+    "talent": "Lethal Attacks",
+    "rank": 5
+   },
+   {
+    "level": 48,
+    "tree": "Marksmanship",
+    "talent": "Careful Aim",
+    "rank": 1
+   },
+   {
+    "level": 49,
+    "tree": "Marksmanship",
+    "talent": "Careful Aim",
+    "rank": 2
+   },
+   {
+    "level": 50,
+    "tree": "Marksmanship",
+    "talent": "Careful Aim",
+    "rank": 3
+   },
+   {
+    "level": 51,
+    "tree": "Marksmanship",
+    "talent": "Careful Aim",
+    "rank": 4
+   },
+   {
+    "level": 52,
+    "tree": "Marksmanship",
+    "talent": "Careful Aim",
+    "rank": 5
+   },
+   {
+    "level": 53,
+    "tree": "Marksmanship",
+    "talent": "Rapid Killing",
+    "rank": 1
+   },
+   {
+    "level": 54,
+    "tree": "Marksmanship",
+    "talent": "Rapid Killing",
+    "rank": 2
+   },
+   {
+    "level": 55,
+    "tree": "Marksmanship",
+    "talent": "Efficiency",
+    "rank": 1
+   },
+   {
+    "level": 56,
+    "tree": "Marksmanship",
+    "talent": "Efficiency",
+    "rank": 2
+   },
+   {
+    "level": 57,
+    "tree": "Marksmanship",
+    "talent": "Efficiency",
+    "rank": 3
+   },
+   {
+    "level": 58,
+    "tree": "Marksmanship",
+    "talent": "Mortal Shots",
+    "rank": 1
+   },
+   {
+    "level": 59,
+    "tree": "Marksmanship",
+    "talent": "Mortal Shots",
+    "rank": 2
+   },
+   {
+    "level": 60,
+    "tree": "Marksmanship",
+    "talent": "Mortal Shots",
+    "rank": 3
+   }
+  ],
+  "respec_points": [
+   {
+    "level": 40,
+    "to": "optional: Dual Specialization (10 gold at a class trainer); keep this BM/MM spec as spec 1",
+    "why": "Dual spec unlocks at 40 (Blizzard deep dive; the wiki gives the 10 gold cost). A second spec is useful for dungeon groups, but gold for riding comes first."
+   },
+   {
+    "level": 60,
+    "to": "Survival 5/11/35 (melee, no pet) for raids, or Marksmanship 5/41/5 if the raid wants Trueshot Aura",
+    "why": "BM/MM is a solo spec; see the raid build at 60. Pathfinding is travel-only, so drop it. Respec cost decays to a small minimum if you haven't respecced recently (1 silver per Blizzard's Sep 24 notes)."
+   }
+  ],
+  "src": [
+   "https://www.warcrafttavern.com/forever/guides/hunter-leveling/",
+   "https://www.method.gg/wow-forever/wow-forever-hunter-leveling-guide-and-talents",
+   "https://conquestcapped.com/guides/wow-forever/wow-forever-hunter-leveling/",
+   "https://maxroll.gg/wow-forever/class-guides/hunter-leveling-guide",
+   "https://wowforeverguides.com/leveling/hunter",
+   "https://talentsforever.com/hunter/leveling",
+   "https://talentsforever.com/hunter/builds",
+   "Forever talent data (talentsforever.com, beta 70630 + Oct 28/30 hotfixes)",
+   "wago.tools DB2 1.60.1.70707 + client DBCache.bin 2026-11-01"
+  ],
+  "conf": "derived"
+ },
+ "key_abilities": [
+  {
+   "level": 1,
+   "name": "Auto Shot",
+   "spellId": 75,
+   "why": "Bind it. Since Oct 16 it fires only after you stand still 0.5 s, but it keeps firing while you cast Aimed Shot."
+  },
+  {
+   "level": 1,
+   "name": "Raptor Strike",
+   "spellId": 2973,
+   "why": "Weave between Auto Shots when a mob reaches you. Ranks are cheap; skip them if you never melee."
+  },
+  {
+   "level": 4,
+   "name": "Serpent Sting",
+   "spellId": 1978,
+   "why": "Only on mobs that live 15 s+ (Method, maxroll)."
+  },
+  {
+   "level": 4,
+   "name": "Aspect of the Monkey",
+   "spellId": 13163,
+   "why": "+8% dodge. Use it when you tame (taming sets your armor to 0) or if you're caught in melee."
+  },
+  {
+   "level": 6,
+   "name": "Hunter's Mark",
+   "spellId": 1130,
+   "why": "Open every pull. Rank 4 (58) gives +143 Ranged AP to all attackers, and you keep seeing the marked target through stealth or invisibility."
+  },
+  {
+   "level": 6,
+   "name": "Arcane Shot",
+   "spellId": 3044,
+   "why": "Train it. From 25 it shares a 6 s cooldown with Summon Hawk, so use it only to finish a low-health mob."
+  },
+  {
+   "level": 8,
+   "name": "Concussive Shot",
+   "spellId": 5116,
+   "why": "Kiting: 50% slow for 4 s."
+  },
+  {
+   "level": 10,
+   "name": "Aspect of the Hawk",
+   "spellId": 13165,
+   "why": "Keep it up while shooting. Deadly Aspects procs off it. Ranks: 15/22/30/38/47 RAP (10-48), 55 at 58, 120 at 60."
+  },
+  {
+   "level": 10,
+   "name": "Tame Beast",
+   "spellId": 1515,
+   "why": "Unlocked by the level-10 taming quest chain, along with Beast Training, Feed Pet and Revive Pet (WT). Only tames beasts at or below your level."
+  },
+  {
+   "level": 10,
+   "name": "Revive Pet",
+   "spellId": 982,
+   "why": "10 s cast; Improved Revive Pet 2/2 cuts it to 4 s and 40% less mana."
+  },
+  {
+   "level": 12,
+   "name": "Mend Pet",
+   "spellId": 136,
+   "why": "Train every rank; your pet is your tank."
+  },
+  {
+   "level": 12,
+   "name": "Wing Clip",
+   "spellId": 2974,
+   "why": "Kiting: 50% slow for 10 s."
+  },
+  {
+   "level": 16,
+   "name": "Immolation Trap",
+   "spellId": 13795,
+   "why": "Traps work in combat (30 s cooldown). Fire traps scale with Attack Power since Oct 16."
+  },
+  {
+   "level": 18,
+   "name": "Multi-Shot",
+   "spellId": 2643,
+   "why": "Hits 3 targets. Shares its 6 s cooldown with Aimed Shot, so use it on 2+ mobs."
+  },
+  {
+   "level": 20,
+   "name": "Aimed Shot",
+   "spellId": 19434,
+   "why": "Baseline in Forever: 2 s cast, 6 s cooldown, your main shot. Train every rank."
+  },
+  {
+   "level": 20,
+   "name": "Aspect of the Cheetah",
+   "spellId": 5118,
+   "why": "+30% run speed (36% with Pathfinding). Being hit dazes you, so never fight in it."
+  },
+  {
+   "level": 20,
+   "name": "Freezing Trap",
+   "spellId": 1499,
+   "why": "Usable in combat: trap the extra mob. You can have 1 fire and 1 ice trap out at once."
+  },
+  {
+   "level": 20,
+   "name": "Disengage",
+   "spellId": 781,
+   "why": "Threat drop for dungeons (doubled Oct 8). It is not an escape."
+  },
+  {
+   "level": 25,
+   "name": "Summon Hawk",
+   "spellId": 1293241,
+   "why": "Talent (BM 16th point). Keep 2 hawks up and recast only as one expires (18 s). Ranks at 36/48/60."
+  },
+  {
+   "level": 26,
+   "name": "Rapid Fire",
+   "spellId": 3045,
+   "why": "+40% ranged and melee attack speed for 15 s, 5 min cooldown (Rapid Killing cuts 2 min). Use it on hard pulls."
+  },
+  {
+   "level": 28,
+   "name": "Frost Trap",
+   "spellId": 13809,
+   "why": "60% slow area: AoE kiting, and peel on PvP realms."
+  },
+  {
+   "level": 30,
+   "name": "Feign Death",
+   "spellId": 5384,
+   "why": "30 s cooldown. Your reset button. Bind it."
+  },
+  {
+   "level": 30,
+   "name": "Aspect of the Beast",
+   "spellId": 13161,
+   "why": "Now +50 melee AP (ranks 40/50/60) and untrackable. Survival's melee aspect."
+  },
+  {
+   "level": 30,
+   "name": "Lacerate",
+   "spellId": 24118,
+   "why": "New baseline melee bleed (147 over 21 s at rank 1). Matters for melee Survival."
+  },
+  {
+   "level": 32,
+   "name": "Flare",
+   "spellId": 1543,
+   "why": "Reveals stealthed players (Enchanted Flare, 1221404, also counters magical darkness)."
+  },
+  {
+   "level": 34,
+   "name": "Explosive Trap",
+   "spellId": 13813,
+   "why": "AoE fire trap for packs and dungeons."
+  },
+  {
+   "level": 40,
+   "name": "Volley",
+   "spellId": 1510,
+   "why": "Channeled AoE (6 s) for stacked packs; mana-heavy."
+  },
+  {
+   "level": 40,
+   "name": "Aspect of the Pack",
+   "spellId": 13159,
+   "why": "Group run speed; it dazes the group when hit."
+  },
+  {
+   "level": 60,
+   "name": "Tranquilizing Shot",
+   "spellId": 19801,
+   "why": "Removes 1 Frenzy effect (20 s cooldown); raid utility. Game data lists it at 60; whether a trainer or a book teaches it is an open question."
+  }
+ ],
+ "skip_training": [
+  "Distracting Shot ranks: every rank only adds threat (tooltip). Skip them all when solo.",
+  "Arcane Shot ranks after 25 as BM: Summon Hawk takes its shared cooldown, and Method calls it near-redundant except in fights of 12 s+. Buy them last.",
+  "Serpent Sting ranks if your mobs die fast. maxroll says skip it after 10; Method notes it has no upfront damage.",
+  "Raptor Strike ranks if you never melee-weave. Method says it loses value after 10; conquestcapped still weaves it.",
+  "Scare Beast ranks: now on a 30 s cooldown, and WT warns the fear can pull nearby packs.",
+  "Viper Sting (36+) and Aspect of the Wild ranks (46/56): PvP and resistance tools, not needed for questing (derived)."
+ ],
+ "rotation": {
+  "leveling": [
+   "Keep Aspect of the Hawk up; Deadly Aspects procs +30% ranged attack speed off Auto Shot.",
+   "Hunter's Mark, send the pet, and let it land 2-3 hits before you shoot (conquestcapped).",
+   "From 25: Summon Hawk, keeping 2 up. Recast only as one expires (18 s each; shares 6 s cooldown with Arcane Shot).",
+   "Aimed Shot on cooldown; Multi-Shot instead on 2+ mobs (same 6 s cooldown).",
+   "Arcane Shot only to finish a nearly dead mob when 2 hawks are already up (wow.gg, Method).",
+   "Serpent Sting only on long fights. Rapid Fire on hard or elite pulls.",
+   "If a mob reaches you: Raptor Strike between shots, Wing Clip or Concussive Shot to kite, Freezing Trap on the add.",
+   "Save mana: let pet and auto attacks finish mobs under ~30% when safe (maxroll). Mana regen starts 5 s after you stop casting."
+  ],
+  "aoe": [
+   "Around 16, a bear pet with Swipe (3 targets) holds packs (conquestcapped).",
+   "Multi-Shot on cooldown on 2+ targets. Immolation Trap (16), then Explosive Trap (34) under the pack, plus Frost Trap to slow.",
+   "Volley (40) on stacked packs when mana allows.",
+   "Dungeons: Growl OFF. Let the tank pull. Hunter's Mark + Arcane Shot, Explosive Trap, Multi-Shot on cooldown (maxroll)."
+  ],
+  "raid": [
+   "Survival melee (the raid build at 60): no pet (Lone Wolf +20%). Aspect of the Beast, plus Deadly Aspects melee attack-speed procs.",
+   "Keep Hunter's Mark on the boss: Expose Prey gives your hits on marked targets a 10% chance to allow Mongoose Bite.",
+   "Mongoose Bite whenever usable; with Lacerating Strikes it adds a 21 s bleed.",
+   "Raptor Strike and Strider Kick on cooldown. Keep Lacerate's bleed rolling. Rapid Fire on cooldown (melee speed too).",
+   "Marksmanship option: Aimed Shot on cooldown, Sniper Shot on cooldown, Arcane Shot between, Rapid Fire on cooldown. Auto Shot keeps firing during casts.",
+   "These steps are derived from the talent tooltips and maxroll's dungeon melee priority. No source tested a level-60 raid rotation."
+  ]
+ },
+ "pet_or_form_notes": [
+  "Tame at 10 through the starting-zone class quest chain. The quest's final tame by zone: Young Forest Bear (Elwynn Forest), Ice claw bear (Dun Morogh), Strigid screecher (Teldrassil), Vuldren Alpha (Zephras Isle) (wowforeverguides).",
+  "You can only tame beasts at or below your level (Blizzard, Sep 24). Taming sets your armor to 0 for 20 s, so use Aspect of the Monkey or a trap (WT).",
+  "Early picks (conquestcapped): Starving Winter Wolf (Dun Morogh, already knows Bite 2), Webwood Silkspinner (Teldrassil spider), a prowler cat in eastern Elwynn. Many switch to a bear around 16 for Swipe.",
+  "Upgrade (maxroll): a faster-attacking cat such as the Starving Mountain Lion (Hillsbrad, 23+). Tame Ashenvale Bear for Claw 3 or Forest Moss Creeper for Bite 3, then teach those ranks to your main pet.",
+  "Leveling: Cat for damage, Boar for toughness (Charge). Raid: Cat; Wolf's Furious Howl buffs party melee AP. PvP: Broken Tooth (rare cat, Badlands, 1.0 attack speed, ~7-8 h respawn), Wind Serpent, Crocolisk, Bat, Bird of Prey (WT best pets).",
+  "Every family learns Bite or Claw and Dive or Dash, plus one unique ability. New Fox family: Trickster's Dance (Blizzard deep dive). Oct 16 nerfs: Dismember (25%, 6 s, 15 s cd), Sonic Blast (30%, 20 s, 60 s cd), Mine! (3 s disarm, 90 s cd).",
+  "Pets scale with you: 10% of your Attack Power and 100% of your crit (WT), plus Expertise and the higher of your melee or ranged crit (Oct 16). Pets can't receive player buffs, so don't ask for them (Blizzard).",
+  "Happiness: Happy 125% damage, Content 100%, Unhappy 75%. Feed out of combat; dismissing costs 50 happiness. Stable: 1 active + 2 stabled. Pets get 25% of your XP from green+ mobs and no rested or quest XP (WT pets).",
+  "Summon Hawk: up to 2 hawks for 18 s each, locked to the target it was cast on (Oct 16). Unleashed Fury and Ferocity buff hawks; Frenzy and Bestial Wrath don't. Improved Arcane Shot doesn't shorten its cooldown (wow.gg).",
+  "Pet abilities are learned by fighting with a pet that knows them: Dismember from Deviate Crocolisk (Wailing Caverns), Sonic Blast from Shadowfang Keep bats (conquestcapped), Dash by taming a beast that has it (Method). Aggressive mode is back (Oct 1)."
+ ],
+ "stat_priority": {
+  "leveling": "Ranged weapon DPS first (wow.gg). Then Agility > Attack Power > Crit > Intellect > Stamina/Spirit (WT). Spirit helps mana between pulls (maxroll).",
+  "raid": "Agility first (AP + crit). Hit: WT cites an effective 9% boss cap at level 60 with 300 weapon skill, and 5 weapon skill ≈ 3% hit. Crit next. Intellect is worth AP with Careful Aim (100% of Intellect at 5/5). Melee Survival also needs strong melee weapons; Predator's Edge adds +50% off-hand damage.",
+  "src": [
+   "https://www.warcrafttavern.com/forever/guides/hunter-leveling/",
+   "https://www.warcrafttavern.com/forever/guides/hunter/",
+   "https://maxroll.gg/wow-forever/class-guides/hunter-leveling-guide",
+   "https://wow.gg/guides/hunter-beast-mastery-forever-overview",
+   "https://wow.gg/guides/wow-forever-survival-hunter-beta",
+   "Forever talent data (talentsforever.com, beta 70630 + Oct 28/30 hotfixes)"
+  ]
+ },
+ "raid_build_60": {
+  "spec": "Survival (melee, no pet)",
+  "role": "dps",
+  "points": "5/11/35",
+  "key_talents": [
+   "Deadly Aspects",
+   "Lethal Attacks",
+   "Careful Aim",
+   "Lone Wolf",
+   "Improved Tracking",
+   "Savage Strikes",
+   "Survivalist",
+   "Clever Traps",
+   "Surefooted",
+   "Survival Tactics",
+   "Predator's Edge",
+   "Resourcefulness",
+   "Expose Prey",
+   "Survivalist's Discipline",
+   "Strider Kick",
+   "Lightning Reflexes",
+   "Lacerating Strikes"
+  ],
+  "allocation": {
+   "Beast Mastery": {
+    "Deadly Aspects": 5
+   },
+   "Marksmanship": {
+    "Lethal Attacks": 5,
+    "Careful Aim": 5,
+    "Lone Wolf": 1
+   },
+   "Survival": {
+    "Improved Tracking": 5,
+    "Savage Strikes": 2,
+    "Survivalist": 3,
+    "Clever Traps": 2,
+    "Surefooted": 3,
+    "Survival Tactics": 2,
+    "Predator's Edge": 5,
+    "Resourcefulness": 2,
+    "Expose Prey": 2,
+    "Survivalist's Discipline": 2,
+    "Strider Kick": 1,
+    "Lightning Reflexes": 5,
+    "Lacerating Strikes": 1
+   }
+  },
+  "why": "The most-used level-60 Hunter build on talentsforever: 6.4% share, 18 of 23 tags PvE, counted after the Oct 30 hotfixes. conquestcapped rates Survival S for dungeons and raids. The Oct 28 nerf hit ranged AP (Hawk, Trueshot), not melee. Lone Wolf gives +20% damage with no pet. Risks: no 60 testing (beta capped at 30), forum posters are already asking for Survival nerfs, and you compete with rogues and warriors for melee weapons.",
+  "src": [
+   "https://talentsforever.com/hunter/builds",
+   "https://conquestcapped.com/guides/wow-forever/wow-forever-tier-list/",
+   "https://us.forums.blizzard.com/en/wow/t/hunter-nerfs/2395223",
+   "Forever talent data (talentsforever.com, beta 70630 + Oct 28/30 hotfixes)"
+  ],
+  "conf": "community"
+ },
+ "other_builds_60": [
+  {
+   "name": "Solo / farming / leveling end-state: BM/MM (Efficiency)",
+   "points": "31/20/0",
+   "key_talents": [
+    "Deadly Aspects",
+    "Focused Fire",
+    "Improved Revive Pet",
+    "Bestial Swiftness",
+    "Unleashed Fury",
+    "Ferocity",
+    "Summon Hawk",
+    "Intimidation",
+    "Bestial Discipline",
+    "Frenzy",
+    "Bestial Wrath",
+    "Lethal Attacks",
+    "Efficiency",
+    "Careful Aim",
+    "Rapid Killing",
+    "Mortal Shots"
+   ],
+   "allocation": {
+    "Beast Mastery": {
+     "Deadly Aspects": 5,
+     "Endurance Training": 1,
+     "Focused Fire": 2,
+     "Improved Revive Pet": 2,
+     "Bestial Swiftness": 1,
+     "Unleashed Fury": 5,
+     "Ferocity": 5,
+     "Summon Hawk": 1,
+     "Intimidation": 1,
+     "Bestial Discipline": 2,
+     "Frenzy": 5,
+     "Bestial Wrath": 1
+    },
+    "Marksmanship": {
+     "Lethal Attacks": 5,
+     "Efficiency": 3,
+     "Careful Aim": 5,
+     "Rapid Killing": 2,
+     "Mortal Shots": 5
+    }
+   },
+   "why": "A talentsforever top-5 level-60 build (1.5% share, 4 PvE tags). Your pet tanks elites and farm mobs. LFCarry rates BM S for pet-tanked dungeon trash. The leveling order lands 2 points off this (Pathfinding instead of 2 Mortal Shots)."
+  },
+  {
+   "name": "Ranged raid with Trueshot Aura: Marksmanship (no pet)",
+   "points": "5/41/5",
+   "key_talents": [
+    "Lone Wolf",
+    "Trueshot Aura",
+    "Sniper Shot",
+    "Mortal Shots",
+    "Barrage",
+    "Ranged Weapon Specialization",
+    "Rapid Recuperation",
+    "Careful Aim",
+    "Lethal Attacks",
+    "Improved Stings",
+    "Efficiency",
+    "Hawk Eye"
+   ],
+   "allocation": {
+    "Beast Mastery": {
+     "Deadly Aspects": 5
+    },
+    "Marksmanship": {
+     "Hawk Eye": 3,
+     "Lethal Attacks": 5,
+     "Improved Stings": 3,
+     "Efficiency": 5,
+     "Careful Aim": 5,
+     "Rapid Killing": 2,
+     "Lone Wolf": 1,
+     "Trueshot Aura": 1,
+     "Mortal Shots": 5,
+     "Rapid Recuperation": 2,
+     "Barrage": 3,
+     "Ranged Weapon Specialization": 5,
+     "Sniper Shot": 1
+    },
+    "Survival": {
+     "Improved Tracking": 5
+    }
+   },
+   "why": "talentsforever's #3 level-60 build (2.2% share; 7 PvE and 3 PvP tags). LFCarry rates MM S for boss damage. It brings raid-wide Trueshot Aura, which adds only Ranged AP. conquestcapped says MM loses the most from the Oct 28 hotfix, though the level-60 ranks (Trueshot 50, Hawk 120) are unchanged in game data."
+  }
+ ],
+ "professions": {
+  "leveling": "Skinning + Leatherworking. Skin while your pet pulls the next mob; LW makes blue Agility gear from level 10 (Method cites Brawler's Leather Helm as beta BiS). Camp perks: Skinning's Camp Chair (crit) and LW's Camp Tent (+5% rested XP) (maxroll). Add Cooking (XP food, campsites), First Aid and Fishing.",
+  "at_60": "Engineering (scopes, ammo, raid bombs) + Enchanting, or + Mining (LFCarry). For gold: Mining + Skinning.",
+  "why": "Every leveling guide (Method, conquestcapped, WT, maxroll) pairs Skinning with Leatherworking for a hunter. Crafting professions also award Legacy points at 150/225/300 skill.",
+  "src": [
+   "https://www.method.gg/wow-forever/wow-forever-hunter-leveling-guide-and-talents",
+   "https://conquestcapped.com/guides/wow-forever/wow-forever-hunter-leveling/",
+   "https://www.warcrafttavern.com/forever/guides/hunter-leveling/",
+   "https://maxroll.gg/wow-forever/class-guides/hunter-leveling-guide",
+   "https://lfcarry.com/guides/wow-forever-hunter-pve",
+   "wago.tools DB2 1.60.1.70707 + client DBCache.bin 2026-11-01"
+  ]
+ },
+ "consumables_60": [
+  "Ammo: arrows or bullets in bulk, plus a quiver or ammo pouch (WT). Ammo use was fixed Sep 24.",
+  "Pet food: keeps the pet Happy for 125% damage, if you raid with one (WT pets).",
+  "Engineering scopes and raid bombs if you're an Engineer (LFCarry).",
+  "Potions, elixirs and flasks: no Forever-specific hunter list is published yet (still an open question)."
+ ],
+ "pre_raid_targets": [],
+ "leveling_weapon_targets": [
+  {
+   "levels": "13-16",
+   "item": "Barbaric Crossbow",
+   "from": null,
+   "src": "https://www.warcrafttavern.com/forever/guides/hunter-leveling/"
+  },
+  {
+   "levels": "13-16",
+   "item": "Calibrated Blunderbuss",
+   "from": null,
+   "note": "Alliance only",
+   "src": "https://www.warcrafttavern.com/forever/guides/hunter-leveling/"
+  },
+  {
+   "levels": "19-22",
+   "item": "Venomstrike",
+   "from": null,
+   "src": "https://www.warcrafttavern.com/forever/guides/hunter-leveling/"
+  },
+  {
+   "levels": "22-29",
+   "item": "Naga Heartpiercer",
+   "from": null,
+   "src": "https://www.warcrafttavern.com/forever/guides/hunter-leveling/"
+  },
+  {
+   "levels": "23-29",
+   "item": "Fallenroot Longbow",
+   "from": null,
+   "src": "https://www.warcrafttavern.com/forever/guides/hunter-leveling/"
+  },
+  {
+   "levels": "29-30",
+   "item": "Quilboar Blaster",
+   "from": null,
+   "src": "https://www.warcrafttavern.com/forever/guides/hunter-leveling/"
+  },
+  {
+   "levels": "30",
+   "item": "Master Hunter's Bow",
+   "from": null,
+   "src": "https://www.warcrafttavern.com/forever/guides/hunter-leveling/"
+  },
+  {
+   "levels": null,
+   "item": "Master Hunter's Spellsword",
+   "from": "quest: Nesingwary's rewritten quests",
+   "src": "https://lfcarry.com/guides/wow-forever-hunter-pve"
+  }
+ ],
+ "macros": [
+  {
+   "name": "Auto Shot (target nearest)",
+   "body": "#showtooltip\n/targetenemy [noexists][dead][help]\n/cast !Auto Shot",
+   "why": "Picks a target if you have none and never toggles Auto Shot off (WT)."
+  },
+  {
+   "name": "Pet attack (mouseover)",
+   "body": "#showtooltip\n/petattack [@mouseover,harm,nodead][]",
+   "why": "Sends the pet to your mouseover, or else your target (WT)."
+  },
+  {
+   "name": "Hunter's Mark (mouseover)",
+   "body": "#showtooltip\n/cast [@mouseover,harm][]Hunter's Mark",
+   "why": "Mark an add or a stealthed rogue without retargeting (WT)."
+  },
+  {
+   "name": "All-in-one pet",
+   "body": "#showtooltip\n/use [@pet,nodead,exists] Mend Pet\n/stopmacro [@pet,nodead,exists]\n/use [@pet,dead,exists] Revive Pet\n/castsequence reset=2 Call Pet, Revive Pet",
+   "why": "One key: Mend if alive, Revive if dead, Call if dismissed (WT)."
+  },
+  {
+   "name": "Eagle Eye",
+   "body": "#showtooltip\n/cast [@cursor] !Eagle Eye",
+   "why": "Scout ahead for gankers (WT macro, as published)."
+  }
+ ],
+ "pvp_realm_survival": [
+  "Feign Death (30, 30 s cooldown) + Freezing Trap (usable in combat, 30 s cooldown) is your reset. Bind both.",
+  "Hunter's Mark keeps its target visible to you through stealth and invisibility (tooltip). Mark the rogue or druid that opens on you; Flare (32) exposes stealth for everyone nearby.",
+  "Human: hold Will to Survive (3 min) for a rogue's stun-lock; Perception reveals stealth. Dwarf: Stoneform clears bleeds and poisons. Night Elf: Shadowmeld (10 s cd out of combat) to let gankers pass. Skyborne: Walk on Air to glide off cliffs.",
+  "Kite: Concussive Shot (8), Wing Clip (12), Frost Trap (28). BM's Intimidation (30) stuns 3 s; MM's Scatter Shot disorients 4 s; SV's Deterrence gives +25% dodge/parry for 10 s.",
+  "Hunters have no interrupts or stuns of their own (Blizzard); pet abilities like Intimidation, Mine! and Sonic Blast are your control.",
+  "Inside 8 yards ranged shots don't work, and Auto Shot needs 0.5 s standing still. Up close: Raptor Strike, Wing Clip, then step out. Disengage only lowers threat; it doesn't escape.",
+  "Never travel in Aspect of the Cheetah or Pack through contested zones: any hit dazes you (WT)."
+ ],
+ "forever_changes": [
+  {
+   "change": "Aspect of the Hawk Ranged AP by rank: 15/22/30/38/47 (ranks 1-5, levels 10-48), was 20/35/50/70/90 (sources disagree on some old values). Rank 6 (58) = 55; rank 7 (60) = 120, unchanged.",
+   "date": "2026-10-28",
+   "src": "https://playfulls.com/patch-notes/2026-10-30-datamined-hotfixes-before-launch",
+   "conf": "game"
+  },
+  {
+   "change": "Trueshot Aura is the MM 16th-point gold talent (row 4). Ranks 15/22/30/40/50 at 25/32/40/50/60: talent rank 30 -> 15; trained ranks 40 -> 22, 50 -> 30, 75 -> 40; rank 5 (60) stays 50.",
+   "date": "2026-10-28",
+   "src": "https://us.forums.blizzard.com/en/wow/t/hunter-nerfs/2395223",
+   "conf": "game"
+  },
+  {
+   "change": "Trueshot Aura is raid-wide, but buffs Ranged Attack Power only.",
+   "date": "2026-10-16",
+   "src": "https://us.forums.blizzard.com/en/wow/t/wow-forever-beta-development-notes-%E2%80%93-updated-october-26/2360696",
+   "conf": "blizzard"
+  },
+  {
+   "change": "Hunter's Mark rank 4 (58): Ranged AP to attackers 71 -> 143 (client hotfix; talentsforever dates it Oct 20).",
+   "date": "2026-10-30",
+   "src": "https://playfulls.com/patch-notes/2026-10-30-datamined-hotfixes-before-launch",
+   "conf": "game"
+  },
+  {
+   "change": "Scare Beast now has a 30 s cooldown (ranks 14/30/46).",
+   "date": "2026-10-30",
+   "src": "https://playfulls.com/patch-notes/2026-10-30-datamined-hotfixes-before-launch",
+   "conf": "game"
+  },
+  {
+   "change": "Entrapment, Counterattack and Improved Wing Clip roots now share diminishing returns with Frostbite and Improved Hamstring.",
+   "date": "2026-10-30",
+   "src": "https://playfulls.com/patch-notes/2026-10-30-datamined-hotfixes-before-launch",
+   "conf": "community"
+  },
+  {
+   "change": "BM tree: Pathfinding moved to row 3, col 1; Improved Revive Pet to row 2, col 3 (Oct 30 server hotfix per talentsforever; this client's push 113336, logged by wago 2026-10-31 10:59).",
+   "date": "2026-10-30",
+   "src": "wago.tools DB2 1.60.1.70707 + client DBCache.bin 2026-11-01",
+   "conf": "game"
+  },
+  {
+   "change": "Auto Shot needs 0.5 s standing still and still fires during Aimed or Sniper Shot casts. You can have 1 Fire + 1 Ice trap out at once; Fire traps scale with AP. Pets gain Expertise and the higher of melee or ranged crit. Summon Hawk sticks to its target.",
+   "date": "2026-10-16",
+   "src": "https://us.forums.blizzard.com/en/wow/t/wow-forever-beta-development-notes-%E2%80%93-updated-october-26/2360696",
+   "conf": "blizzard"
+  },
+  {
+   "change": "Disengage threat reduction doubled; Unleashed Fury fixed; Expose Prey lasts 10 s (was 5).",
+   "date": "2026-10-08",
+   "src": "https://us.forums.blizzard.com/en/wow/t/wow-forever-beta-development-notes-%E2%80%93-updated-october-26/2360696",
+   "conf": "blizzard"
+  },
+  {
+   "change": "Sniper Shot (MM 31st point): 45 yd range; your next 3 shots within 10 s gain +10 yd. Deflection parry is 1-5%.",
+   "date": "2026-10-01",
+   "src": "https://us.forums.blizzard.com/en/wow/t/wow-forever-beta-development-notes-%E2%80%93-updated-october-26/2360696",
+   "conf": "blizzard"
+  },
+  {
+   "change": "Tame Beast fails on beasts above your level. Furious Howl AP -40%. Lacerating Strikes can crit. Respec costs 1 silver if you haven't changed talents recently.",
+   "date": "2026-09-24",
+   "src": "https://us.forums.blizzard.com/en/wow/t/wow-forever-beta-development-notes-%E2%80%93-updated-october-26/2360696",
+   "conf": "blizzard"
+  },
+  {
+   "change": "Aimed Shot is baseline at 20 (2 s cast) and shares a 6 s cooldown with Multi-Shot; Arcane Shot no longer shares it. Aspect of the Beast adds melee AP. Traps work in combat (30 s cooldown). Scorpid Sting now -2% hit. Pets scale with your gear and can't take player buffs. New Fox family. Wyvern Sting, Killer Instinct and Improved Feign Death removed.",
+   "date": null,
+   "src": "https://news.blizzard.com/en-us/article/24301515/",
+   "conf": "blizzard"
+  },
+  {
+   "change": "New gold-medal talents: Lone Wolf (MM 11th point, +20% damage with no pet), Summon Hawk (BM 16th), Counterattack (SV 16th), Strider Kick (SV 21st), Sniper Shot (MM 31st), Lacerating Strikes (SV 31st).",
+   "date": null,
+   "src": "Forever talent data (talentsforever.com, beta 70630 + Oct 28/30 hotfixes)",
+   "conf": "game"
+  },
+  {
+   "change": "New baseline melee bleed Lacerate at 30/40/50/60. Rapid Fire also speeds up melee attacks.",
+   "date": null,
+   "src": "https://talentsforever.com/export/hunter.json",
+   "conf": "game"
+  },
+  {
+   "change": "Racials: Human Ruthless 2% -> 1% crit, Human Spirit 5% -> 10%. Dwarf Earth Fury removed, Artisan's Precision (+1% hit) added. Skyborne Wind Blessed 3% -> 2%, Read Leyline 100% -> 50% (15 s).",
+   "date": "2026-10-26",
+   "src": "https://www.warcrafttavern.com/forever/news/changes-to-racial-abilities-in-wow-forever-ahead-of-name-reservations/",
+   "conf": "blizzard"
+  },
+  {
+   "change": "Racial weapon bonuses (Ruthless, Savage, Earth Fury) no longer depend on weapon type.",
+   "date": "2026-10-15",
+   "src": "https://lfcarry.com/guides/wow-forever-hunter-pve",
+   "conf": "community"
+  }
+ ],
+ "mistakes_to_avoid": [
+  "Don't follow pre-Oct 30 BM orders that take Pathfinding in the first 10 points: it's row 3 now and only opens at 20.",
+  "Don't recast Summon Hawk while 2 are up; it wastes mana and the 6 s cooldown it shares with Arcane Shot.",
+  "Don't shoot before the pet lands 2-3 hits, or the mob comes to you (conquestcapped).",
+  "Turn Growl OFF in dungeons; it steals threat from the tank (conquestcapped, maxroll).",
+  "Don't take Lone Wolf while leveling as BM (WT); it only pays with no pet out.",
+  "Don't take Improved Arcane Shot as BM: it doesn't shorten Summon Hawk's shared cooldown (tooltip; wow.gg).",
+  "Don't fight in Aspect of the Cheetah or Pack; any hit dazes you.",
+  "Stand still 0.5 s before Auto Shot (Oct 16). Walking while shooting is a DPS loss.",
+  "Don't try to tame beasts above your level, and revive a dead stabled pet before taming (Blizzard; WT).",
+  "Don't equip a weapon type you haven't trained (maxroll, WT).",
+  "Don't dismiss your pet casually: it costs 50 happiness, and an Unhappy pet does 75% damage (WT pets).",
+  "Don't ask for buffs on your pet; pets can't receive player buffs in Forever."
+ ],
+ "role_in_account": "Leather and Agility-gear supplier (Skinning/Leatherworking) and the easiest solo farmer, with a pet tank for elites. Raid utility: Hunter's Mark (+143 Ranged AP to all attackers at rank 4), raid-wide Trueshot Aura (ranged only), Tranquilizing Shot at 60, Aspect of the Pack/Wild. Flare and Hunter's Mark reveal stealth. Feign Death pulls in dungeons. First time reaching 25, 45 and 60 on a Hunter grants 1 Legacy point each, account-wide, toward the 16-point cap.",
+ "open_questions": [
+  "Validation: all 50 Hunter talents (name, row, col, max, prerequisite) match the corrected Forever talent data (talentsforever.com, beta 70630 + Oct 28/30 hotfixes) AND a live client's client Trait tables (wago 1.60.1.70707 + DBCache.bin, Oct 30 hotfix pushes logged by wago 2026-10-31). Exact match. The pre-16:35 reference file was the legacy Classic Talent table.",
+  "Aspect of the Hawk jumps from 55 (rank 6, 58) to 120 (rank 7, 60). Was rank 7 missed by the Oct 28 nerf, or kept on purpose? (ForeverChanges suspects it wasn't updated.)",
+  "Sources disagree on the pre-nerf Hawk values (rank 1 was 20 or 22; rank 4 was 70 or 78). The new values are confirmed by game data.",
+  "Talent values come from maxRankText (talentsforever). The client's TraitDefinition base points mix per-rank and max-rank values; per-rank TraitDefinitionEffectPoints wasn't extracted.",
+  "No source tested level 60 (beta capped at 30). The raid build, raid rotation and raid tiers are projections, and conquestcapped graded before the Oct 28 hotfix.",
+  "No Forever pre-raid BiS list exists yet (new dungeons; beta capped at 30). the pre-raid gear list is left empty.",
+  "Item IDs and sources for the leveling weapons weren't shown by WT.",
+  "Respec fee: Blizzard's Sep 24 notes say 1 silver if you haven't changed talents recently; the wiki says each spec's fee drops over time to 1 gold. Which is live?",
+  "Does a trainer teach Tranquilizing Shot (game data lists it at level 60), or is it still a book as in Classic?",
+  "Talented cap: we read TraitCurrency 3820 SourcedMax=51 as a hard cap (the same field caps Legacy points at 16), so Talented moves points earlier instead of adding any. Method, conquestcapped and WT call them 'extra' points, which was true at the beta's level-30 cap. Verify at launch: count talent points at 55-60 on a character with Talented.",
+  "Skyborne Attuned duration: the Oct 26 dev notes say 1 hour, but the client tooltip says 15 min. Which is live?",
+  "Forum posters are asking for Survival melee nerfs (Oct 28); the raid build could be retuned after launch.",
+  "Hunter as most-played beta class (15.5%) comes from unnamed stats (GameRant).",
+  "Which zones teach which pet family, and the stable size beyond 1 + 2, aren't published (LFCarry, WT pets).",
+  "Unreachable (HTTP 403): Icy Veins, Mobalytics (incl. the Vareion creator guide), Zockify, dving.net. reddit is blocked for this tool. timesaver.gg has only a boost sales page, no hunter guide."
+ ]
+}

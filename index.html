@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="en" data-theme="dark">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Forever Companion</title>
+<meta name="description" content="A WoW: Forever second-screen companion: account plan, every Alliance class 1-60, harvesting, Legacy and launch night.">
+<link rel="stylesheet" href="app.css">
+<script>const whTooltips = { colorLinks: true, iconizeLinks: false, renameLinks: false }; // icons come from the build (assets/game), offline too</script>
+<script src="https://wow.zamimg.com/js/tooltips.js" async></script>
+</head>
+<body>
+<div class="app">
+  <aside class="side">
+    <div class="brand">Forever Companion<small id="brandsub">Alliance</small></div>
+    <nav class="nav" id="nav"></nav>
+    <div class="foot">
+      <div class="row"><button id="theme" title="Light/dark">◐ Theme</button><button id="big" title="Bigger text">A+</button><button id="learner" title="Underline game words and show what they mean">Learner</button></div>
+      <div id="buildinfo" style="margin-top:8px"></div>
+      <div>Wowhead links open in your browser. This page never touches the game.</div>
+    </div>
+  </aside>
+  <main class="main">
+    <div class="top" id="top"><img id="logo" class="logo" alt="World of Warcraft: Forever" hidden><span id="rsw"></span><span class="countdown" id="cd"></span><span class="grow"></span><input id="q" class="search" type="search" placeholder="Search talents, spells, zones, perks…  ( / )" autocomplete="off"></div>
+    <div id="results"></div>
+    <div id="view"></div>
+  </main>
+</div>
+<div class="toast" id="toast"></div>
+<div class="lvlup" id="lvlup" aria-live="polite"></div>
+<script src="data/gamedata.js"></script>
+<script src="data/research.js"></script>
+<script src="data/plan.js"></script>
+<script src="data/plan-pve.js"></script>
+<script src="data/learn.js"></script>
+<script src="data/items.js"></script>
+<script src="data/gold.js"></script>
+<!-- Your own game data, rewritten by tools/sync_game.py after each logout (git-ignored, private). -->
+<script src="data/live.js"></script>
+<!-- Game art list made by tools/build_assets.py on your computer (git-ignored). If it's missing, the guide shows text only. -->
+<script src="data/assets.js"></script>
+<!-- Optional: your own character names and reminders (data/me.js, git-ignored). -->
+<script src="data/me.js"></script>
+<script src="app.js"></script>
+</body>
+</html>

@@ -1,0 +1,1139 @@
+{
+ "class": "Warlock",
+ "checked": "2026-11-01",
+ "summary": "Forever's Warlock is a reworked DoT-and-drain caster. Damaging curses became Banes (one Bane plus one Curse per target), DoTs can crit (Pandemic, Malevolence), and each tree gained one-point gold talents (Wrack, Incinerate and Demonic Pact at 31; Conflagrate moved to 16; Bane of Havoc at 21). Level Affliction: instant Corruption at 14, Siphon Life at 30, drain-tanking from about 30, and Wrack at 40. Pick it for low-downtime solo leveling on a PvP realm, plus Healthstones, Soulstones and summons for the account.",
+ "ratings": {
+  "leveling": "A",
+  "solo_safety_pvp_realm": "A",
+  "raid_dps_or_role": "B",
+  "gold_farming": "B",
+  "group_demand": "B",
+  "notes": "Leveling A: Method, Conquest Capped and Warcraft Tavern all call Affliction a top solo leveler, with DoTs on the move, drain-tanking and a demon tank. Safety A: Fear, Death Coil (42), Howl of Terror (40), the Felhunter's Spell Lock and Devour Magic, a self-Soulstone and Healthstones. Raid B is unverified, because the beta capped at 30 and raids open Dec 9; utility is Curse of the Elements (+10% magic damage taken at rank 4), Healthstones, Soulstones and summons. Gold B: multi-DoT and drain farming, but no Mage-style AoE farming. Demand B: one or two locks per raid for summons, Curse of the Elements and Healthstones.",
+  "src": [
+   "https://www.method.gg/wow-forever/wow-forever-warlock-leveling-guide-and-talents",
+   "https://conquestcapped.com/guides/wow-forever/wow-forever-warlock-leveling/",
+   "https://www.warcrafttavern.com/forever/guides/warlock-leveling/",
+   "https://www.warcrafttavern.com/forever/guides/warlock/",
+   "https://wago.tools/db2/Spell?build=1.60.1.70707"
+  ],
+  "date": "2026-11-01"
+ },
+ "alliance_races": [
+  {
+   "race": "Human",
+   "verdict": "best",
+   "why": "Ruthless adds 1% crit to every spell, which Pandemic and Malevolence DoT crits use. The Human Spirit's +10% Spirit feeds Life Tap, which now scales with Spirit. Will to Survive breaks stuns on a 3-min cooldown, the best Alliance PvP-realm racial for a caster. Method rates Human S for Affliction (written when Ruthless was 2%).",
+   "racials": [
+    "Ruthless: +1% critical strike chance with all spells and attacks (was 2%, Oct 26)",
+    "The Human Spirit: Spirit +10% (was 5%, Oct 26)",
+    "Will to Survive: instantly removes all Stun effects (3 min cooldown)",
+    "Perception: greatly increases stealth detection for 20 sec (3 min cooldown)"
+   ],
+   "start_zone": "Northshire Valley, Elwynn Forest",
+   "src": [
+    "https://wago.tools/db2/Spell?build=1.60.1.70707",
+    "https://us.forums.blizzard.com/en/wow/t/wow-forever-beta-development-notes-%E2%80%93-updated-october-26/2360696",
+    "https://www.method.gg/wow-forever/wow-forever-warlock-leveling-guide-and-talents",
+    "https://conquestcapped.com/guides/wow-forever/wow-forever-starting-zones/"
+   ],
+   "conf": "game",
+   "date": "2026-10-30"
+  },
+  {
+   "race": "Gnome",
+   "verdict": "good",
+   "why": "Eureka! (Warlock version) gives non-periodic damaging abilities -10% mana cost and +10% damage for 8 sec every 2 min. Blizzard says channels count as non-periodic, so Drain Life, Wrack, Shadow Bolt and the Destruction nukes benefit, but Corruption, Banes and Siphon Life don't. That makes Gnome better for Destruction or PvP burst than for Affliction. Expansive Mind adds 5% max mana, and Escape Artist breaks roots and snares. Method rates it B for Affliction; LFCarry rates it S without saying why.",
+   "racials": [
+    "Eureka!: non-periodic damaging abilities cost 10% less Mana and deal 10% more damage for 8 sec (2 min cooldown)",
+    "Expansive Mind: maximum Mana +5%",
+    "Escape Artist: escape any movement-impairing effect and gain immunity to them for 3 sec (2 min cooldown)",
+    "Engineering Specialization: engineering devices fail or backfire 20% less often"
+   ],
+   "start_zone": "Coldridge Valley, Dun Morogh (shared with Dwarves)",
+   "src": [
+    "https://wago.tools/db2/Spell?build=1.60.1.70707",
+    "https://us.forums.blizzard.com/en/wow/t/wow-forever-beta-development-notes-%E2%80%93-updated-october-26/2360696",
+    "https://www.method.gg/wow-forever/wow-forever-warlock-leveling-guide-and-talents",
+    "https://lfcarry.com/guides/wow-forever-warlock",
+    "https://conquestcapped.com/guides/wow-forever/wow-forever-starting-zones/"
+   ],
+   "conf": "game",
+   "date": "2026-10-30"
+  }
+ ],
+ "leveling": {
+  "spec": "Affliction (DoTs, then drain-tanking), ending on the raid build 40/11/0",
+  "why": "Bane of Agony and an instant Corruption go out from range while you wand. Siphon Life (30), Fel Concentration and Soul Siphon make Drain Life a self-heal, so you rarely eat. Wrack (40) adds burst. Method (Oct 17), Conquest Capped (Oct 28) and Warcraft Tavern all choose Affliction; points 10-29 follow Conquest Capped's dated order, and points 30-60 merge the Method, Warcraft Tavern, Maxroll and talentsforever priorities. Demonology is the most-used tree in talentsforever's beta builds (44%) and gets comfortable once Demonic Brand arrives at 25, but it uses more mana (Conquest Capped).",
+  "talent_order": [
+   {
+    "level": 10,
+    "tree": "Affliction",
+    "talent": "Improved Corruption",
+    "rank": 1
+   },
+   {
+    "level": 11,
+    "tree": "Affliction",
+    "talent": "Improved Corruption",
+    "rank": 2
+   },
+   {
+    "level": 12,
+    "tree": "Affliction",
+    "talent": "Improved Corruption",
+    "rank": 3
+   },
+   {
+    "level": 13,
+    "tree": "Affliction",
+    "talent": "Improved Corruption",
+    "rank": 4
+   },
+   {
+    "level": 14,
+    "tree": "Affliction",
+    "talent": "Improved Corruption",
+    "rank": 5
+   },
+   {
+    "level": 15,
+    "tree": "Affliction",
+    "talent": "Suppression",
+    "rank": 1
+   },
+   {
+    "level": 16,
+    "tree": "Affliction",
+    "talent": "Suppression",
+    "rank": 2
+   },
+   {
+    "level": 17,
+    "tree": "Affliction",
+    "talent": "Suppression",
+    "rank": 3
+   },
+   {
+    "level": 18,
+    "tree": "Affliction",
+    "talent": "Grim Reach",
+    "rank": 1
+   },
+   {
+    "level": 19,
+    "tree": "Affliction",
+    "talent": "Grim Reach",
+    "rank": 2
+   },
+   {
+    "level": 20,
+    "tree": "Affliction",
+    "talent": "Improved Drains",
+    "rank": 1
+   },
+   {
+    "level": 21,
+    "tree": "Affliction",
+    "talent": "Improved Drains",
+    "rank": 2
+   },
+   {
+    "level": 22,
+    "tree": "Affliction",
+    "talent": "Improved Drains",
+    "rank": 3
+   },
+   {
+    "level": 23,
+    "tree": "Affliction",
+    "talent": "Pandemic",
+    "rank": 1
+   },
+   {
+    "level": 24,
+    "tree": "Affliction",
+    "talent": "Pandemic",
+    "rank": 2
+   },
+   {
+    "level": 25,
+    "tree": "Affliction",
+    "talent": "Pandemic",
+    "rank": 3
+   },
+   {
+    "level": 26,
+    "tree": "Affliction",
+    "talent": "Nightfall",
+    "rank": 1
+   },
+   {
+    "level": 27,
+    "tree": "Affliction",
+    "talent": "Nightfall",
+    "rank": 2
+   },
+   {
+    "level": 28,
+    "tree": "Affliction",
+    "talent": "Improved Bane of Agony",
+    "rank": 1
+   },
+   {
+    "level": 29,
+    "tree": "Affliction",
+    "talent": "Improved Bane of Agony",
+    "rank": 2
+   },
+   {
+    "level": 30,
+    "tree": "Affliction",
+    "talent": "Siphon Life",
+    "rank": 1
+   },
+   {
+    "level": 31,
+    "tree": "Affliction",
+    "talent": "Fel Concentration",
+    "rank": 1
+   },
+   {
+    "level": 32,
+    "tree": "Affliction",
+    "talent": "Fel Concentration",
+    "rank": 2
+   },
+   {
+    "level": 33,
+    "tree": "Affliction",
+    "talent": "Fel Concentration",
+    "rank": 3
+   },
+   {
+    "level": 34,
+    "tree": "Affliction",
+    "talent": "Soul Siphon",
+    "rank": 1
+   },
+   {
+    "level": 35,
+    "tree": "Affliction",
+    "talent": "Soul Siphon",
+    "rank": 2
+   },
+   {
+    "level": 36,
+    "tree": "Affliction",
+    "talent": "Soul Siphon",
+    "rank": 3
+   },
+   {
+    "level": 37,
+    "tree": "Affliction",
+    "talent": "Malevolence",
+    "rank": 1
+   },
+   {
+    "level": 38,
+    "tree": "Affliction",
+    "talent": "Malevolence",
+    "rank": 2
+   },
+   {
+    "level": 39,
+    "tree": "Affliction",
+    "talent": "Malevolence",
+    "rank": 3
+   },
+   {
+    "level": 40,
+    "tree": "Affliction",
+    "talent": "Wrack",
+    "rank": 1
+   },
+   {
+    "level": 41,
+    "tree": "Affliction",
+    "talent": "Shadow Mastery",
+    "rank": 1
+   },
+   {
+    "level": 42,
+    "tree": "Affliction",
+    "talent": "Shadow Mastery",
+    "rank": 2
+   },
+   {
+    "level": 43,
+    "tree": "Affliction",
+    "talent": "Shadow Mastery",
+    "rank": 3
+   },
+   {
+    "level": 44,
+    "tree": "Affliction",
+    "talent": "Shadow Mastery",
+    "rank": 4
+   },
+   {
+    "level": 45,
+    "tree": "Affliction",
+    "talent": "Shadow Mastery",
+    "rank": 5
+   },
+   {
+    "level": 46,
+    "tree": "Affliction",
+    "talent": "Malevolence",
+    "rank": 4
+   },
+   {
+    "level": 47,
+    "tree": "Affliction",
+    "talent": "Malevolence",
+    "rank": 5
+   },
+   {
+    "level": 48,
+    "tree": "Affliction",
+    "talent": "Suppression",
+    "rank": 4
+   },
+   {
+    "level": 49,
+    "tree": "Affliction",
+    "talent": "Suppression",
+    "rank": 5
+   },
+   {
+    "level": 50,
+    "tree": "Demonology",
+    "talent": "Demonic Embrace",
+    "rank": 1
+   },
+   {
+    "level": 51,
+    "tree": "Demonology",
+    "talent": "Demonic Embrace",
+    "rank": 2
+   },
+   {
+    "level": 52,
+    "tree": "Demonology",
+    "talent": "Demonic Embrace",
+    "rank": 3
+   },
+   {
+    "level": 53,
+    "tree": "Demonology",
+    "talent": "Demonic Embrace",
+    "rank": 4
+   },
+   {
+    "level": 54,
+    "tree": "Demonology",
+    "talent": "Demonic Embrace",
+    "rank": 5
+   },
+   {
+    "level": 55,
+    "tree": "Demonology",
+    "talent": "Fel Vitality",
+    "rank": 1
+   },
+   {
+    "level": 56,
+    "tree": "Demonology",
+    "talent": "Fel Vitality",
+    "rank": 2
+   },
+   {
+    "level": 57,
+    "tree": "Demonology",
+    "talent": "Fel Vitality",
+    "rank": 3
+   },
+   {
+    "level": 58,
+    "tree": "Demonology",
+    "talent": "Demonic Aegis",
+    "rank": 1
+   },
+   {
+    "level": 59,
+    "tree": "Demonology",
+    "talent": "Demonic Aegis",
+    "rank": 2
+   },
+   {
+    "level": 60,
+    "tree": "Demonology",
+    "talent": "Demonic Sacrifice",
+    "rank": 1
+   }
+  ],
+  "talented_note": "Legacy Talented rank N: subtract N from every level; total stays 51 (TraitCurrency 3820 SourcedMax 51)",
+  "respec_points": [
+   {
+    "level": 60,
+    "to": "No respec needed: the order ends on the raid build (40/11/0)",
+    "why": "The last 11 points (levels 50-60) go to Demonology's Demonic Embrace, Fel Vitality, Demonic Aegis and Demonic Sacrifice, which is the community PvE Affliction build."
+   },
+   {
+    "level": 60,
+    "to": "Destruction 5/11/35 (optional; see the other builds at 60)",
+    "why": "Take it if December raid results favour Fire burst, or for PvP burst. Respec costs at launch are unknown."
+   }
+  ],
+  "src": [
+   "https://conquestcapped.com/guides/wow-forever/wow-forever-warlock-leveling/",
+   "https://www.method.gg/wow-forever/wow-forever-warlock-leveling-guide-and-talents",
+   "https://www.warcrafttavern.com/forever/guides/warlock-leveling/",
+   "https://maxroll.gg/wow-forever/class-guides/warlock-leveling-guide",
+   "https://talentsforever.com/warlock/leveling",
+   "https://talentsforever.com/warlock/builds",
+   "https://talentsforever.com/warlock"
+  ],
+  "conf": "derived",
+  "date": "2026-10-30"
+ },
+ "key_abilities": [
+  {
+   "level": 1,
+   "name": "Shadow Bolt",
+   "spellId": 686,
+   "why": "Train every rank; Blizzard rebalanced ranks 1-4 on Oct 8 so each one is an upgrade. Nightfall procs (Shadow Trance) make the next one instant."
+  },
+  {
+   "level": 1,
+   "name": "Immolate",
+   "spellId": 348,
+   "why": "Fire DoT. Destruction needs it for Conflagrate and Incinerate's +25%; as Affliction, cast it only on mobs that live past 8 sec (Maxroll)."
+  },
+  {
+   "level": 1,
+   "name": "Summon Imp",
+   "spellId": 688,
+   "why": "Blood Pact Stamina for the group. It's also the demon to sacrifice in raids: Imp Demonic Sacrifice now gives +15% Shadow damage."
+  },
+  {
+   "level": 4,
+   "name": "Corruption",
+   "spellId": 172,
+   "why": "Core DoT, instant once Improved Corruption is 5/5 (level 14)."
+  },
+  {
+   "level": 6,
+   "name": "Life Tap",
+   "spellId": 1454,
+   "why": "Health to mana; in Forever, Spirit increases the amount converted. Use it when health is above mana."
+  },
+  {
+   "level": 8,
+   "name": "Bane of Agony",
+   "spellId": 980,
+   "why": "The renamed Curse of Agony. As a Bane it stacks with one Curse on the same target. Pull with it."
+  },
+  {
+   "level": 8,
+   "name": "Fear",
+   "spellId": 5782,
+   "why": "Control for a second mob: DoT it, Fear it, kill the first one (Warcraft Tavern)."
+  },
+  {
+   "level": 10,
+   "name": "Summon Voidwalker",
+   "spellId": 697,
+   "why": "Class quest pet and the best leveling tank. Its Sacrifice shield doesn't use your global cooldown (Conquest Capped)."
+  },
+  {
+   "level": 10,
+   "name": "Drain Soul",
+   "spellId": 1120,
+   "why": "Each tick can give a Soul Shard, and a kill always does. With Soul Harvest, a Drain Soul kill also doubles mana regen for 10 sec."
+  },
+  {
+   "level": 10,
+   "name": "Create Healthstone",
+   "spellId": 6201,
+   "why": "A free heal that doesn't share the potion cooldown (Warcraft Tavern). Make one for each group member."
+  },
+  {
+   "level": 14,
+   "name": "Drain Life",
+   "spellId": 689,
+   "why": "The drain-tank filler from about 30. Train rank 3 at 30 (Warcraft Tavern)."
+  },
+  {
+   "level": 18,
+   "name": "Create Soulstone",
+   "spellId": 693,
+   "why": "Soulstone yourself before risky quests on a PvP realm, or put it on the healer in groups."
+  },
+  {
+   "level": 18,
+   "name": "Searing Pain",
+   "spellId": 5676,
+   "why": "High threat. Use it only as Demonology with Demonic Brand, never as Affliction (it pulls mobs off your demon)."
+  },
+  {
+   "level": 20,
+   "name": "Summon Succubus",
+   "spellId": 712,
+   "why": "Class quest; highest single-target demon damage (Warcraft Tavern, Conquest Capped). Summon Incubus (713) is the same demon, and Conquest Capped says its quest is easier."
+  },
+  {
+   "level": 20,
+   "name": "Curse of the Elements",
+   "spellId": 440892,
+   "why": "Now covers all magic: -30 resistances and +4% magic damage taken at rank 1, -75 and +10% at the level-50 rank. Raid utility, and a Curse, so it sits next to your Bane."
+  },
+  {
+   "level": 20,
+   "name": "Demon Armor",
+   "spellId": 706,
+   "why": "Replaces Demon Skin: armor, Shadow resistance and health regen. Demonic Aegis boosts it by 30%."
+  },
+  {
+   "level": 20,
+   "name": "Ritual of Summoning",
+   "spellId": 698,
+   "why": "Summons a group member; needs you plus 2 helpers."
+  },
+  {
+   "level": 30,
+   "name": "Summon Felhunter",
+   "spellId": 691,
+   "why": "Class quest. Spell Lock and Devour Magic make it the PvP-realm demon."
+  },
+  {
+   "level": 30,
+   "name": "Siphon Life",
+   "spellId": 18265,
+   "why": "Affliction row-5 talent: rank 1 comes from the talent, and later ranks (38, 48, 58) from the trainer."
+  },
+  {
+   "level": 30,
+   "name": "Hellfire",
+   "spellId": 1949,
+   "why": "AoE that also burns you; it can crit (Oct 1)."
+  },
+  {
+   "level": 36,
+   "name": "Create Spellstone",
+   "spellId": 2362,
+   "why": "Weapon imbue: +1% spell haste and Shadow damage. Use it for Affliction; Create Firestone (6366, level 28) is the Destruction imbue."
+  },
+  {
+   "level": 40,
+   "name": "Wrack",
+   "spellId": 1316697,
+   "why": "Affliction 31-point gold talent from the talent: a 6-sec channel that makes your other Shadow DoTs do 10% more."
+  },
+  {
+   "level": 40,
+   "name": "Howl of Terror",
+   "spellId": 5484,
+   "why": "AoE Fear: your escape from multiple attackers."
+  },
+  {
+   "level": 42,
+   "name": "Death Coil",
+   "spellId": 6789,
+   "why": "3-sec horror plus a self-heal equal to the damage. Your best PvP panic button; bind it."
+  },
+  {
+   "level": 50,
+   "name": "Inferno",
+   "spellId": 1122,
+   "why": "Summons an Infernal outdoors with an AoE stun."
+  },
+  {
+   "level": 60,
+   "name": "Bane of Doom",
+   "spellId": 603,
+   "why": "Large delayed hit after 1 min for long fights. Can't be cast on players."
+  }
+ ],
+ "skip_training": [
+  "Health Funnel ranks while leveling: resummon a dying demon instead (Maxroll, Conquest Capped). Conquest Capped says it doesn't scale with spell power.",
+  "Searing Pain ranks if you level Affliction (it pulls threat off your demon).",
+  "Low ranks for downranking: spells far below your level get less spell damage in Forever (Blizzard, Oct 1).",
+  "Create Firestone ranks as Affliction (use Spellstone for Shadow); Create Spellstone ranks as Destruction.",
+  "Utility ranks you don't use (Detect Invisibility, Sense Demons, Eye of Kilrogg, Unending Breath, Shadow Ward, Banish, Subjugate Demon): train them when a quest or dungeon needs them.",
+  "Rain of Fire and Hellfire upgrades if you never AoE as solo Affliction."
+ ],
+ "rotation": {
+  "leveling": [
+   "Pull from range (36 yd with Grim Reach) with Bane of Agony, then an instant Corruption.",
+   "Keep the demon on passive and send it in yourself (Conquest Capped). Add Immolate as the mob closes if it will live 8+ sec (Maxroll).",
+   "Wand while the DoTs tick. Forever wands need 0.5 sec standing still and don't scale with spell damage.",
+   "From 30: add Siphon Life, then channel Drain Life instead of wanding when you need health (drain tank).",
+   "Life Tap whenever health is above mana; Drain Life wins the health back.",
+   "Second mob: DoT it and Fear it, fight the first with your demon, and re-Fear it when it returns (Warcraft Tavern).",
+   "Nightfall (Shadow Trance) proc: cast an instant Shadow Bolt. From 40: Wrack once the DoTs are up."
+  ],
+  "aoe": [
+   "Corruption, Bane of Agony and Siphon Life on every target, then Hellfire (it hurts you) or Rain of Fire from range (Maxroll).",
+   "Howl of Terror (40) to peel the pack while the DoTs tick. The Voidwalker holds 2 mobs (Conquest Capped).",
+   "Destruction: Bane of Havoc on a second target copies 15% of your damage to it."
+  ],
+  "raid": [
+   "Curse of the Elements if no other Warlock has it up. Banes are separate, so keep your Bane too.",
+   "Corruption, Bane of Agony (Bane of Doom on long fights), Siphon Life.",
+   "Wrack for +10% on your other Shadow DoTs; Drain Life or Drain Soul as the filler (Soul Siphon); instant Shadow Bolt on Nightfall procs.",
+   "Spellstone on your weapon, Life Tap for mana, and sacrifice the Imp with Demonic Sacrifice (+15% Shadow damage). Raid rotation is untested until Dec 9."
+  ]
+ },
+ "pet_or_form_notes": [
+  "Imp (1): Blood Pact; falls behind on damage after 10 (Warcraft Tavern). Demonic Sacrifice on the Imp now gives +15% Shadow damage. That's swapped from Classic, where the Succubus gave Shadow; in Forever the Succubus or Incubus gives Fire.",
+  "Voidwalker (10, quest): the best leveling tank. Torment loses threat from about 25 until rank 3 at 30 (Warcraft Tavern). Sacrifice scales with 10% of your spell healing (Sep 24). Sacrificed through Demonic Sacrifice, it restores 2% of your total Mana every 4 sec.",
+  "Succubus or Incubus (20, quest): the highest single-target damage and Seduction. Risky before 30 because you take the hits (Warcraft Tavern).",
+  "Felhunter (30, quest): Spell Lock and Devour Magic. Improved Felhunter cuts Spell Lock's cooldown by 6 sec. Best on PvP realms.",
+  "Summoning a new demon stuns your current one (Oct 8). Aggressive mode is back on the pet tab (Oct 1). The new Move command places your demon anywhere (Warcraft Tavern).",
+  "Master Demonologist: Imp +10% Fire damage; Voidwalker -10% Physical damage taken; Succubus or Incubus +10% Shadow damage; Felhunter -10% Magic damage taken.",
+  "Demonic Pact (Demonology 31): summoning a different demon no longer cancels Demonic Sacrifice, so you can sacrifice the Imp and still keep a Felhunter out.",
+  "Inferno (50) summons an Infernal outdoors. Ritual of Doom (60) needs you plus 4 helpers."
+ ],
+ "stat_priority": {
+  "leveling": "Spell damage (Shadow), then Stamina, Intellect and Spirit (Spirit feeds Life Tap). Wand DPS matters until about 30, so upgrade wands before armor (Conquest Capped).",
+  "raid": "Affliction: Spell Power/Shadow Damage, then Crit, then Hit (Warcraft Tavern). Destruction: Spell Power/Fire Damage, then Crit, then Hit. Suppression 5/5 gives +5% hit. The boss hit cap is unconfirmed for Forever.",
+  "src": [
+   "https://conquestcapped.com/guides/wow-forever/wow-forever-warlock-leveling/",
+   "https://www.warcrafttavern.com/forever/guides/warlock-leveling/",
+   "https://www.warcrafttavern.com/forever/guides/warlock/",
+   "https://maxroll.gg/wow-forever/class-guides/warlock-leveling-guide"
+  ],
+  "date": "2026-11-01"
+ },
+ "raid_build_60": {
+  "spec": "Affliction",
+  "role": "dps",
+  "points": "40/11/0",
+  "key_talents": [
+   "Wrack",
+   "Shadow Mastery",
+   "Soul Siphon",
+   "Malevolence",
+   "Pandemic",
+   "Siphon Life",
+   "Suppression",
+   "Demonic Sacrifice"
+  ],
+  "why": "This is talentsforever's most-used PvE Affliction shape (40/11/0). The core is Suppression for hit, crit DoTs (Pandemic, Malevolence), Shadow Mastery +10% and Wrack. The 11 Demonology points end on Demonic Sacrifice (sacrifice the Imp for +15% Shadow). Warcraft Tavern (Nov 1) says the 16-debuff limit is gone, which removes Affliction's old Classic raid problem. The leveling order ends here, so no respec is needed. Raid ranking is untested until Dec 9.",
+  "allocation": [
+   {
+    "tree": "Affliction",
+    "talent": "Improved Corruption",
+    "rank": 5
+   },
+   {
+    "tree": "Affliction",
+    "talent": "Suppression",
+    "rank": 5
+   },
+   {
+    "tree": "Affliction",
+    "talent": "Grim Reach",
+    "rank": 2
+   },
+   {
+    "tree": "Affliction",
+    "talent": "Improved Drains",
+    "rank": 3
+   },
+   {
+    "tree": "Affliction",
+    "talent": "Pandemic",
+    "rank": 3
+   },
+   {
+    "tree": "Affliction",
+    "talent": "Nightfall",
+    "rank": 2
+   },
+   {
+    "tree": "Affliction",
+    "talent": "Improved Bane of Agony",
+    "rank": 2
+   },
+   {
+    "tree": "Affliction",
+    "talent": "Siphon Life",
+    "rank": 1
+   },
+   {
+    "tree": "Affliction",
+    "talent": "Fel Concentration",
+    "rank": 3
+   },
+   {
+    "tree": "Affliction",
+    "talent": "Soul Siphon",
+    "rank": 3
+   },
+   {
+    "tree": "Affliction",
+    "talent": "Malevolence",
+    "rank": 5
+   },
+   {
+    "tree": "Affliction",
+    "talent": "Wrack",
+    "rank": 1
+   },
+   {
+    "tree": "Affliction",
+    "talent": "Shadow Mastery",
+    "rank": 5
+   },
+   {
+    "tree": "Demonology",
+    "talent": "Demonic Embrace",
+    "rank": 5
+   },
+   {
+    "tree": "Demonology",
+    "talent": "Fel Vitality",
+    "rank": 3
+   },
+   {
+    "tree": "Demonology",
+    "talent": "Demonic Aegis",
+    "rank": 2
+   },
+   {
+    "tree": "Demonology",
+    "talent": "Demonic Sacrifice",
+    "rank": 1
+   }
+  ],
+  "src": [
+   "https://talentsforever.com/warlock/builds",
+   "https://www.warcrafttavern.com/forever/guides/warlock/",
+   "https://talentsforever.com/warlock",
+   "https://wago.tools/db2/TraitNode?build=1.60.1.70707"
+  ],
+  "conf": "unverified",
+  "date": "2026-11-01",
+  "conf_note": "was 'derived'; no level-60 testing exists before raids open Dec 9"
+ },
+ "other_builds_60": [
+  {
+   "name": "Destruction raid / burst (alternative)",
+   "points": "5/11/35",
+   "key_talents": [
+    "Incinerate",
+    "Shadow and Flame",
+    "Bane of Havoc",
+    "Fire and Brimstone",
+    "Conflagrate",
+    "Ruin",
+    "Shadowburn",
+    "Demonic Sacrifice"
+   ],
+   "why": "talentsforever's PvE Destruction shape (5/11/35). Shadow and Flame 5/5 stops Conflagrate consuming Immolate and refunds Shadowburn's shard. Incinerate does +25% on Immolated targets, and Bane of Havoc copies 15% of your damage to a second target. Sacrifice the Succubus for +15% Fire. LFCarry recommends Destruction for PvP.",
+   "allocation": [
+    {
+     "tree": "Affliction",
+     "talent": "Suppression",
+     "rank": 5
+    },
+    {
+     "tree": "Demonology",
+     "talent": "Demonic Embrace",
+     "rank": 5
+    },
+    {
+     "tree": "Demonology",
+     "talent": "Fel Vitality",
+     "rank": 3
+    },
+    {
+     "tree": "Demonology",
+     "talent": "Demonic Aegis",
+     "rank": 2
+    },
+    {
+     "tree": "Demonology",
+     "talent": "Demonic Sacrifice",
+     "rank": 1
+    },
+    {
+     "tree": "Destruction",
+     "talent": "Improved Shadow Bolt",
+     "rank": 5
+    },
+    {
+     "tree": "Destruction",
+     "talent": "Bane",
+     "rank": 5
+    },
+    {
+     "tree": "Destruction",
+     "talent": "Destructive Reach",
+     "rank": 2
+    },
+    {
+     "tree": "Destruction",
+     "talent": "Cataclysm",
+     "rank": 3
+    },
+    {
+     "tree": "Destruction",
+     "talent": "Ruin",
+     "rank": 5
+    },
+    {
+     "tree": "Destruction",
+     "talent": "Shadowburn",
+     "rank": 1
+    },
+    {
+     "tree": "Destruction",
+     "talent": "Agonizing Flames",
+     "rank": 3
+    },
+    {
+     "tree": "Destruction",
+     "talent": "Conflagrate",
+     "rank": 1
+    },
+    {
+     "tree": "Destruction",
+     "talent": "Bane of Havoc",
+     "rank": 1
+    },
+    {
+     "tree": "Destruction",
+     "talent": "Fire and Brimstone",
+     "rank": 3
+    },
+    {
+     "tree": "Destruction",
+     "talent": "Shadow and Flame",
+     "rank": 5
+    },
+    {
+     "tree": "Destruction",
+     "talent": "Incinerate",
+     "rank": 1
+    }
+   ],
+   "date": "2026-10-30",
+   "conf_note": "was 'None'; no level-60 testing exists before raids open Dec 9",
+   "conf": "unverified"
+  },
+  {
+   "name": "PvP / world PvP: Demonology Soul Link",
+   "points": "5/36/10",
+   "key_talents": [
+    "Soul Link",
+    "Demonic Pact",
+    "Demonic Sacrifice",
+    "Improved Felhunter",
+    "Master Demonologist",
+    "Demonic Knowledge",
+    "Fel Domination",
+    "Improved Corruption"
+   ],
+   "why": "Based on talentsforever's PvP-tagged 5/36/10. Sacrifice a demon, then Demonic Pact lets you resummon a Felhunter and keep the buff. Soul Link moves 30% of damage to the Felhunter, Master Demonologist with a Felhunter gives -10% magic damage taken, and Improved Felhunter shortens Spell Lock. Molten Skin and Demonic Aegis add tankiness. Ranks are derived.",
+   "allocation": [
+    {
+     "tree": "Affliction",
+     "talent": "Improved Corruption",
+     "rank": 5
+    },
+    {
+     "tree": "Demonology",
+     "talent": "Demonic Embrace",
+     "rank": 5
+    },
+    {
+     "tree": "Demonology",
+     "talent": "Unholy Power",
+     "rank": 5
+    },
+    {
+     "tree": "Demonology",
+     "talent": "Fel Vitality",
+     "rank": 3
+    },
+    {
+     "tree": "Demonology",
+     "talent": "Demonic Aegis",
+     "rank": 2
+    },
+    {
+     "tree": "Demonology",
+     "talent": "Demonic Energies",
+     "rank": 2
+    },
+    {
+     "tree": "Demonology",
+     "talent": "Demonic Sacrifice",
+     "rank": 1
+    },
+    {
+     "tree": "Demonology",
+     "talent": "Master Summoner",
+     "rank": 2
+    },
+    {
+     "tree": "Demonology",
+     "talent": "Improved Sayaad",
+     "rank": 3
+    },
+    {
+     "tree": "Demonology",
+     "talent": "Fel Domination",
+     "rank": 1
+    },
+    {
+     "tree": "Demonology",
+     "talent": "Soul Link",
+     "rank": 1
+    },
+    {
+     "tree": "Demonology",
+     "talent": "Improved Felhunter",
+     "rank": 3
+    },
+    {
+     "tree": "Demonology",
+     "talent": "Demonic Knowledge",
+     "rank": 3
+    },
+    {
+     "tree": "Demonology",
+     "talent": "Master Demonologist",
+     "rank": 4
+    },
+    {
+     "tree": "Demonology",
+     "talent": "Demonic Pact",
+     "rank": 1
+    },
+    {
+     "tree": "Destruction",
+     "talent": "Bane",
+     "rank": 5
+    },
+    {
+     "tree": "Destruction",
+     "talent": "Destructive Reach",
+     "rank": 2
+    },
+    {
+     "tree": "Destruction",
+     "talent": "Molten Skin",
+     "rank": 3
+    }
+   ],
+   "date": "2026-10-30",
+   "conf_note": "was 'None'; no level-60 testing exists before raids open Dec 9",
+   "conf": "unverified"
+  }
+ ],
+ "professions": {
+  "leveling": "Tailoring and Enchanting: crafted cloth gear and wands, and you disenchant your own crafts (Method, Conquest Capped, Maxroll). Tailoring's camp object (Faction Banner) grants Spirit, which feeds Life Tap (Maxroll, Warcraft Tavern). Cooking and First Aid on the side.",
+  "at_60": "Engineering and Tailoring for the most damage and utility, or keep Tailoring and Enchanting as the easier pair (Warcraft Tavern, Nov 1). Gnomes get Engineering Specialization.",
+  "why": "Cloth-only caster: self-crafted cloth and wands carry leveling, and a Warlock's wand time is high. Alchemy is the money-maker option (Warcraft Tavern).",
+  "src": [
+   "https://www.method.gg/wow-forever/wow-forever-warlock-leveling-guide-and-talents",
+   "https://conquestcapped.com/guides/wow-forever/wow-forever-warlock-leveling/",
+   "https://maxroll.gg/wow-forever/class-guides/warlock-leveling-guide",
+   "https://www.warcrafttavern.com/forever/guides/warlock/"
+  ],
+  "date": "2026-11-01"
+ },
+ "consumables_60": [
+  "Spellstone weapon imbue (Create Spellstone: +1% spell haste and Shadow damage) for Affliction",
+  "Firestone weapon imbue (Create Firestone: +1% spell crit and Fire damage) for Destruction",
+  "Wizard Oil on top of the imbue (Conquest Capped says they stack; unverified)",
+  "Major Healthstone (made at 58; doesn't share the potion cooldown, per Warcraft Tavern)",
+  "Major Soulstone (made at 60) on the raid healer before pulls",
+  "Elixirs, flasks and buff food: not confirmed for Forever (still an open question)"
+ ],
+ "pre_raid_targets": [],
+ "macros": [
+  {
+   "name": "Pet attack + Bane",
+   "body": "#showtooltip Bane of Agony\n/petattack\n/cast Bane of Agony",
+   "why": "Sends the demon and pulls with Bane in one press, with the demon kept on passive (Conquest Capped)."
+  },
+  {
+   "name": "Shift-Corruption on focus",
+   "body": "#showtooltip Corruption\n/cast [mod:shift,@focus,harm,nodead][] Corruption",
+   "why": "Warcraft Tavern: make the second mob your focus and DoT it with a modifier key. Copy it for Bane of Agony and Siphon Life."
+  },
+  {
+   "name": "Fear focus",
+   "body": "#showtooltip Fear\n/cast [@focus,harm,nodead][] Fear",
+   "why": "Fear the second mob without changing target."
+  },
+  {
+   "name": "Spell Lock",
+   "body": "#showtooltip Spell Lock\n/cast [@focus,harm,nodead][] Spell Lock",
+   "why": "Felhunter interrupt on your focus, or on your target if you have no focus."
+  },
+  {
+   "name": "Healthstone",
+   "body": "#showtooltip\n/use Major Healthstone",
+   "why": "Major Healthstone from 58 (name taken from the client's Create Healthstone text); edit the name for lower ranks."
+  },
+  {
+   "name": "Soulstone",
+   "body": "#showtooltip\n/use [@mouseover,help,nodead][@target,help,nodead][@player] Major Soulstone",
+   "why": "Stores the soul of your mouseover, your target, or yourself."
+  }
+ ],
+ "pvp_realm_survival": [
+  "Keep a self-Soulstone up while questing in contested zones.",
+  "Death Coil (42) is your panic button: a 3-sec horror that heals you for its damage. Howl of Terror (40) handles groups.",
+  "Bring the Felhunter: Spell Lock interrupts casters, and Devour Magic strips their buffs and debuffs.",
+  "Human Will to Survive breaks stuns (3 min); Gnome Escape Artist breaks roots and snares (2 min).",
+  "Curse of Exhaustion (Affliction gold talent at 16, needs Amplify Curse) slows melee 30%. It's a Curse, so it sits alongside Bane of Agony; it's worth 2 points on a PvP realm (move them from Improved Bane of Agony).",
+  "Grim Reach 2/2 adds 20% range to Affliction spells (DoTs, drains, Fear), so open from outside melee reach.",
+  "Don't plan to wand while kiting: Forever wands need 0.5 sec standing still.",
+  "Shadow Ward (32) absorbs Shadow damage from Priests and Warlocks."
+ ],
+ "forever_changes": [
+  {
+   "change": "Damaging curses became Banes (Bane of Agony, Bane of Doom). A target can carry one Bane and one Curse from each Warlock.",
+   "date": "2026-10-07",
+   "src": "https://lfcarry.com/guides/wow-forever-warlock",
+   "conf": "community"
+  },
+  {
+   "change": "Bane of Agony and Bane of Doom tooltips confirm the one-Bane rule; Bane of Doom can't be cast on players.",
+   "date": "2026-10-30",
+   "src": "https://wago.tools/db2/Spell?build=1.60.1.70707",
+   "conf": "game"
+  },
+  {
+   "change": "Curse of the Elements now affects all magic: -30 resistances and +4% magic damage taken at rank 1, -75 and +10% at rank 4 (level 50). Curse of Shadow was removed.",
+   "date": "2026-10-30",
+   "src": "https://wago.tools/db2/Spell?build=1.60.1.70707",
+   "conf": "game"
+  },
+  {
+   "change": "Firestone and Spellstone are weapon imbues. Spellstone: +1% spell haste and Shadow damage. Firestone: +1% spell crit and Fire damage.",
+   "date": "2026-10-30",
+   "src": "https://wago.tools/db2/Spell?build=1.60.1.70707",
+   "conf": "game"
+  },
+  {
+   "change": "Life Tap: Spirit increases the amount converted. Warcraft Tavern gives 430 mana + 1 per Spirit at max rank, 1.2 with Improved Life Tap 2/2 (unverified).",
+   "date": "2026-10-30",
+   "src": "https://wago.tools/db2/Spell?build=1.60.1.70707",
+   "conf": "game"
+  },
+  {
+   "change": "Drain Soul has a Soul Shard chance on each damage tick, and a kill always grants one.",
+   "date": "2026-10-30",
+   "src": "https://wago.tools/db2/Spell?build=1.60.1.70707",
+   "conf": "game"
+  },
+  {
+   "change": "DoTs can crit: Pandemic gives +100% crit damage to Corruption, Banes, drains, Siphon Life and Wrack; Malevolence gives +5% Shadow crit.",
+   "date": "2026-10-30",
+   "src": "https://wago.tools/db2/TraitNode?build=1.60.1.70707",
+   "conf": "game"
+  },
+  {
+   "change": "New gold talents. Affliction: Wrack (31). Destruction: Conflagrate moves to 16, Bane of Havoc at 21, Incinerate at 31. Demonology: Demonic Pact (31). Also new: Soul Harvest, Improved Drains, Pandemic, Malevolence, Demonic Aegis, Demonic Energies, Decimation, Demonic Brand, Improved Felhunter, Demonic Knowledge, Molten Skin, Fire and Brimstone, Shadow and Flame.",
+   "date": "2026-10-30",
+   "src": "https://wago.tools/db2/TraitNode?build=1.60.1.70707",
+   "conf": "game"
+  },
+  {
+   "change": "Demonic Sacrifice buffs swapped vs Classic: Imp +15% Shadow damage, Succubus/Incubus +15% Fire, Voidwalker 2% total mana every 4 sec.",
+   "date": "2026-10-30",
+   "src": "https://wago.tools/db2/Spell?build=1.60.1.70707",
+   "conf": "game"
+  },
+  {
+   "change": "Malediction replaced by Grim Reach (+10/20% Affliction range). Destructive Reach is now +10/20% Destruction range. Shadow Mastery is now 2/4/6/8/10% (was 1-5%).",
+   "date": "2026-10-16",
+   "src": "https://us.forums.blizzard.com/en/wow/t/wow-forever-beta-development-notes-%E2%80%93-updated-october-26/2360696",
+   "conf": "blizzard"
+  },
+  {
+   "change": "Soul Link can be cast on your pet again. Summoning a new demon stuns the current one. Shadow Bolt ranks 1-4 rebalanced so each new rank is an upgrade. Demonic Brand bonus pet damage is high-threat only when it deals Shadow damage.",
+   "date": "2026-10-08",
+   "src": "https://us.forums.blizzard.com/en/wow/t/wow-forever-beta-development-notes-%E2%80%93-updated-october-26/2360696",
+   "conf": "blizzard"
+  },
+  {
+   "change": "Hellfire can crit. Drain Soul is interrupted if you start another cast. Soul Harvesting renamed Soul Harvest, now correctly granting 50/100% mana regen. Aggressive pet mode is back.",
+   "date": "2026-10-01",
+   "src": "https://us.forums.blizzard.com/en/wow/t/wow-forever-beta-development-notes-%E2%80%93-updated-october-26/2360696",
+   "conf": "blizzard"
+  },
+  {
+   "change": "Spells cast at ranks far below your level get less benefit from spell damage (downranking penalty).",
+   "date": "2026-10-01",
+   "src": "https://us.forums.blizzard.com/en/wow/t/wow-forever-beta-development-notes-%E2%80%93-updated-october-26/2360696",
+   "conf": "blizzard"
+  },
+  {
+   "change": "Voidwalker Sacrifice scales with 10% of the Warlock's spell healing. Wands no longer gain spell damage.",
+   "date": "2026-09-24",
+   "src": "https://us.forums.blizzard.com/en/wow/t/wow-forever-beta-development-notes-%E2%80%93-updated-october-26/2360696",
+   "conf": "blizzard"
+  },
+  {
+   "change": "Wands require standing still for 0.5 sec before shooting.",
+   "date": "2026-10-16",
+   "src": "https://us.forums.blizzard.com/en/wow/t/wow-forever-beta-development-notes-%E2%80%93-updated-october-26/2360696",
+   "conf": "blizzard"
+  },
+  {
+   "change": "Improved Drains now also boosts Drain Mana (+20% at 3/3).",
+   "date": "2026-10-30",
+   "src": "https://talentsforever.com/warlock/leveling",
+   "conf": "game"
+  },
+  {
+   "change": "The 16-debuff limit is gone, and DoTs no longer need buff snapshotting.",
+   "date": "2026-11-01",
+   "src": "https://www.warcrafttavern.com/forever/guides/warlock/",
+   "conf": "unverified"
+  },
+  {
+   "change": "Human: Sword Specialization replaced by Ruthless (Oct 16), then Ruthless cut to 1% crit (was 2%) and The Human Spirit raised to 10% Spirit (was 5%) on Oct 26. Gnome Eureka!: 8-sec buff with no charges (Oct 16); no longer affects periodic effects, but channels count as non-periodic (Oct 1).",
+   "date": "2026-10-26",
+   "src": "https://us.forums.blizzard.com/en/wow/t/wow-forever-beta-development-notes-%E2%80%93-updated-october-26/2360696",
+   "conf": "blizzard"
+  }
+ ],
+ "mistakes_to_avoid": [
+  "Don't cast Searing Pain as Affliction, or as Demonology before Demonic Brand: it's high-threat and pulls mobs off your demon (Warcraft Tavern, Method).",
+  "Don't recast Corruption before it expires; the early recast wastes its remaining damage (Conquest Capped).",
+  "Don't buy wands for spell damage: Forever wands don't scale with it (Blizzard, Sep 24). Upgrade by wand DPS (Conquest Capped), and stand still 0.5 sec before shooting.",
+  "Don't stay at full health while Drain Life overheals, and don't wand when mana is full; Life Tap instead (Warcraft Tavern).",
+  "Don't waste DoTs on mobs that are about to die (Warcraft Tavern).",
+  "Don't follow guides that mention Malediction, Curse of Agony or Human Sword Specialization: they predate the Oct 16 changes.",
+  "Don't plan Wrack without Siphon Life (Wrack requires it), or Incinerate without Bane of Havoc.",
+  "Don't downrank Shadow Bolt for mana: low ranks lose spell damage in Forever (Blizzard, Oct 1).",
+  "Don't count on a free Felsteed at 40: Maxroll lists the quest, but LFCarry says no Warlock class mount has been announced."
+ ],
+ "role_in_account": "Healthstones (free heals for the group), Soulstones (battle resurrection), Ritual of Summoning (needs 2 helpers) to assemble dungeon and raid groups, Curse of the Elements (+10% magic damage taken) for every caster, Bane of Havoc cleave, Banish for demons and elementals, and Tailoring cloth gear for caster alts.",
+ "open_questions": [
+  "Talent validation: all names checked against the corrected Forever talent data (talentsforever.com, client 70630 plus Oct 28/30 hotfixes) and against an independent live-client rebuild (wago Trait tables, build 70707, plus a live client's DBCache.bin from Nov 1). The two are identical for Warlock. The legacy Classic Talent-table rows that the old reference was built from are gone in Forever: Apocalypse, Devastation, Emberstorm, Improved Curse of Exhaustion, Improved Curse of Weakness, Improved Firebolt, Improved Firestone, Improved Healthstone, Improved Immolate, Improved Lash of Pain, Improved Spellstone, Improved Subjugate Demon, and the unnamed spells 17864, 18213, 18220 and 18748 (Classic Improved Drain Mana, Improved Drain Soul, Dark Pact, Fel Stamina). Guides that name these are outdated.",
+  "Talented: the brief expects 2 extra points. In game data, Talented ranks 1-5 add point sources at levels 9-5, but TraitCurrency 3820 caps the total at 51 (SourcedMax), so it moves points earlier and adds none. Talented also needs Well Rested 5/5 first.",
+  "Raid DPS ranking of Affliction, Destruction and Demonology is untested: the beta capped at 30, and raids open Dec 9.",
+  "Is the 16-debuff limit really gone? Only Warcraft Tavern (Nov 1) says so; no Blizzard quote found.",
+  "Warlock mount: Maxroll lists a Summon Felsteed quest at 40, but LFCarry says no class mount was announced. The client has Summon Felsteed and Summon Dreadsteed, but on the general Mounts skill line, not the Warlock line.",
+  "Pre-raid gear: no source lists Forever level-60 items. The new dungeons named in game data (Ruins of Loradaeron, Excavation: Wetlands, City of Dalaran, Drowned City, Krol'Dok Stronghold, Alcaz Island, Timbermaw Hold, Shaper's Terrace) have no loot tables yet.",
+  "Consumables: no source confirms that Classic elixirs, flasks or Wizard Oil exist unchanged in Forever.",
+  "Wrack has a single trainer entry (level 40) in the client list; how it scales after 40 is unknown.",
+  "Life Tap formula (430 + 1 per Spirit at max rank, per Warcraft Tavern) is unverified.",
+  "The client's Warlock skill line also lists Shadow Cleave, Portal of Summoning and Curse of Idiocy (Season of Discovery / legacy rows). None is confirmed trainable in Forever.",
+  "Respec cost at launch is unknown (the beta used 1 silver, and Legacy points reduce it).",
+  "Mobalytics, Zockify and Icy Veins returned HTTP 403, and old.reddit.com could not be fetched, so their guides were not reconciled.",
+  "Warcraft Tavern's leveling guide still names Malediction and Human Sword Specialization (both changed Oct 16), so its early-talent advice is partly outdated.",
+  "LFCarry rates Gnome above Human for Warlocks with no reasoning, and its page predates the Oct 26 racial changes."
+ ]
+}

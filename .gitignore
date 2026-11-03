@@ -1,0 +1,5 @@
+.cache
+assets/game/
+data/assets.js
+data/live.js
+data/me.js

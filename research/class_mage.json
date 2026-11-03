@@ -1,0 +1,1399 @@
+{
+ "class": "Mage",
+ "checked": "2026-11-01",
+ "summary": "Forever Mage keeps the three Classic trees but every tree gained new one-point 'gold' talents: Arcane Blast and Arcane Wrath (Arcane), Heating Up (Fire), Ice Lance and Fingers of Frost (Frost), and the Oct 30 launch client reshuffled Arcane and Fire again (Arcane Focus gone, Incineration 5 ranks, Ice Lance on an 8 sec cooldown). Level as Frost (every guide agrees: slows, Frostbite/Frost Nova freezes into Ice Lance and Shatter crits, Ice Block at 25 and Ice Barrier at 40); at 60 the community leans Arcane 38/10/3 or Fire for raids, but no source has tested level-60 numbers yet. Pick Mage for safe solo leveling on a PvP realm, AoE gold farming, and portals/food for the whole account.",
+ "ratings": {
+  "leveling": "A",
+  "solo_safety_pvp_realm": "A",
+  "raid_dps_or_role": "B",
+  "gold_farming": "A",
+  "group_demand": "A",
+  "notes": "Leveling A: Frost is the consensus leveler (Method 2026-10-21, conquestcapped 2026-10-28, Warcraft Tavern; 42% of talentsforever's 41+ point Mage builds are Frost), trimmed slightly by the Oct 30 Ice Lance 8 sec cooldown. PvP-realm safety A: Frost Nova (25 s), Blink (15 s), Ice Block (5 min, row 4 now), Ice Barrier, Cone of Cold and Polymorph, but cloth armor. Raid B: LFCarry rates all three Mage specs B for DPS (2026-10-25); community tier lists put Fire or Arcane above Frost with low confidence (beta, level 30 cap). Gold A: AoE farming and selling portals, but Forever AoE limits are unverified. Group demand A: conjured food/water and mana gems, Arcane Intellect/Brilliance, Remove Lesser Curse, Polymorph, Counterspell, portals.",
+  "src": [
+   "https://www.method.gg/wow-forever/wow-forever-mage-leveling-guide-and-talents",
+   "https://conquestcapped.com/guides/wow-forever/wow-forever-mage-leveling/",
+   "https://www.warcrafttavern.com/forever/guides/mage-leveling/",
+   "https://talentsforever.com/mage/builds",
+   "https://lfcarry.com/guides/wow-forever-mage",
+   "https://wowforevertierlist.com/tier-list/dps"
+  ],
+  "date": "2026-11-01"
+ },
+ "alliance_races": [
+  {
+   "race": "Gnome",
+   "verdict": "best",
+   "why": "Most-recommended Mage race (conquestcapped 2026-10-28, LFCarry 2026-10-25). Escape Artist breaks roots/snares on a PvP realm, Eureka! is a 2 min burst that also cuts mana cost, and Expansive Mind's +5% max mana also feeds Arcane Wrath (spell damage = 5% of max mana). Guides agree the race gap is small.",
+   "racials": [
+    "Escape Artist: instantly escape movement-impairing effects and gain immunity to them for 3 sec (2 min cooldown)",
+    "Eureka! (Mage version): damaging abilities cost 10% less Mana and deal 10% more damage for 8 sec (2 min cooldown); Blizzard Oct 1: no longer benefits periodic effects",
+    "Expansive Mind: maximum Mana increased by 5%",
+    "Engineering Specialization: engineering devices fail or backfire 20% less often"
+   ],
+   "start_zone": "Dun Morogh (Classic start; confirm in Leveling route)",
+   "src": [
+    "https://wago.tools/db2/SpellName?build=1.60.1.70707",
+    "https://us.forums.blizzard.com/en/wow/t/wow-forever-beta-development-notes-%E2%80%93-updated-october-26/2360696",
+    "https://conquestcapped.com/guides/wow-forever/wow-forever-mage-leveling/",
+    "https://lfcarry.com/guides/wow-forever-mage"
+   ],
+   "conf": "game",
+   "date": "2026-10-30"
+  },
+  {
+   "race": "High Order Skyborne",
+   "verdict": "good",
+   "why": "The Alliance Skyborne race that can be a Mage (game race/class table). Best leveling-speed kit: Wind Blessed +2% haste, Skysight +15% run and mount speed, and Read Leyline +50% Health/Mana regen. Method (2026-10-21) lists Skyborne first for Alliance Mage. It's a brand-new race, so expect a crowded start at launch. Its values were cut on Oct 26 (Wind Blessed 3% to 2%, Read Leyline 100% to 50%).",
+   "racials": [
+    "Wind Blessed: spellcasting, melee and ranged Haste +2% (Oct 26: was 3%)",
+    "Read Leyline: Health and Mana regeneration +50% (2 min cooldown); at a leyline you become Attuned, which raises it to 100%. Attuned persists through death and is removed on entering a raid (Blizzard Oct 26/27)",
+    "Skysight: movement and mounted movement speed +15% (2 min cooldown); at an elemental convergence you become Charged, which raises it to 30% (Blizzard Oct 26)",
+    "Walk on Air: glide downward for 10 sec while steering (90 s cooldown)",
+    "Elemental Insight: damage dealt versus Elementals +5%"
+   ],
+   "start_zone": null,
+   "src": [
+    "https://wago.tools/db2/SpellName?build=1.60.1.70707",
+    "https://us.forums.blizzard.com/en/wow/t/wow-forever-beta-development-notes-%E2%80%93-updated-october-26/2360696",
+    "https://www.method.gg/wow-forever/wow-forever-mage-leveling-guide-and-talents"
+   ],
+   "conf": "game",
+   "date": "2026-10-30"
+  },
+  {
+   "race": "Human",
+   "verdict": "good",
+   "why": "LFCarry's PvP alternative: Will to Survive is a 3 min stun break, which matters against rogues on a PvP realm. The Human Spirit (+10% Spirit after the Oct 26 buff) helps out-of-combat regen while leveling. Ruthless was cut to +1% crit on Oct 26.",
+   "racials": [
+    "Will to Survive: instantly removes all Stun effects (3 min cooldown)",
+    "Ruthless: critical strike chance with all spells and attacks +1% (Oct 26: was 2%)",
+    "The Human Spirit: Spirit +10% (Oct 26: was 5%)",
+    "Perception: dramatically increases stealth detection for 20 sec (3 min cooldown)"
+   ],
+   "start_zone": "Elwynn Forest, Northshire (Classic start; confirm in Leveling route)",
+   "src": [
+    "https://wago.tools/db2/SpellName?build=1.60.1.70707",
+    "https://us.forums.blizzard.com/en/wow/t/wow-forever-beta-development-notes-%E2%80%93-updated-october-26/2360696",
+    "https://lfcarry.com/guides/wow-forever-mage"
+   ],
+   "conf": "game",
+   "date": "2026-10-30"
+  }
+ ],
+ "leveling": {
+  "spec": "Frost (13/0/38 at 60)",
+  "why": "Every guide that names a pick says Frost: Frostbolt's slow plus Frostbite (15% freeze on Chill) and Frost Nova set up Ice Lance (300% vs Frozen, 8 sec cooldown) and Shatter (+50% crit vs Frozen at 3/3). Ice Block arrives at 25 and Ice Barrier (shield, +20% Frost damage while up) at 40, which suits a PvP realm. Points 41-52 go to Arcane for Improved Channeling, Arcane Concentration (free casts) and Missile Barrage (Frostbolt has a 20% chance to make the next Arcane Missiles free and twice as fast). That follows the most common 41+ path on talentsforever.",
+  "talented_note": "Legacy Talented rank N: subtract N from every level below; the total stays 51 (TraitCurrency 3820 SourcedMax 51). Talented needs Well Rested 5/5 in the Legacy tree first, so your first character starts at level 10.",
+  "talent_order": [
+   {
+    "level": 10,
+    "tree": "Frost",
+    "talent": "Improved Frostbolt",
+    "rank": 1
+   },
+   {
+    "level": 11,
+    "tree": "Frost",
+    "talent": "Improved Frostbolt",
+    "rank": 2
+   },
+   {
+    "level": 12,
+    "tree": "Frost",
+    "talent": "Improved Frostbolt",
+    "rank": 3
+   },
+   {
+    "level": 13,
+    "tree": "Frost",
+    "talent": "Improved Frostbolt",
+    "rank": 4
+   },
+   {
+    "level": 14,
+    "tree": "Frost",
+    "talent": "Improved Frostbolt",
+    "rank": 5
+   },
+   {
+    "level": 15,
+    "tree": "Frost",
+    "talent": "Frostbite",
+    "rank": 1
+   },
+   {
+    "level": 16,
+    "tree": "Frost",
+    "talent": "Frostbite",
+    "rank": 2
+   },
+   {
+    "level": 17,
+    "tree": "Frost",
+    "talent": "Frostbite",
+    "rank": 3
+   },
+   {
+    "level": 18,
+    "tree": "Frost",
+    "talent": "Improved Frost Nova",
+    "rank": 1
+   },
+   {
+    "level": 19,
+    "tree": "Frost",
+    "talent": "Improved Frost Nova",
+    "rank": 2
+   },
+   {
+    "level": 20,
+    "tree": "Frost",
+    "talent": "Ice Lance",
+    "rank": 1
+   },
+   {
+    "level": 21,
+    "tree": "Frost",
+    "talent": "Frost Channeling",
+    "rank": 1
+   },
+   {
+    "level": 22,
+    "tree": "Frost",
+    "talent": "Frost Channeling",
+    "rank": 2
+   },
+   {
+    "level": 23,
+    "tree": "Frost",
+    "talent": "Frost Channeling",
+    "rank": 3
+   },
+   {
+    "level": 24,
+    "tree": "Frost",
+    "talent": "Ice Shards",
+    "rank": 1
+   },
+   {
+    "level": 25,
+    "tree": "Frost",
+    "talent": "Shatter",
+    "rank": 1
+   },
+   {
+    "level": 26,
+    "tree": "Frost",
+    "talent": "Shatter",
+    "rank": 2
+   },
+   {
+    "level": 27,
+    "tree": "Frost",
+    "talent": "Shatter",
+    "rank": 3
+   },
+   {
+    "level": 28,
+    "tree": "Frost",
+    "talent": "Ice Block",
+    "rank": 1
+   },
+   {
+    "level": 29,
+    "tree": "Frost",
+    "talent": "Ice Shards",
+    "rank": 2
+   },
+   {
+    "level": 30,
+    "tree": "Frost",
+    "talent": "Fingers of Frost",
+    "rank": 1
+   },
+   {
+    "level": 31,
+    "tree": "Frost",
+    "talent": "Fingers of Frost",
+    "rank": 2
+   },
+   {
+    "level": 32,
+    "tree": "Frost",
+    "talent": "Cold Snap",
+    "rank": 1
+   },
+   {
+    "level": 33,
+    "tree": "Frost",
+    "talent": "Ice Shards",
+    "rank": 3
+   },
+   {
+    "level": 34,
+    "tree": "Frost",
+    "talent": "Ice Shards",
+    "rank": 4
+   },
+   {
+    "level": 35,
+    "tree": "Frost",
+    "talent": "Ice Shards",
+    "rank": 5
+   },
+   {
+    "level": 36,
+    "tree": "Frost",
+    "talent": "Arctic Reach",
+    "rank": 1
+   },
+   {
+    "level": 37,
+    "tree": "Frost",
+    "talent": "Arctic Reach",
+    "rank": 2
+   },
+   {
+    "level": 38,
+    "tree": "Frost",
+    "talent": "Permafrost",
+    "rank": 1
+   },
+   {
+    "level": 39,
+    "tree": "Frost",
+    "talent": "Permafrost",
+    "rank": 2
+   },
+   {
+    "level": 40,
+    "tree": "Frost",
+    "talent": "Ice Barrier",
+    "rank": 1
+   },
+   {
+    "level": 41,
+    "tree": "Arcane",
+    "talent": "Improved Channeling",
+    "rank": 1
+   },
+   {
+    "level": 42,
+    "tree": "Arcane",
+    "talent": "Improved Channeling",
+    "rank": 2
+   },
+   {
+    "level": 43,
+    "tree": "Arcane",
+    "talent": "Improved Channeling",
+    "rank": 3
+   },
+   {
+    "level": 44,
+    "tree": "Arcane",
+    "talent": "Improved Channeling",
+    "rank": 4
+   },
+   {
+    "level": 45,
+    "tree": "Arcane",
+    "talent": "Improved Channeling",
+    "rank": 5
+   },
+   {
+    "level": 46,
+    "tree": "Arcane",
+    "talent": "Arcane Concentration",
+    "rank": 1
+   },
+   {
+    "level": 47,
+    "tree": "Arcane",
+    "talent": "Arcane Concentration",
+    "rank": 2
+   },
+   {
+    "level": 48,
+    "tree": "Arcane",
+    "talent": "Arcane Concentration",
+    "rank": 3
+   },
+   {
+    "level": 49,
+    "tree": "Arcane",
+    "talent": "Arcane Concentration",
+    "rank": 4
+   },
+   {
+    "level": 50,
+    "tree": "Arcane",
+    "talent": "Arcane Concentration",
+    "rank": 5
+   },
+   {
+    "level": 51,
+    "tree": "Arcane",
+    "talent": "Missile Barrage",
+    "rank": 1
+   },
+   {
+    "level": 52,
+    "tree": "Arcane",
+    "talent": "Missile Barrage",
+    "rank": 2
+   },
+   {
+    "level": 53,
+    "tree": "Frost",
+    "talent": "Precision",
+    "rank": 1
+   },
+   {
+    "level": 54,
+    "tree": "Frost",
+    "talent": "Precision",
+    "rank": 2
+   },
+   {
+    "level": 55,
+    "tree": "Frost",
+    "talent": "Precision",
+    "rank": 3
+   },
+   {
+    "level": 56,
+    "tree": "Frost",
+    "talent": "Improved Cone of Cold",
+    "rank": 1
+   },
+   {
+    "level": 57,
+    "tree": "Frost",
+    "talent": "Improved Cone of Cold",
+    "rank": 2
+   },
+   {
+    "level": 58,
+    "tree": "Frost",
+    "talent": "Improved Cone of Cold",
+    "rank": 3
+   },
+   {
+    "level": 59,
+    "tree": "Frost",
+    "talent": "Permafrost",
+    "rank": 3
+   },
+   {
+    "level": 60,
+    "tree": "Arcane",
+    "talent": "Magic Absorption",
+    "rank": 1
+   }
+  ],
+  "respec_points": [
+   {
+    "level": 22,
+    "to": "Frost AoE (drop Frostbite, take Improved Blizzard 3/3, Permafrost, Arctic Reach, then the farm build 11/0/40 at 60)",
+    "why": "Only if you switch from questing to AoE pulls (dungeon or open-world packs). Random Frostbite freezes scatter a pack (conquestcapped). If you level by questing, skip this."
+   },
+   {
+    "level": 40,
+    "to": "Dual Specialization: keep Frost for questing and add the Arcane raid build (38/10/3) or the Frost AoE build as the second spec",
+    "why": "Blizzard's class deep dives (cited by guides) put dual spec at 40. The cost isn't confirmed (guides say 10 g or 50 g)."
+   },
+   {
+    "level": 60,
+    "to": "Arcane 38/10/3 raid build",
+    "why": "Raids open Dec 9. Arcane Blast/Arcane Wrath scale with Intellect and max Mana, and Incineration (+10% Arcane Blast crit) plus Accelerant (faster Arcane Wrath) are row-1 Fire picks; Precision gives the +6% hit raid bosses need."
+   }
+  ],
+  "src": [
+   "https://talentsforever.com/mage/leveling",
+   "https://talentsforever.com/mage/builds",
+   "https://conquestcapped.com/guides/wow-forever/wow-forever-mage-leveling/",
+   "https://www.warcrafttavern.com/forever/guides/mage-leveling/",
+   "https://www.method.gg/wow-forever/wow-forever-mage-leveling-guide-and-talents",
+   "https://maxroll.gg/wow-forever/class-guides/mage-leveling-guide",
+   "https://wago.tools/db2/TraitNode?build=1.60.1.70707",
+   "https://talentsforever.com/mage"
+  ],
+  "conf": "derived",
+  "date": "2026-11-01"
+ },
+ "key_abilities": [
+  {
+   "level": 1,
+   "name": "Frost Armor",
+   "spellId": 168,
+   "why": "Keep it up until Ice Armor (30); slows melee attackers."
+  },
+  {
+   "level": 1,
+   "name": "Arcane Intellect",
+   "spellId": 1459,
+   "why": "Buff yourself and any group; train every rank."
+  },
+  {
+   "level": 1,
+   "name": "Fireball",
+   "spellId": 133,
+   "why": "Main nuke until Frostbolt ranks catch up (Maxroll: Fireball until 20). Skip later Fireball ranks if you stay Frost."
+  },
+  {
+   "level": 4,
+   "name": "Frostbolt",
+   "spellId": 116,
+   "why": "Core nuke for Frost; Blizzard rebalanced ranks 1-5 so each new rank is an upgrade. Train every rank."
+  },
+  {
+   "level": 4,
+   "name": "Conjure Water",
+   "spellId": 5504,
+   "why": "Never buy water. Train every rank for yourself and your alts."
+  },
+  {
+   "level": 6,
+   "name": "Fire Blast",
+   "spellId": 2136,
+   "why": "Instant finisher, 8 s cooldown; bind it."
+  },
+  {
+   "level": 6,
+   "name": "Comprehend Scroll",
+   "spellId": 1296017,
+   "why": "Forever-only Comprehension tradeskill: decipher world-drop scrolls into staff/dagger imbues, Cryoblast AoE, Minor Evocation (300 mana), Khadgar's Unlocking (locks up to 125) and +Int familiars (Method 2026-10-12). Scrolls can't be cast while moving (Blizzard Oct 1)."
+  },
+  {
+   "level": 8,
+   "name": "Polymorph",
+   "spellId": 118,
+   "why": "Crowd control for multi-pulls and PvP; bind a focus/mouseover macro."
+  },
+  {
+   "level": 8,
+   "name": "Arcane Missiles",
+   "spellId": 5143,
+   "why": "Spend Missile Barrage procs on it once you have the talent (51+). LoS is checked once at channel start (Sep 24)."
+  },
+  {
+   "level": 10,
+   "name": "Frost Nova",
+   "spellId": 122,
+   "why": "Root (25 s cooldown; Improved Frost Nova cuts 4 s) to set up Shatter and Ice Lance; bind it."
+  },
+  {
+   "level": 12,
+   "name": "Slow Fall",
+   "spellId": 130,
+   "why": "Cheap utility; saves corpse runs on cliffs."
+  },
+  {
+   "level": 14,
+   "name": "Arcane Explosion",
+   "spellId": 1449,
+   "why": "AoE finisher on frozen packs; skip ranks if you only quest."
+  },
+  {
+   "level": 16,
+   "name": "Flamestrike",
+   "spellId": 2120,
+   "why": "AoE opener for pack pulls; skip ranks if you only quest."
+  },
+  {
+   "level": 18,
+   "name": "Remove Lesser Curse",
+   "spellId": 475,
+   "why": "Group utility; one rank."
+  },
+  {
+   "level": 20,
+   "name": "Ice Lance",
+   "spellId": 1312002,
+   "why": "Rank 1 comes from the Frost row-3 talent; later ranks are trained (28, 34, 42, 48, 56). 300% damage vs Frozen targets, 8 sec cooldown (Oct 30)."
+  },
+  {
+   "level": 20,
+   "name": "Blink",
+   "spellId": 1953,
+   "why": "15 s escape that frees you from stuns and roots; bind it."
+  },
+  {
+   "level": 20,
+   "name": "Blizzard",
+   "spellId": 10,
+   "why": "Main AoE; skip ranks if you only quest."
+  },
+  {
+   "level": 20,
+   "name": "Evocation",
+   "spellId": 12051,
+   "why": "8 min mana refill (+1500% regen for 8 sec)."
+  },
+  {
+   "level": 20,
+   "name": "Teleport: Stormwind",
+   "spellId": 3561,
+   "why": "Huge time saver for training and the AH; Teleport: Ironforge (3562) comes at the same time."
+  },
+  {
+   "level": 20,
+   "name": "Arcane Blast",
+   "spellId": 400574,
+   "why": "Arcane row-3 talent (only if Arcane): 1.5 s cast, each cast gives 12% of Intellect as spell damage and +100% mana cost, up to 4 stacks for 15 s."
+  },
+  {
+   "level": 24,
+   "name": "Counterspell",
+   "spellId": 2139,
+   "why": "30 s interrupt; bind with /stopcasting."
+  },
+  {
+   "level": 25,
+   "name": "Arcane Wrath",
+   "spellId": 1326079,
+   "why": "Arcane row-4 16-point gold talent (needs Arcane Blast), 6 s cooldown, gains spell damage equal to 5% of max Mana; later ranks at 36, 48, 60."
+  },
+  {
+   "level": 26,
+   "name": "Cone of Cold",
+   "spellId": 120,
+   "why": "10 s cooldown cone slow; the first 4 targets are slowed an extra 10% (Oct 16)."
+  },
+  {
+   "level": 28,
+   "name": "Conjure Mana Agate",
+   "spellId": 759,
+   "why": "First mana gem; use before big pulls."
+  },
+  {
+   "level": 30,
+   "name": "Ice Armor",
+   "spellId": 7302,
+   "why": "Replaces Frost Armor for solo play."
+  },
+  {
+   "level": 30,
+   "name": "Teleport: Darnassus",
+   "spellId": 3565,
+   "why": "Completes the Alliance teleports."
+  },
+  {
+   "level": 34,
+   "name": "Mage Armor",
+   "spellId": 6117,
+   "why": "Mana regen in combat for long fights and raids."
+  },
+  {
+   "level": 40,
+   "name": "Frostfire Bolt",
+   "spellId": 401502,
+   "why": "New trainable bolt: Frostfire damage plus a 40% slow and DoT, checked against the lower of Fire/Frost resist, and Accelerant shortens it. Test it against Frostbolt; how Frost talents treat it is unconfirmed."
+  },
+  {
+   "level": 40,
+   "name": "Portal: Stormwind",
+   "spellId": 10059,
+   "why": "Portals (Ironforge 11416 too) earn tips and move alts and groups."
+  },
+  {
+   "level": 50,
+   "name": "Teleport: Dalaran",
+   "spellId": 1297659,
+   "why": "New Forever teleport."
+  },
+  {
+   "level": 50,
+   "name": "Portal: Darnassus",
+   "spellId": 11419,
+   "why": "Last Alliance portal."
+  },
+  {
+   "level": 56,
+   "name": "Arcane Brilliance",
+   "spellId": 23028,
+   "why": "Group Intellect buff for raids."
+  },
+  {
+   "level": 58,
+   "name": "Conjure Mana Ruby",
+   "spellId": 10054,
+   "why": "Best mana gem for raids."
+  }
+ ],
+ "skip_training": [
+  "Fireball ranks after ~20 if you level Frost (Frostbolt is the nuke; re-train if you go Fire or Arcane at 60).",
+  "Scorch, Fire Ward and Frost Ward ranks unless a fight or zone needs them (train Fire Ward rank 1 for fire casters only).",
+  "Dampen Magic and Amplify Magic ranks: situational, and they no longer proc Clearcasting (Blizzard Oct 16).",
+  "Arcane Explosion, Flamestrike and Blizzard ranks if you only quest; train them as soon as you AoE-farm.",
+  "Polymorph: Cow and other cosmetic variants.",
+  "Don't skip Frostbolt, Frost Nova, Ice Lance, Conjure Water/Food or Arcane Intellect ranks: Blizzard rebalanced rank values so new ranks always upgrade, and downranked spells get less spell damage."
+ ],
+ "rotation": {
+  "leveling": [
+   "Pre-buff Frost/Ice Armor and Arcane Intellect.",
+   "Pull with Frostbolt and keep casting Frostbolt while the slow kites the mob.",
+   "If it freezes (Frostbite) or reaches you, Frost Nova, step back, then Ice Lance (300% vs Frozen, 8 s cooldown) and Frostbolt while it's frozen (Shatter +50% crit).",
+   "Spend Fingers of Frost on Ice Lance or Frostbolt (they count as Frozen), and Missile Barrage procs on a free Arcane Missiles (51+).",
+   "Finish low mobs with Fire Blast or the wand (stand still 0.5 s; wands no longer scale with spell power).",
+   "Emergency: Ice Barrier, Blink away, Ice Block, then Cold Snap to reset Frost Nova/Ice Block/Ice Barrier."
+  ],
+  "aoe": [
+   "Gather a pack (8-10 at 20+, per conquestcapped), Frost Nova, step back.",
+   "Blizzard (or Flamestrike) on the pack, Cone of Cold as they break free, second Frost Nova (21 s with Improved Frost Nova).",
+   "Finish with Arcane Explosion; Blink plus Cone of Cold to reset distance.",
+   "Use a mana gem before the pull; Ice Block and Cold Snap are the panic buttons. Forever AoE caps are unverified, so test a spot before making pulls bigger."
+  ],
+  "raid": [
+   "(Arcane 38/10/3, unverified at 60) Open with Arcane Wrath or Arcane Blast; build Arcane Blast to 3-4 stacks (each gives 12% of Intellect as spell damage, and cost +100%).",
+   "Cast Arcane Wrath (6 s cooldown) at 3-4 stacks, spend Missile Barrage procs on Arcane Missiles, and refresh stacks before 15 s.",
+   "Burst with Arcane Power plus Presence of Mind (and Eureka! as a Gnome).",
+   "When mana runs low, drop stacks and filler with Frostbolt or Fire Blast; use mana gems and Evocation (8 min)."
+  ]
+ },
+ "pet_or_form_notes": [
+  "No pet and no forms. Comprehension 'Familiar' scrolls summon a cosmetic familiar for 1 hr with an Intellect bonus: Rat +2 (scroll level 6), Frog +6 (16), Cat +12 (25) (Method 2026-10-12, beta data, may change).",
+  "Ice Block (5 min) and Ice Barrier (30 s cooldown, 1 min shield) are your 'forms' for survival; Cold Snap (10 min) resets both."
+ ],
+ "stat_priority": {
+  "leveling": "Intellect ≈ spell power > Stamina > Spirit (Spirit matters most before Mage Armor at 34 and for out-of-combat drinking). For AoE farming, Intellect and Stamina first (conquestcapped).",
+  "raid": "Arcane (derived from talent text): spell hit up to the cap (Precision gives 6%) > Intellect ≈ spell power (Arcane Blast turns 12% of Intellect per stack into spell damage and Arcane Wrath 5% of max Mana; Arcane Mind +10% Intellect) > spell crit. Untested at 60.",
+  "src": [
+   "https://conquestcapped.com/guides/wow-forever/wow-forever-mage-leveling/",
+   "https://maxroll.gg/wow-forever/class-guides/mage-leveling-guide",
+   "https://www.warcrafttavern.com/forever/guides/mage-leveling/",
+   "https://www.method.gg/wow-forever/wow-forever-mage-leveling-guide-and-talents",
+   "https://wago.tools/db2/TraitNode?build=1.60.1.70707"
+  ],
+  "date": "2026-10-30"
+ },
+ "raid_build_60": {
+  "spec": "Arcane",
+  "role": "dps",
+  "points": "38/10/3",
+  "key_talents": [
+   "Arcane Blast",
+   "Arcane Wrath",
+   "Missile Barrage",
+   "Arcane Concentration",
+   "Arcane Mind",
+   "Presence of Mind",
+   "Arcane Instability",
+   "Arcane Power",
+   "Incineration",
+   "Accelerant",
+   "Precision"
+  ],
+  "allocation": [
+   {
+    "tree": "Arcane",
+    "talent": "Improved Channeling",
+    "rank": 5
+   },
+   {
+    "tree": "Arcane",
+    "talent": "Arcane Subtlety",
+    "rank": 2
+   },
+   {
+    "tree": "Arcane",
+    "talent": "Magic Absorption",
+    "rank": 2
+   },
+   {
+    "tree": "Arcane",
+    "talent": "Arcane Concentration",
+    "rank": 5
+   },
+   {
+    "tree": "Arcane",
+    "talent": "Missile Barrage",
+    "rank": 2
+   },
+   {
+    "tree": "Arcane",
+    "talent": "Arcane Impact",
+    "rank": 3
+   },
+   {
+    "tree": "Arcane",
+    "talent": "Arcane Blast",
+    "rank": 1
+   },
+   {
+    "tree": "Arcane",
+    "talent": "Arcane Geometry",
+    "rank": 2
+   },
+   {
+    "tree": "Arcane",
+    "talent": "Arcane Meditation",
+    "rank": 3
+   },
+   {
+    "tree": "Arcane",
+    "talent": "Arcane Wrath",
+    "rank": 1
+   },
+   {
+    "tree": "Arcane",
+    "talent": "Improved Counterspell",
+    "rank": 2
+   },
+   {
+    "tree": "Arcane",
+    "talent": "Presence of Mind",
+    "rank": 1
+   },
+   {
+    "tree": "Arcane",
+    "talent": "Arcane Mind",
+    "rank": 5
+   },
+   {
+    "tree": "Arcane",
+    "talent": "Arcane Instability",
+    "rank": 3
+   },
+   {
+    "tree": "Arcane",
+    "talent": "Arcane Power",
+    "rank": 1
+   },
+   {
+    "tree": "Fire",
+    "talent": "Incineration",
+    "rank": 5
+   },
+   {
+    "tree": "Fire",
+    "talent": "Accelerant",
+    "rank": 5
+   },
+   {
+    "tree": "Frost",
+    "talent": "Precision",
+    "rank": 3
+   }
+  ],
+  "why": "talentsforever's most-used level-60 PvE Mage build is Arcane 38/10/3 (counted 2026-11-01). Row-1 Fire gives Incineration (+10% Arcane Blast crit) and Accelerant (-0.5 s Arcane Wrath), and row-1 Frost gives Precision (+6% hit). Exact Arcane filler points are ours. Fire (alternative below) is the other common raid pick; no level-60 testing exists yet.",
+  "src": [
+   "https://talentsforever.com/mage/builds",
+   "https://wowforevertierlist.com/tier-list/dps",
+   "https://lfcarry.com/guides/wow-forever-mage",
+   "https://wago.tools/db2/TraitNode?build=1.60.1.70707",
+   "https://talentsforever.com/mage"
+  ],
+  "conf": "unverified",
+  "date": "2026-11-01"
+ },
+ "other_builds_60": [
+  {
+   "name": "Fire raid alternative",
+   "points": "16/32/3",
+   "key_talents": [
+    "Ignite",
+    "Improved Scorch",
+    "Heating Up",
+    "Critical Mass",
+    "Fire Power",
+    "Combustion",
+    "Incineration",
+    "Missile Barrage"
+   ],
+   "allocation": [
+    {
+     "tree": "Arcane",
+     "talent": "Arcane Resilience",
+     "rank": 3
+    },
+    {
+     "tree": "Arcane",
+     "talent": "Improved Channeling",
+     "rank": 2
+    },
+    {
+     "tree": "Arcane",
+     "talent": "Arcane Subtlety",
+     "rank": 2
+    },
+    {
+     "tree": "Arcane",
+     "talent": "Arcane Concentration",
+     "rank": 5
+    },
+    {
+     "tree": "Arcane",
+     "talent": "Magic Absorption",
+     "rank": 2
+    },
+    {
+     "tree": "Arcane",
+     "talent": "Missile Barrage",
+     "rank": 2
+    },
+    {
+     "tree": "Fire",
+     "talent": "Incineration",
+     "rank": 5
+    },
+    {
+     "tree": "Fire",
+     "talent": "Accelerant",
+     "rank": 5
+    },
+    {
+     "tree": "Fire",
+     "talent": "Ignite",
+     "rank": 5
+    },
+    {
+     "tree": "Fire",
+     "talent": "Pyroblast",
+     "rank": 1
+    },
+    {
+     "tree": "Fire",
+     "talent": "Improved Fire Blast",
+     "rank": 2
+    },
+    {
+     "tree": "Fire",
+     "talent": "Improved Scorch",
+     "rank": 3
+    },
+    {
+     "tree": "Fire",
+     "talent": "Heating Up",
+     "rank": 1
+    },
+    {
+     "tree": "Fire",
+     "talent": "Master of Elements",
+     "rank": 3
+    },
+    {
+     "tree": "Fire",
+     "talent": "Critical Mass",
+     "rank": 3
+    },
+    {
+     "tree": "Fire",
+     "talent": "Fire Power",
+     "rank": 3
+    },
+    {
+     "tree": "Fire",
+     "talent": "Combustion",
+     "rank": 1
+    },
+    {
+     "tree": "Frost",
+     "talent": "Precision",
+     "rank": 3
+    }
+   ],
+   "why": "Matches talentsforever's Fire 16/32/3 shape. Improved Scorch (5 stacks, +15% Fire damage), Heating Up (crits speed up Pyroblast), Fire Power (+3% per Fire effect, up to 12%) and Combustion. Choose it if early raid tests favor Fire (some tier lists rank Fire first, low confidence).",
+   "conf": "unverified",
+   "date": "2026-10-30"
+  },
+  {
+   "name": "Frost PvP / world PvP (PvP realm)",
+   "points": "17/0/34",
+   "key_talents": [
+    "Ice Barrier",
+    "Ice Block",
+    "Cold Snap",
+    "Shatter",
+    "Fingers of Frost",
+    "Ice Lance",
+    "Frostbite",
+    "Improved Counterspell",
+    "Arcane Concentration"
+   ],
+   "allocation": [
+    {
+     "tree": "Arcane",
+     "talent": "Arcane Resilience",
+     "rank": 3
+    },
+    {
+     "tree": "Arcane",
+     "talent": "Improved Channeling",
+     "rank": 2
+    },
+    {
+     "tree": "Arcane",
+     "talent": "Arcane Subtlety",
+     "rank": 2
+    },
+    {
+     "tree": "Arcane",
+     "talent": "Magic Absorption",
+     "rank": 2
+    },
+    {
+     "tree": "Arcane",
+     "talent": "Arcane Concentration",
+     "rank": 5
+    },
+    {
+     "tree": "Arcane",
+     "talent": "Arcane Geometry",
+     "rank": 1
+    },
+    {
+     "tree": "Arcane",
+     "talent": "Improved Counterspell",
+     "rank": 2
+    },
+    {
+     "tree": "Frost",
+     "talent": "Improved Frostbolt",
+     "rank": 5
+    },
+    {
+     "tree": "Frost",
+     "talent": "Precision",
+     "rank": 3
+    },
+    {
+     "tree": "Frost",
+     "talent": "Frost Warding",
+     "rank": 2
+    },
+    {
+     "tree": "Frost",
+     "talent": "Ice Shards",
+     "rank": 5
+    },
+    {
+     "tree": "Frost",
+     "talent": "Frostbite",
+     "rank": 3
+    },
+    {
+     "tree": "Frost",
+     "talent": "Improved Frost Nova",
+     "rank": 2
+    },
+    {
+     "tree": "Frost",
+     "talent": "Permafrost",
+     "rank": 3
+    },
+    {
+     "tree": "Frost",
+     "talent": "Ice Lance",
+     "rank": 1
+    },
+    {
+     "tree": "Frost",
+     "talent": "Shatter",
+     "rank": 3
+    },
+    {
+     "tree": "Frost",
+     "talent": "Ice Block",
+     "rank": 1
+    },
+    {
+     "tree": "Frost",
+     "talent": "Arctic Reach",
+     "rank": 2
+    },
+    {
+     "tree": "Frost",
+     "talent": "Cold Snap",
+     "rank": 1
+    },
+    {
+     "tree": "Frost",
+     "talent": "Fingers of Frost",
+     "rank": 2
+    },
+    {
+     "tree": "Frost",
+     "talent": "Ice Barrier",
+     "rank": 1
+    }
+   ],
+   "why": "LFCarry rates Frost A for PvP. The deep Frost survival kit plus Improved Counterspell (4 s silence) and Arcane Resilience armor. Presence of Mind (20 Arcane points) can't fit alongside Ice Barrier in 51 points.",
+   "conf": "unverified",
+   "date": "2026-10-30",
+   "conf_note": "was 'derived'; no level-60 testing exists before raids open Dec 9"
+  },
+  {
+   "name": "Frost AoE farm",
+   "points": "11/0/40",
+   "key_talents": [
+    "Improved Blizzard",
+    "Permafrost",
+    "Arctic Reach",
+    "Improved Frost Nova",
+    "Improved Cone of Cold",
+    "Frost Channeling",
+    "Ice Barrier",
+    "Arcane Concentration"
+   ],
+   "allocation": [
+    {
+     "tree": "Arcane",
+     "talent": "Arcane Resilience",
+     "rank": 3
+    },
+    {
+     "tree": "Arcane",
+     "talent": "Improved Channeling",
+     "rank": 2
+    },
+    {
+     "tree": "Arcane",
+     "talent": "Arcane Concentration",
+     "rank": 5
+    },
+    {
+     "tree": "Arcane",
+     "talent": "Magic Absorption",
+     "rank": 1
+    },
+    {
+     "tree": "Frost",
+     "talent": "Improved Frostbolt",
+     "rank": 5
+    },
+    {
+     "tree": "Frost",
+     "talent": "Precision",
+     "rank": 3
+    },
+    {
+     "tree": "Frost",
+     "talent": "Frost Warding",
+     "rank": 2
+    },
+    {
+     "tree": "Frost",
+     "talent": "Ice Shards",
+     "rank": 5
+    },
+    {
+     "tree": "Frost",
+     "talent": "Improved Frost Nova",
+     "rank": 2
+    },
+    {
+     "tree": "Frost",
+     "talent": "Permafrost",
+     "rank": 3
+    },
+    {
+     "tree": "Frost",
+     "talent": "Frost Channeling",
+     "rank": 3
+    },
+    {
+     "tree": "Frost",
+     "talent": "Improved Blizzard",
+     "rank": 3
+    },
+    {
+     "tree": "Frost",
+     "talent": "Ice Lance",
+     "rank": 1
+    },
+    {
+     "tree": "Frost",
+     "talent": "Arctic Reach",
+     "rank": 2
+    },
+    {
+     "tree": "Frost",
+     "talent": "Ice Block",
+     "rank": 1
+    },
+    {
+     "tree": "Frost",
+     "talent": "Shatter",
+     "rank": 3
+    },
+    {
+     "tree": "Frost",
+     "talent": "Improved Cone of Cold",
+     "rank": 3
+    },
+    {
+     "tree": "Frost",
+     "talent": "Cold Snap",
+     "rank": 1
+    },
+    {
+     "tree": "Frost",
+     "talent": "Fingers of Frost",
+     "rank": 2
+    },
+    {
+     "tree": "Frost",
+     "talent": "Ice Barrier",
+     "rank": 1
+    }
+   ],
+   "why": "No Frostbite, so random freezes don't scatter the pack (conquestcapped AoE build). Improved Blizzard and Permafrost chill the pack, Arctic Reach widens Frost Nova and Cone of Cold, and Arcane Concentration makes AoE casts free.",
+   "conf": "unverified",
+   "date": "2026-10-30",
+   "conf_note": "was 'derived'; no level-60 testing exists before raids open Dec 9"
+  }
+ ],
+ "professions": {
+  "leveling": "Tailoring + Enchanting. Skinning before 10 for vendor money is optional (Maxroll).",
+  "at_60": "Tailoring + Enchanting for gear and wands, or Engineering for PvP tools (Gnome Engineering Specialization reduces failures).",
+  "why": "Every guide that covers professions picks Tailoring (spell-power cloth and bags) plus Enchanting (wands and disenchanting greens) for Mages. Engineering is the PvP/AoE-farm alternative (conquestcapped). Forever recipes and the camping/Campfire buffs are covered in Harvest & professions.",
+  "src": [
+   "https://www.method.gg/wow-forever/wow-forever-mage-leveling-guide-and-talents",
+   "https://conquestcapped.com/guides/wow-forever/wow-forever-mage-leveling/",
+   "https://maxroll.gg/wow-forever/class-guides/mage-leveling-guide",
+   "https://www.warcrafttavern.com/forever/guides/mage-leveling/"
+  ],
+  "date": "2026-10-30"
+ },
+ "consumables_60": [
+  "Mana Ruby (itemId 8008, conjured with Conjure Mana Ruby at 58)",
+  "Major Mana Potion (itemId 13444; exists in client item data, Forever source unconfirmed)",
+  "Greater Arcane Elixir (itemId 13454; exists in client, source unconfirmed)",
+  "Flask of Supreme Power (itemId 13512; exists in client, source unconfirmed)",
+  "Brilliant Wizard Oil (itemId 20749; exists in client, source unconfirmed)",
+  "Elixir of Frost Power (itemId 17708) if Frost; exists in client, source unconfirmed",
+  "Runn Tum Tuber Surprise (itemId 18254, Intellect food) or Nightfin Soup (itemId 13931, mana regen); exist in client, source unconfirmed",
+  "Demonic Rune (itemId 12662) / Dark Rune (itemId 20520) for mana; exist in client, source unconfirmed",
+  "Greater Fire Protection Potion (itemId 13457) for fire-heavy bosses such as Onyxia; exists in client, source unconfirmed",
+  "Free Action Potion (itemId 5634) and Limited Invulnerability Potion (itemId 3387) for world PvP; exist in client, source unconfirmed",
+  "Not in the 70707 client item table: Mageblood Potion and Elixir of Greater Firepower; don't plan around them"
+ ],
+ "pre_raid_targets": [],
+ "macros": [
+  {
+   "name": "Sheep (mouseover/focus)",
+   "body": "#showtooltip Polymorph\n/cast [@mouseover,harm,nodead][@focus,harm,nodead][] Polymorph",
+   "why": "Polymorph a second mob or player without losing your target."
+  },
+  {
+   "name": "Interrupt",
+   "body": "#showtooltip Counterspell\n/stopcasting\n/cast Counterspell",
+   "why": "Cancels your own cast so Counterspell fires instantly."
+  },
+  {
+   "name": "Blink now",
+   "body": "#showtooltip Blink\n/stopcasting\n/cast Blink",
+   "why": "Escape mid-cast."
+  },
+  {
+   "name": "Ice Block toggle",
+   "body": "#showtooltip Ice Block\n/cancelaura Ice Block\n/cast Ice Block",
+   "why": "Press once to block, again to leave early."
+  },
+  {
+   "name": "Wand (no toggle-off)",
+   "body": "#showtooltip Shoot\n/cast !Shoot",
+   "why": "Starts the wand without turning it off on a second press; remember the 0.5 s stand-still."
+  },
+  {
+   "name": "Mana gem",
+   "body": "#showtooltip\n/use Mana Ruby\n/use Mana Citrine\n/use Mana Jade\n/use Mana Agate",
+   "why": "One button for whichever gem you carry."
+  },
+  {
+   "name": "Arcane burst",
+   "body": "#showtooltip Arcane Power\n/cast Presence of Mind\n/cast Arcane Power\n/use 13",
+   "why": "Arcane raid burst: both talents are off the global cooldown; slot 13 is your top trinket."
+  }
+ ],
+ "pvp_realm_survival": [
+  "Keep Ice Barrier (40+) and Frost/Ice Armor up when you travel; a pre-shielded Mage survives the rogue opener.",
+  "Against melee: Frost Nova, Blink out, then Cone of Cold and Frostbolt to kite. Save Ice Block for when you're stunned and low, then Cold Snap to get Nova/Block back.",
+  "Polymorph the second attacker or a healer; Counterspell healers and casters (Improved Counterspell adds a 4 s silence).",
+  "Gnome: Escape Artist breaks roots/slows. Human: Will to Survive breaks stuns. Skyborne: Walk on Air or Slow Fall off cliffs to escape.",
+  "Conjured food and water mean no vendor stops in contested hubs; Teleport to a capital (20+) when ganked repeatedly.",
+  "Frostbite's freeze shares diminishing returns with Hunter and Warrior roots (Oct 30 datamine), so don't count on chained freezes in world PvP."
+ ],
+ "forever_changes": [
+  {
+   "change": "Talent trees are new Trait trees with one-point 'gold' talents at 11, 16, 21 and 31 points. Mage golds: Arcane Blast/Arcane Wrath/Presence of Mind/Arcane Power, Pyroblast/Heating Up/Blast Wave/Combustion, Ice Lance/Ice Block/Cold Snap/Ice Barrier.",
+   "date": "2026-10-30",
+   "src": "https://wago.tools/db2/TraitNode?build=1.60.1.70707",
+   "conf": "game"
+  },
+  {
+   "change": "Arcane Wrath added as the new 16-point Arcane talent (needs Arcane Blast; 6 s cooldown; spell damage +5% of max Mana).",
+   "date": "2026-10-16",
+   "src": "https://us.forums.blizzard.com/en/wow/t/wow-forever-beta-development-notes-%E2%80%93-updated-october-26/2360696",
+   "conf": "blizzard"
+  },
+  {
+   "change": "Arcane Blast redesigned: 1.5 s cast; each cast grants a stacking spell-damage buff (12% of Intellect in the live tooltip; LFCarry quoted 15%) and +100% mana cost, up to 4 stacks for 15 s.",
+   "date": "2026-10-16",
+   "src": "https://us.forums.blizzard.com/en/wow/t/wow-forever-beta-development-notes-%E2%80%93-updated-october-26/2360696",
+   "conf": "blizzard"
+  },
+  {
+   "change": "Arcane Focus removed. Improved Channeling moved to row 1 col 2, Arcane Resilience to row 1 col 3 (now 3 ranks: armor = 75% of Intellect), Missile Barrage to row 2 col 4 (2 ranks). Blizzard's Oct 16 note had put Missile Barrage in row 1.",
+   "date": "2026-10-30",
+   "src": "https://playfulls.com/patch-notes/2026-10-30-datamined-hotfixes-before-launch",
+   "conf": "game"
+  },
+  {
+   "change": "Improved Fireball renamed Accelerant and now also speeds up Frostfire Bolt and Arcane Wrath.",
+   "date": "2026-10-30",
+   "src": "https://playfulls.com/patch-notes/2026-10-30-datamined-hotfixes-before-launch",
+   "conf": "game"
+  },
+  {
+   "change": "Incineration now 5 ranks: +10% crit for Fire Blast, Ice Lance, Arcane Blast and Scorch. Critical Mass is now 3 ranks for 6%. LFCarry's Oct 25 '5 ranks, 10%' Critical Mass is outdated.",
+   "date": "2026-10-30",
+   "src": "https://playfulls.com/patch-notes/2026-10-30-datamined-hotfixes-before-launch",
+   "conf": "game"
+  },
+  {
+   "change": "Improved Fire Blast moved to row 3 col 4 (2 ranks). On Oct 16, Wake of Fire reverted to Improved Fire Blast and lost its on-kill bonus.",
+   "date": "2026-10-30",
+   "src": "https://playfulls.com/patch-notes/2026-10-30-datamined-hotfixes-before-launch",
+   "conf": "game"
+  },
+  {
+   "change": "Fire Power redesigned: 3 points, +3% Fire damage per Fire effect on the target, up to 12%.",
+   "date": "2026-10-16",
+   "src": "https://us.forums.blizzard.com/en/wow/t/wow-forever-beta-development-notes-%E2%80%93-updated-october-26/2360696",
+   "conf": "blizzard"
+  },
+  {
+   "change": "Hot Streak renamed Heating Up. Non-periodic Fire crits cut the next Pyroblast's cast time by 25% per stack (3 stacks, 20 s), and Fire Blast always adds a stack. Combustion went back to 3 charges.",
+   "date": "2026-10-01",
+   "src": "https://us.forums.blizzard.com/en/wow/t/wow-forever-beta-development-notes-%E2%80%93-updated-october-26/2360696",
+   "conf": "blizzard"
+  },
+  {
+   "change": "Elemental Precision renamed Precision; its hit bonus (6% at 3/3) now applies to all spells.",
+   "date": "2026-10-30",
+   "src": "https://playfulls.com/patch-notes/2026-10-30-datamined-hotfixes-before-launch",
+   "conf": "game"
+  },
+  {
+   "change": "Ice Lance is a Frost row-3 talent. In the live tooltip it does 300% damage to Frozen targets (Blizzard's Oct 16 '200%' was reversed) and has an 8 sec cooldown.",
+   "date": "2026-10-30",
+   "src": "https://playfulls.com/patch-notes/2026-10-30-datamined-hotfixes-before-launch",
+   "conf": "game"
+  },
+  {
+   "change": "Fingers of Frost (row 5, needs Ice Lance): Chill effects have a 15% chance to make your next 2 spells treat the target as Frozen.",
+   "date": "2026-10-30",
+   "src": "https://wago.tools/db2/TraitNode?build=1.60.1.70707",
+   "conf": "game"
+  },
+  {
+   "change": "Frost Blast, added at level 24 on Oct 16, can no longer be trained (it isn't on the 70707 trainer list). Guides that mention it are outdated.",
+   "date": "2026-10-30",
+   "src": "https://playfulls.com/patch-notes/2026-10-30-datamined-hotfixes-before-launch",
+   "conf": "game"
+  },
+  {
+   "change": "Winter's Chill redesigned: no crit debuff. It now makes the target take more damage from your next Cone of Cold (+20% at 5/5).",
+   "date": "2026-10-16",
+   "src": "https://us.forums.blizzard.com/en/wow/t/wow-forever-beta-development-notes-%E2%80%93-updated-october-26/2360696",
+   "conf": "blizzard"
+  },
+  {
+   "change": "Cone of Cold: the first 4 targets hit are slowed an extra 10% for an extra 3 s.",
+   "date": "2026-10-16",
+   "src": "https://us.forums.blizzard.com/en/wow/t/wow-forever-beta-development-notes-%E2%80%93-updated-october-26/2360696",
+   "conf": "blizzard"
+  },
+  {
+   "change": "Shatter is now 3 ranks for +50% crit vs Frozen. Ice Block moved to row 4 (level 25), Cold Snap to row 5, Ice Barrier now needs Cold Snap, and Arcane Power needs Presence of Mind. Piercing Ice was removed.",
+   "date": "2026-10-30",
+   "src": "https://wago.tools/db2/TraitNode?build=1.60.1.70707",
+   "conf": "game"
+  },
+  {
+   "change": "Frostbite's freeze shares a diminishing-returns group with Hunter Entrapment/Counterattack/Improved Wing Clip and Warrior Improved Hamstring; Frost Nova keeps its own.",
+   "date": "2026-10-30",
+   "src": "https://playfulls.com/patch-notes/2026-10-30-datamined-hotfixes-before-launch",
+   "conf": "unverified"
+  },
+  {
+   "change": "Frostfire Bolt is trainable at 40 (ranks at 50 and 60). It does Frostfire damage plus a 40% slow and is checked against the lower of Fire and Frost resist.",
+   "date": "2026-10-30",
+   "src": "https://wago.tools/db2/SpellName?build=1.60.1.70707",
+   "conf": "game"
+  },
+  {
+   "change": "New Teleport: Dalaran at level 50.",
+   "date": "2026-10-30",
+   "src": "https://wago.tools/db2/SpellName?build=1.60.1.70707",
+   "conf": "game"
+  },
+  {
+   "change": "New Comprehension system: Comprehend Scroll at level 6 deciphers world-drop scrolls, and Study (1 hr cooldown, needs a Library and a Light Feather) gives bundles of scrolls. Scrolls got a balance pass and can't be cast while moving.",
+   "date": "2026-10-01",
+   "src": "https://us.forums.blizzard.com/en/wow/t/wow-forever-beta-development-notes-%E2%80%93-updated-october-26/2360696",
+   "conf": "blizzard"
+  },
+  {
+   "change": "Downranking penalty: low ranks get much less spell damage, and rank 1 Frostbolt at 60 has 0% Frostbite chance. Frostbolt/Fireball/Arcane Missiles ranks were rebalanced so each new rank is an upgrade.",
+   "date": "2026-10-08",
+   "src": "https://us.forums.blizzard.com/en/wow/t/wow-forever-beta-development-notes-%E2%80%93-updated-october-26/2360696",
+   "conf": "blizzard"
+  },
+  {
+   "change": "Wands no longer gain spell damage (Sep 24) and need a 0.5 s stand-still before shooting (Oct 16).",
+   "date": "2026-10-16",
+   "src": "https://us.forums.blizzard.com/en/wow/t/wow-forever-beta-development-notes-%E2%80%93-updated-october-26/2360696",
+   "conf": "blizzard"
+  },
+  {
+   "change": "Clearcasting no longer procs from Dampen/Amplify Magic. Arcane Missiles checks line of sight only at channel start. Impact can't proc from Flamestrike's DoT.",
+   "date": "2026-10-16",
+   "src": "https://us.forums.blizzard.com/en/wow/t/wow-forever-beta-development-notes-%E2%80%93-updated-october-26/2360696",
+   "conf": "blizzard"
+  },
+  {
+   "change": "Racials reworked twice. Gnome Eureka! is now an 8 s buff with no charges (Oct 16). On Oct 26 Human Ruthless went to 1% crit and Human Spirit to +10% Spirit, and Skyborne Wind Blessed to 2% haste and Read Leyline to 50%, with the Attuned/Charged states added.",
+   "date": "2026-10-26",
+   "src": "https://us.forums.blizzard.com/en/wow/t/wow-forever-beta-development-notes-%E2%80%93-updated-october-26/2360696",
+   "conf": "blizzard"
+  },
+  {
+   "change": "Dual Specialization unlocks at 40 (LFCarry; other guides cite Blizzard's class deep dives; cost unconfirmed).",
+   "date": "2026-10-25",
+   "src": "https://lfcarry.com/guides/wow-forever-mage",
+   "conf": "community"
+  }
+ ],
+ "mistakes_to_avoid": [
+  "Don't plan on Frost Nova then Ice Lance spam: Ice Lance has an 8 sec cooldown since Oct 30. Ice Lance once, then Frostbolt the frozen target for Shatter crits.",
+  "Don't downrank Frostbolt to fish for Frostbite freezes: low ranks lose most spell damage, and rank 1 at 60 has 0% Frostbite (Blizzard Oct 1). conquestcapped says the same.",
+  "Don't follow beta talent orders naming Piercing Ice, Arcane Focus, Elemental Precision, Improved Fireball or Frost Blast. They were removed or renamed (Maxroll's Oct 30 and conquestcapped's Oct 28 guides still list some).",
+  "Don't take Frostbite in an AoE-farm build: random freezes scatter the pack.",
+  "Don't start with huge AoE pulls before you've tested the spot; use a mana gem before the pull, not after (conquestcapped). Forever AoE limits aren't confirmed.",
+  "Don't expect the wand to scale with spell power (removed Sep 24), and stand still 0.5 s before it fires.",
+  "Don't buy water or food; conjure it. Don't cast a full Frostbolt on a mob with a sliver of health; finish it with Fire Blast or the wand.",
+  "Don't waste Ice Block early: it's a 5 min cooldown. Blink and Frost Nova first, Ice Block when stunned and low, then Cold Snap (40+ build).",
+  "Don't run Arcane Blast to 4 stacks at low levels without mana to spare: each stack doubles its cost (Warcraft Tavern)."
+ ],
+ "role_in_account": "Portals and teleports for every alt (Stormwind/Ironforge at 20, Darnassus at 30, portals at 40 and 50, new Teleport: Dalaran at 50); conjured food, water and mana gems so alts never buy drinks; the account's AoE gold farmer; Tailoring bags and Enchanting disenchants; Comprehension scroll utility (Khadgar's Unlocking opens locks up to 125, Minor Evocation); Arcane Brilliance, Remove Lesser Curse, Polymorph and Counterspell for groups.",
+ "open_questions": [
+  "VALIDATION: talent names, rows and prereqs were checked against the corrected Forever talent data (talentsforever, 70630 + Oct 28/30 hotfixes) and against our own rebuild from the live client (wago Trait tables 1.60.1.70707 + a live client's DBCache.bin, 2026-11-01). All 3 Mage trees are identical in both. The old reference was the client's vestigial Classic Talent table.",
+  "Brief says '51 + 2 extra if Talented is real'. Game data: Talented ranks 1-5 are point sources at levels 9..5, but TraitCurrency 3820 caps at 51, so Talented moves points earlier and adds none. the leveling order lists all 51 points.",
+  "Does your account have Legacy points from the beta grant ('Play in the WoW: Forever Beta' = 16 points)? Only beta testers got it; if you have them, Talented changes your first character's levels.",
+  "Which raid spec is best at 60 (Arcane vs Fire vs Frost) is unknown until Dec 9; every tier list is beta-based and low confidence.",
+  "Forever pre-raid gear: level-60 content wasn't in the beta, and the new dungeons (Ruins of Loradaeron, Excavation: Wetlands, City of Dalaran, Drowned City, Krol'Dok Stronghold, Alcaz Island, Timbermaw Hold, Shaper's Terrace) have no loot lists in any source we can read, so the pre-raid gear list is empty.",
+  "How do Frost talents treat Frostfire Bolt (Shatter, Ice Shards, Frostbite procs from its slow)? Is it better than Frostbolt for a 40+ Frost leveler? No source tests it.",
+  "Ice Lance mana cost conflicts (talentsforever shows 45 on Oct 28 and 55 on Oct 30). Does Fingers of Frost bypass the 8 s cooldown? Unknown.",
+  "Read Leyline: the live tooltip says Attuned lasts 15 min; Blizzard's Oct 26 note says 1 hour.",
+  "Eureka! Mage tooltip says 'damaging abilities' (no 'non-periodic'), but Blizzard Oct 1 says Eureka! no longer benefits periodic effects; assume it doesn't boost DoTs or Blizzard ticks until tested.",
+  "Dual spec cost (10 g vs 50 g reports) and exact level (Blizzard said 40; 30 was discussed).",
+  "Forever AoE target caps and the 'boosting/dungeon farming' nerfs claimed on the Blizzard forum (Oct 29) are unverified.",
+  "Consumables: the listed items exist in the 70707 client item table, but which recipes/drops exist in Forever still needs confirming (see Harvest & professions).",
+  "Skyborne start zone and launch crowding: see Leveling route.",
+  "Unreachable sources: Icy Veins and Mobalytics (HTTP 403), Zockify Mage leveling (403; its search snippet recommends Arcane early, Frost from 30), reddit (blocked to our fetcher). wowhead not used, per policy."
+ ]
+}

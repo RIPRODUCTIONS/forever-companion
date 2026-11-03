@@ -1,0 +1,1740 @@
+{
+ "class": "Warrior",
+ "checked": "2026-11-01",
+ "summary": "Forever's Warrior keeps Arms/Fury/Protection but reworks rage: rage from hits is normalized to weapon speed, crits give 100% more rage, rage from damage taken ignores armor and absorbs, and Tactical Mastery (14) and a self-healing Victory Rush (20) are now baseline. The trees gained new talents (Spearing Strike, Bloodthrill, one Weaponmaster for all weapon types, Lingering Rage, Furious Precision, Raging Blows, Gore Drinker, Master of Defense, Vanguard, Focused Rage, Bastion). Pick it if you want to tank (Protection is also the most-planned leveling spec, 47.9% of 88,729 planned orders) or play the raid's melee backbone with a raid-wide Battle Shout.",
+ "ratings": {
+  "leveling": "B",
+  "solo_safety_pvp_realm": "B",
+  "raid_dps_or_role": "A",
+  "gold_farming": "C",
+  "group_demand": "A",
+  "notes": "Derived judgments, not a published tier list. Leveling B: no self-heal until Victory Rush at 20 (wow.gg), and Warcraft Tavern calls current rage generation 'very low compared to Classic'; Method calls Warrior 'a fairly rigid leveling class'. Protection's block/dodge rage (Shield Specialization, Master of Defense) and Thunder Clap AoE make solo leveling steadier. Raid A: tank or melee DPS, plus raid-wide Battle Shout (Oct 15). Group demand A: every dungeon needs a tank. Gold C: no source names a Warrior farming niche.",
+  "src": [
+   "https://wow.gg/guides/wow-forever-fury-warrior-beta",
+   "https://www.warcrafttavern.com/forever/guides/warrior/",
+   "https://www.method.gg/wow-forever/wow-forever-warrior-leveling-guide-and-talents",
+   "https://us.forums.blizzard.com/en/wow/t/2360696/6",
+   "https://talentsforever.com/warrior/leveling"
+  ]
+ },
+ "alliance_races": [
+  {
+   "race": "Human",
+   "verdict": "best",
+   "why": "Will to Survive breaks every stun (3 min cooldown), the best world-PvP racial a Warrior can get, and Ruthless is a flat +1% crit with any weapon. The Oct 26 pass halved Ruthless (was 2%), so older 'Human is S tier' lists overrate it.",
+   "racials": [
+    "Ruthless: +1% critical strike chance with all spells and attacks",
+    "The Human Spirit: Spirit +10%",
+    "Perception: 3 min cd, greatly raises stealth detection for 20 sec",
+    "Will to Survive: 3 min cd, removes all Stun effects"
+   ],
+   "start_zone": "Northshire Valley (Elwynn Forest)",
+   "src": [
+    "https://talentsforever.com/export/warrior.json",
+    "https://us.forums.blizzard.com/en/wow/t/2360696/7",
+    "https://www.warcrafttavern.com/forever/guides/warrior/",
+    "https://lfcarry.com/guides/wow-forever-warrior",
+    "Leveling route research"
+   ],
+   "conf": "game"
+  },
+  {
+   "race": "Dwarf",
+   "verdict": "good",
+   "why": "Stoneform is a tank and anti-Rogue button (cleanses bleed/poison/disease, -10% physical damage for 8 sec), and Artisan's Precision adds +1% hit. Earth Fury (+2% crit damage) was removed Oct 26, so guides that praise it (Warcraft Tavern, LFCarry) are out of date.",
+   "racials": [
+    "Stoneform: 3 min cd, removes and grants immunity to Bleed, Poison and Disease, -10% Physical damage taken for 8 sec",
+    "Artisan's Precision: +1% hit with spells and attacks",
+    "Big Game Hunter: +5% damage vs Beasts",
+    "Find Treasure: shows treasure on the minimap"
+   ],
+   "start_zone": "Coldridge Valley (Dun Morogh), hub Anvilmar",
+   "src": [
+    "https://talentsforever.com/export/warrior.json",
+    "https://us.forums.blizzard.com/en/wow/t/2360696/7",
+    "https://conquestcapped.com/guides/wow-forever/wow-forever-shaman-totem-quests/"
+   ],
+   "conf": "game"
+  },
+  {
+   "race": "Night Elf",
+   "verdict": "good",
+   "why": "Elune's Light is a big burst window (+10% crit for 15 sec), Quickness gives tanks +1% dodge, and Shadowmeld drops you out of a fight or sheds threat (2 min cd if used in combat). Warcraft Tavern calls Elune's Light 'fantastic'.",
+   "racials": [
+    "Elune's Light: 3 min cd, +10% crit with all spells and attacks for 15 sec",
+    "Quickness: +1% dodge, +2% movement speed",
+    "Shadowmeld: 10 sec cd (2 min if used in combat)",
+    "Wisp Spirit: +75% speed as a wisp after death"
+   ],
+   "start_zone": "Shadowglen (Teldrassil)",
+   "src": [
+    "https://talentsforever.com/export/warrior.json",
+    "https://www.warcrafttavern.com/forever/guides/warrior/",
+    "Leveling route research"
+   ],
+   "conf": "game"
+  },
+  {
+   "race": "Gnome",
+   "verdict": "ok",
+   "why": "Escape Artist removes the Warrior's worst PvP problem (snares and roots). Expansive Mind (+5% max Rage) rarely matters because Warriors seldom cap Rage (Warcraft Tavern), and Eureka! is a small 8 sec, 2 min cooldown boost.",
+   "racials": [
+    "Escape Artist: 2 min cd, removes movement impairing effects, 3 sec immunity",
+    "Expansive Mind: +5% maximum Rage",
+    "Eureka!: 2 min cd, 8 sec of 10% cheaper and 10% stronger non-periodic damaging abilities",
+    "Engineering Specialization: engineering devices fail 20% less"
+   ],
+   "start_zone": "Coldridge Valley (Dun Morogh), shared with Dwarves",
+   "src": [
+    "https://talentsforever.com/export/warrior.json",
+    "https://www.warcrafttavern.com/forever/guides/warrior/",
+    "https://us.forums.blizzard.com/en/wow/t/2360696/1",
+    "Leveling route research"
+   ],
+   "conf": "game"
+  },
+  {
+   "race": "High Order Skyborne",
+   "verdict": "ok",
+   "why": "Wind Blessed (+2% haste, cut from 3% on Oct 26) is the only combat passive; Warcraft Tavern says Skyborne 'doesn't provide much to Warriors'. Walk on Air is a nice escape off ledges. Pick it for looks or for the Skyborne start, not for power.",
+   "racials": [
+    "Wind Blessed: +2% spell, melee and ranged haste",
+    "Walk on Air: 1.5 min cd, glide for 10 sec",
+    "Read Leyline: 2 sec cast, 2 min cd, +50% health and mana regen for 15 sec (100% while Attuned at a Ley Line)",
+    "Elemental Insight: +5% damage vs Elementals"
+   ],
+   "start_zone": "Zephras Isle (its own map)",
+   "src": [
+    "https://talentsforever.com/export/warrior.json",
+    "https://us.forums.blizzard.com/en/wow/t/2360696/7",
+    "https://us.forums.blizzard.com/en/wow/t/2360696/1",
+    "https://www.warcrafttavern.com/forever/guides/warrior/",
+    "Leveling route research"
+   ],
+   "conf": "game"
+  }
+ ],
+ "leveling": {
+  "spec": "Protection (sword and board) to 60",
+  "why": "The most-held leveling order on talentsforever (47.9% of 88,729 planned Warrior orders, 18 Sep-16 Oct). Method recommends Protection for solo leveling. Blocks give 5 Rage (Shield Specialization 5/5) and dodges/parries give 5 Rage with a shield (Master of Defense 2/2). That fixes Forever's low rage. Vanguard lets Charge work in Defensive Stance, Focused Rage cuts ability costs by 3, and Bastion adds 10% damage with a shield. You can tank every dungeon on the way. The order ends at 7/5/39, the #1 level-60 Warrior build on talentsforever, so no respec is needed if you want to tank raids.",
+  "talent_order": [
+   {
+    "level": 10,
+    "tree": "Protection",
+    "talent": "Shield Specialization",
+    "rank": 1,
+    "row": 1,
+    "col": 2
+   },
+   {
+    "level": 11,
+    "tree": "Protection",
+    "talent": "Shield Specialization",
+    "rank": 2,
+    "row": 1,
+    "col": 2
+   },
+   {
+    "level": 12,
+    "tree": "Protection",
+    "talent": "Shield Specialization",
+    "rank": 3,
+    "row": 1,
+    "col": 2
+   },
+   {
+    "level": 13,
+    "tree": "Protection",
+    "talent": "Shield Specialization",
+    "rank": 4,
+    "row": 1,
+    "col": 2
+   },
+   {
+    "level": 14,
+    "tree": "Protection",
+    "talent": "Shield Specialization",
+    "rank": 5,
+    "row": 1,
+    "col": 2
+   },
+   {
+    "level": 15,
+    "tree": "Protection",
+    "talent": "Improved Thunder Clap",
+    "rank": 1,
+    "row": 2,
+    "col": 4
+   },
+   {
+    "level": 16,
+    "tree": "Protection",
+    "talent": "Improved Thunder Clap",
+    "rank": 2,
+    "row": 2,
+    "col": 4
+   },
+   {
+    "level": 17,
+    "tree": "Protection",
+    "talent": "Improved Thunder Clap",
+    "rank": 3,
+    "row": 2,
+    "col": 4
+   },
+   {
+    "level": 18,
+    "tree": "Protection",
+    "talent": "Improved Bloodrage",
+    "rank": 1,
+    "row": 1,
+    "col": 1
+   },
+   {
+    "level": 19,
+    "tree": "Protection",
+    "talent": "Improved Bloodrage",
+    "rank": 2,
+    "row": 1,
+    "col": 1
+   },
+   {
+    "level": 20,
+    "tree": "Protection",
+    "talent": "Improved Revenge",
+    "rank": 1,
+    "row": 2,
+    "col": 3
+   },
+   {
+    "level": 21,
+    "tree": "Protection",
+    "talent": "Improved Revenge",
+    "rank": 2,
+    "row": 2,
+    "col": 3
+   },
+   {
+    "level": 22,
+    "tree": "Protection",
+    "talent": "Improved Revenge",
+    "rank": 3,
+    "row": 2,
+    "col": 3
+   },
+   {
+    "level": 23,
+    "tree": "Protection",
+    "talent": "Master of Defense",
+    "rank": 1,
+    "row": 3,
+    "col": 2
+   },
+   {
+    "level": 24,
+    "tree": "Protection",
+    "talent": "Master of Defense",
+    "rank": 2,
+    "row": 3,
+    "col": 2
+   },
+   {
+    "level": 25,
+    "tree": "Protection",
+    "talent": "Last Stand",
+    "rank": 1,
+    "row": 3,
+    "col": 1
+   },
+   {
+    "level": 26,
+    "tree": "Protection",
+    "talent": "Defiance",
+    "rank": 1,
+    "row": 3,
+    "col": 4
+   },
+   {
+    "level": 27,
+    "tree": "Protection",
+    "talent": "Defiance",
+    "rank": 2,
+    "row": 3,
+    "col": 4
+   },
+   {
+    "level": 28,
+    "tree": "Protection",
+    "talent": "Defiance",
+    "rank": 3,
+    "row": 3,
+    "col": 4
+   },
+   {
+    "level": 29,
+    "tree": "Protection",
+    "talent": "Vanguard",
+    "rank": 1,
+    "row": 4,
+    "col": 2
+   },
+   {
+    "level": 30,
+    "tree": "Protection",
+    "talent": "Concussion Blow",
+    "rank": 1,
+    "row": 5,
+    "col": 2
+   },
+   {
+    "level": 31,
+    "tree": "Protection",
+    "talent": "Focused Rage",
+    "rank": 1,
+    "row": 5,
+    "col": 3
+   },
+   {
+    "level": 32,
+    "tree": "Protection",
+    "talent": "Focused Rage",
+    "rank": 2,
+    "row": 5,
+    "col": 3
+   },
+   {
+    "level": 33,
+    "tree": "Protection",
+    "talent": "Focused Rage",
+    "rank": 3,
+    "row": 5,
+    "col": 3
+   },
+   {
+    "level": 34,
+    "tree": "Protection",
+    "talent": "Improved Shield Wall",
+    "rank": 1,
+    "row": 5,
+    "col": 1
+   },
+   {
+    "level": 35,
+    "tree": "Protection",
+    "talent": "Bastion",
+    "rank": 1,
+    "row": 6,
+    "col": 3
+   },
+   {
+    "level": 36,
+    "tree": "Protection",
+    "talent": "Bastion",
+    "rank": 2,
+    "row": 6,
+    "col": 3
+   },
+   {
+    "level": 37,
+    "tree": "Protection",
+    "talent": "Bastion",
+    "rank": 3,
+    "row": 6,
+    "col": 3
+   },
+   {
+    "level": 38,
+    "tree": "Protection",
+    "talent": "Bastion",
+    "rank": 4,
+    "row": 6,
+    "col": 3
+   },
+   {
+    "level": 39,
+    "tree": "Protection",
+    "talent": "Bastion",
+    "rank": 5,
+    "row": 6,
+    "col": 3
+   },
+   {
+    "level": 40,
+    "tree": "Protection",
+    "talent": "Shield Slam",
+    "rank": 1,
+    "row": 7,
+    "col": 2
+   },
+   {
+    "level": 41,
+    "tree": "Protection",
+    "talent": "Improved Shield Wall",
+    "rank": 2,
+    "row": 5,
+    "col": 1
+   },
+   {
+    "level": 42,
+    "tree": "Fury",
+    "talent": "Cruelty",
+    "rank": 1,
+    "row": 1,
+    "col": 3
+   },
+   {
+    "level": 43,
+    "tree": "Fury",
+    "talent": "Cruelty",
+    "rank": 2,
+    "row": 1,
+    "col": 3
+   },
+   {
+    "level": 44,
+    "tree": "Fury",
+    "talent": "Cruelty",
+    "rank": 3,
+    "row": 1,
+    "col": 3
+   },
+   {
+    "level": 45,
+    "tree": "Fury",
+    "talent": "Cruelty",
+    "rank": 4,
+    "row": 1,
+    "col": 3
+   },
+   {
+    "level": 46,
+    "tree": "Fury",
+    "talent": "Cruelty",
+    "rank": 5,
+    "row": 1,
+    "col": 3
+   },
+   {
+    "level": 47,
+    "tree": "Arms",
+    "talent": "Deflection",
+    "rank": 1,
+    "row": 1,
+    "col": 2
+   },
+   {
+    "level": 48,
+    "tree": "Arms",
+    "talent": "Deflection",
+    "rank": 2,
+    "row": 1,
+    "col": 2
+   },
+   {
+    "level": 49,
+    "tree": "Arms",
+    "talent": "Deflection",
+    "rank": 3,
+    "row": 1,
+    "col": 2
+   },
+   {
+    "level": 50,
+    "tree": "Arms",
+    "talent": "Deflection",
+    "rank": 4,
+    "row": 1,
+    "col": 2
+   },
+   {
+    "level": 51,
+    "tree": "Arms",
+    "talent": "Deflection",
+    "rank": 5,
+    "row": 1,
+    "col": 2
+   },
+   {
+    "level": 52,
+    "tree": "Arms",
+    "talent": "Improved Charge",
+    "rank": 1,
+    "row": 2,
+    "col": 1
+   },
+   {
+    "level": 53,
+    "tree": "Arms",
+    "talent": "Improved Charge",
+    "rank": 2,
+    "row": 2,
+    "col": 1
+   },
+   {
+    "level": 54,
+    "tree": "Protection",
+    "talent": "Anticipation",
+    "rank": 1,
+    "row": 2,
+    "col": 1
+   },
+   {
+    "level": 55,
+    "tree": "Protection",
+    "talent": "Anticipation",
+    "rank": 2,
+    "row": 2,
+    "col": 1
+   },
+   {
+    "level": 56,
+    "tree": "Protection",
+    "talent": "Anticipation",
+    "rank": 3,
+    "row": 2,
+    "col": 1
+   },
+   {
+    "level": 57,
+    "tree": "Protection",
+    "talent": "Anticipation",
+    "rank": 4,
+    "row": 2,
+    "col": 1
+   },
+   {
+    "level": 58,
+    "tree": "Protection",
+    "talent": "Anticipation",
+    "rank": 5,
+    "row": 2,
+    "col": 1
+   },
+   {
+    "level": 59,
+    "tree": "Protection",
+    "talent": "Improved Sunder Armor",
+    "rank": 1,
+    "row": 4,
+    "col": 1
+   },
+   {
+    "level": 60,
+    "tree": "Protection",
+    "talent": "Improved Sunder Armor",
+    "rank": 2,
+    "row": 4,
+    "col": 1
+   }
+  ],
+  "final_split": "7/5/39",
+  "talented_perk": "Legacy perk 'Talented' (5 ranks) moves the first talent point from level 10 down to 9/8/7/6/5, but the cap stays 51 points ('you still may not have more than 51 total talent points'). With rank 5, point #n arrives at level 4+n and all 51 points are in by 55. Same order, just earlier.",
+  "respec_points": [
+   {
+    "level": 40,
+    "to": "Add a second spec: Fury 17/34/0 for DPS groups, or Arms for world PvP",
+    "why": "Dual Talent Specialization unlocks at 40 for 10 gold at the class trainer (warcraft.wiki.gg); respec fees decay toward 1 gold over time."
+   },
+   {
+    "level": 60,
+    "to": "Keep Protection 7/5/39 to tank raids, or swap the second spec to Fury 17/34/0 for raid DPS",
+    "why": "At 60 the most-planned builds are Fury 36% and Protection 36% (talentsforever, 25,682 builds with 41+ points since the Oct 8 patch)."
+   }
+  ],
+  "alt_orders": [
+   {
+    "name": "Fury (dual wield) 10-60",
+    "spec": "Fury",
+    "final_split": "17/34/0",
+    "conf": "community",
+    "why": "Full crowd order on talentsforever (25.1% of planned leveling orders). It ends exactly at 17/34/0, the most-used Fury build at 60. Cruelty and Unbridled Wrath first, Death Wish at 36, Bloodthirst at 42.",
+    "talent_order": [
+     {
+      "level": 10,
+      "tree": "Fury",
+      "talent": "Cruelty",
+      "rank": 1,
+      "row": 1,
+      "col": 3
+     },
+     {
+      "level": 11,
+      "tree": "Fury",
+      "talent": "Cruelty",
+      "rank": 2,
+      "row": 1,
+      "col": 3
+     },
+     {
+      "level": 12,
+      "tree": "Fury",
+      "talent": "Cruelty",
+      "rank": 3,
+      "row": 1,
+      "col": 3
+     },
+     {
+      "level": 13,
+      "tree": "Fury",
+      "talent": "Cruelty",
+      "rank": 4,
+      "row": 1,
+      "col": 3
+     },
+     {
+      "level": 14,
+      "tree": "Fury",
+      "talent": "Cruelty",
+      "rank": 5,
+      "row": 1,
+      "col": 3
+     },
+     {
+      "level": 15,
+      "tree": "Fury",
+      "talent": "Unbridled Wrath",
+      "rank": 1,
+      "row": 2,
+      "col": 3
+     },
+     {
+      "level": 16,
+      "tree": "Fury",
+      "talent": "Unbridled Wrath",
+      "rank": 2,
+      "row": 2,
+      "col": 3
+     },
+     {
+      "level": 17,
+      "tree": "Fury",
+      "talent": "Unbridled Wrath",
+      "rank": 3,
+      "row": 2,
+      "col": 3
+     },
+     {
+      "level": 18,
+      "tree": "Fury",
+      "talent": "Unbridled Wrath",
+      "rank": 4,
+      "row": 2,
+      "col": 3
+     },
+     {
+      "level": 19,
+      "tree": "Fury",
+      "talent": "Unbridled Wrath",
+      "rank": 5,
+      "row": 2,
+      "col": 3
+     },
+     {
+      "level": 20,
+      "tree": "Fury",
+      "talent": "Furious Precision",
+      "rank": 1,
+      "row": 3,
+      "col": 1
+     },
+     {
+      "level": 21,
+      "tree": "Fury",
+      "talent": "Furious Precision",
+      "rank": 2,
+      "row": 3,
+      "col": 1
+     },
+     {
+      "level": 22,
+      "tree": "Fury",
+      "talent": "Furious Precision",
+      "rank": 3,
+      "row": 3,
+      "col": 1
+     },
+     {
+      "level": 23,
+      "tree": "Fury",
+      "talent": "Lingering Rage",
+      "rank": 1,
+      "row": 2,
+      "col": 2
+     },
+     {
+      "level": 24,
+      "tree": "Fury",
+      "talent": "Lingering Rage",
+      "rank": 2,
+      "row": 2,
+      "col": 2
+     },
+     {
+      "level": 25,
+      "tree": "Fury",
+      "talent": "Dual Wield Specialization",
+      "rank": 1,
+      "row": 4,
+      "col": 1
+     },
+     {
+      "level": 26,
+      "tree": "Fury",
+      "talent": "Dual Wield Specialization",
+      "rank": 2,
+      "row": 4,
+      "col": 1
+     },
+     {
+      "level": 27,
+      "tree": "Fury",
+      "talent": "Dual Wield Specialization",
+      "rank": 3,
+      "row": 4,
+      "col": 1
+     },
+     {
+      "level": 28,
+      "tree": "Fury",
+      "talent": "Dual Wield Specialization",
+      "rank": 4,
+      "row": 4,
+      "col": 1
+     },
+     {
+      "level": 29,
+      "tree": "Fury",
+      "talent": "Dual Wield Specialization",
+      "rank": 5,
+      "row": 4,
+      "col": 1
+     },
+     {
+      "level": 30,
+      "tree": "Fury",
+      "talent": "Enrage",
+      "rank": 1,
+      "row": 4,
+      "col": 3
+     },
+     {
+      "level": 31,
+      "tree": "Fury",
+      "talent": "Enrage",
+      "rank": 2,
+      "row": 4,
+      "col": 3
+     },
+     {
+      "level": 32,
+      "tree": "Fury",
+      "talent": "Enrage",
+      "rank": 3,
+      "row": 4,
+      "col": 3
+     },
+     {
+      "level": 33,
+      "tree": "Fury",
+      "talent": "Enrage",
+      "rank": 4,
+      "row": 4,
+      "col": 3
+     },
+     {
+      "level": 34,
+      "tree": "Fury",
+      "talent": "Enrage",
+      "rank": 5,
+      "row": 4,
+      "col": 3
+     },
+     {
+      "level": 35,
+      "tree": "Fury",
+      "talent": "Raging Blows",
+      "rank": 1,
+      "row": 4,
+      "col": 2
+     },
+     {
+      "level": 36,
+      "tree": "Fury",
+      "talent": "Death Wish",
+      "rank": 1,
+      "row": 5,
+      "col": 2
+     },
+     {
+      "level": 37,
+      "tree": "Fury",
+      "talent": "Flurry",
+      "rank": 1,
+      "row": 6,
+      "col": 2
+     },
+     {
+      "level": 38,
+      "tree": "Fury",
+      "talent": "Flurry",
+      "rank": 2,
+      "row": 6,
+      "col": 2
+     },
+     {
+      "level": 39,
+      "tree": "Fury",
+      "talent": "Flurry",
+      "rank": 3,
+      "row": 6,
+      "col": 2
+     },
+     {
+      "level": 40,
+      "tree": "Fury",
+      "talent": "Flurry",
+      "rank": 4,
+      "row": 6,
+      "col": 2
+     },
+     {
+      "level": 41,
+      "tree": "Fury",
+      "talent": "Flurry",
+      "rank": 5,
+      "row": 6,
+      "col": 2
+     },
+     {
+      "level": 42,
+      "tree": "Fury",
+      "talent": "Bloodthirst",
+      "rank": 1,
+      "row": 7,
+      "col": 2
+     },
+     {
+      "level": 43,
+      "tree": "Arms",
+      "talent": "Improved Rend",
+      "rank": 1,
+      "row": 1,
+      "col": 3
+     },
+     {
+      "level": 44,
+      "tree": "Arms",
+      "talent": "Improved Rend",
+      "rank": 2,
+      "row": 1,
+      "col": 3
+     },
+     {
+      "level": 45,
+      "tree": "Arms",
+      "talent": "Improved Rend",
+      "rank": 3,
+      "row": 1,
+      "col": 3
+     },
+     {
+      "level": 46,
+      "tree": "Arms",
+      "talent": "Improved Heroic Strike",
+      "rank": 1,
+      "row": 1,
+      "col": 1
+     },
+     {
+      "level": 47,
+      "tree": "Arms",
+      "talent": "Improved Heroic Strike",
+      "rank": 2,
+      "row": 1,
+      "col": 1
+     },
+     {
+      "level": 48,
+      "tree": "Arms",
+      "talent": "Improved Heroic Strike",
+      "rank": 3,
+      "row": 1,
+      "col": 1
+     },
+     {
+      "level": 49,
+      "tree": "Arms",
+      "talent": "Improved Tactical Mastery",
+      "rank": 1,
+      "row": 2,
+      "col": 2
+     },
+     {
+      "level": 50,
+      "tree": "Arms",
+      "talent": "Improved Tactical Mastery",
+      "rank": 2,
+      "row": 2,
+      "col": 2
+     },
+     {
+      "level": 51,
+      "tree": "Arms",
+      "talent": "Improved Tactical Mastery",
+      "rank": 3,
+      "row": 2,
+      "col": 2
+     },
+     {
+      "level": 52,
+      "tree": "Arms",
+      "talent": "Improved Tactical Mastery",
+      "rank": 4,
+      "row": 2,
+      "col": 2
+     },
+     {
+      "level": 53,
+      "tree": "Arms",
+      "talent": "Improved Tactical Mastery",
+      "rank": 5,
+      "row": 2,
+      "col": 2
+     },
+     {
+      "level": 54,
+      "tree": "Arms",
+      "talent": "Deep Wounds",
+      "rank": 1,
+      "row": 3,
+      "col": 3
+     },
+     {
+      "level": 55,
+      "tree": "Arms",
+      "talent": "Deep Wounds",
+      "rank": 2,
+      "row": 3,
+      "col": 3
+     },
+     {
+      "level": 56,
+      "tree": "Arms",
+      "talent": "Deep Wounds",
+      "rank": 3,
+      "row": 3,
+      "col": 3
+     },
+     {
+      "level": 57,
+      "tree": "Arms",
+      "talent": "Anger Management",
+      "rank": 1,
+      "row": 3,
+      "col": 2
+     },
+     {
+      "level": 58,
+      "tree": "Fury",
+      "talent": "Improved Execute",
+      "rank": 1,
+      "row": 4,
+      "col": 4
+     },
+     {
+      "level": 59,
+      "tree": "Arms",
+      "talent": "Impale",
+      "rank": 1,
+      "row": 4,
+      "col": 3
+     },
+     {
+      "level": 60,
+      "tree": "Arms",
+      "talent": "Impale",
+      "rank": 2,
+      "row": 4,
+      "col": 3
+     }
+    ],
+    "src": [
+     "https://talentsforever.com/warrior/leveling",
+     "https://talentsforever.com/warrior/builds"
+    ]
+   },
+   {
+    "name": "Arms (two-hander) 10-39",
+    "spec": "Arms",
+    "conf": "community",
+    "why": "The Arms crowd order agrees only to 39: Improved Rend 3, Deflection 2, Improved Tactical Mastery 5, Improved Overpower 2, Deep Wounds 3, Anger Management, Impale 2, Two-Handed Weapon Specialization 3, Weaponmaster 5, Sweeping Strikes, Improved Hamstring 3. After 40 most take Mortal Strike (98%), Cruelty (86%), Bloodthrill (40%) and Spearing Strike (27%). Warcraft Tavern's beta Arms build prefers Bloodthrill over Weaponmaster.",
+    "talent_order": null,
+    "src": [
+     "https://talentsforever.com/warrior/leveling",
+     "https://www.warcrafttavern.com/forever/guides/warrior/"
+    ]
+   }
+  ],
+  "src": [
+   "https://talentsforever.com/warrior/leveling",
+   "https://talentsforever.com/warrior/builds",
+   "https://www.method.gg/wow-forever/wow-forever-warrior-leveling-guide-and-talents",
+   "https://www.warcrafttavern.com/forever/guides/warrior/",
+   "Forever talent data (talentsforever.com export, beta client 1.60.1.70630 + server hotfixes Oct 28/30)",
+   "https://warcraft.wiki.gg/wiki/World_of_Warcraft:_Forever"
+  ],
+  "conf": "derived"
+ },
+ "key_abilities": [
+  {
+   "level": 1,
+   "name": "Battle Shout",
+   "spellId": 6673,
+   "why": "Keep it up always. Raid-wide since the Oct 15 build; Improved Battle Shout is now baseline."
+  },
+  {
+   "level": 1,
+   "name": "Heroic Strike",
+   "spellId": 78,
+   "why": "Rage dump; queue it only when you have spare Rage (rage decays out of combat)."
+  },
+  {
+   "level": 4,
+   "name": "Charge",
+   "spellId": 100,
+   "why": "Opener: Rage plus a 1 sec stun. With the Vanguard talent it also works in Defensive Stance."
+  },
+  {
+   "level": 4,
+   "name": "Rend",
+   "spellId": 772,
+   "why": "Forever gave Rend big Attack Power scaling and it tags the mob instantly; it also feeds Bloodthrill (Arms)."
+  },
+  {
+   "level": 6,
+   "name": "Thunder Clap",
+   "spellId": 6343,
+   "why": "Now scales with Attack Power, works in Defensive Stance and has a 6 sec cooldown: your pack-pull button."
+  },
+  {
+   "level": 8,
+   "name": "Hamstring",
+   "spellId": 1715,
+   "why": "Kiting and stopping runners. On a PvP realm, bind it."
+  },
+  {
+   "level": 10,
+   "name": "Bloodrage",
+   "spellId": 2687,
+   "why": "Free Rage between pulls. Improved Bloodrage boosts it."
+  },
+  {
+   "level": 10,
+   "name": "Defensive Stance",
+   "spellId": 71,
+   "why": "From the level 10 quest Bartleby's Mug (Alliance), which also teaches Sunder Armor and Taunt."
+  },
+  {
+   "level": 10,
+   "name": "Sunder Armor",
+   "spellId": 7386,
+   "why": "Same level 10 quest. Usable even when a stronger Expose Armor is up; threat scales with Attack Power."
+  },
+  {
+   "level": 10,
+   "name": "Taunt",
+   "spellId": 355,
+   "why": "Same level 10 quest. Bind it for dungeons."
+  },
+  {
+   "level": 12,
+   "name": "Overpower",
+   "spellId": 7384,
+   "why": "Use after a dodge. Bloodthrill (Arms) lets Rend targets proc it."
+  },
+  {
+   "level": 12,
+   "name": "Shield Bash",
+   "spellId": 72,
+   "why": "Interrupt (needs a shield). Improved Shield Bash adds a 3 sec Silence."
+  },
+  {
+   "level": 14,
+   "name": "Tactical Mastery",
+   "spellId": 1310185,
+   "why": "New baseline: keep 10 Rage when you change stance. Before 14, a stance swap costs all your Rage."
+  },
+  {
+   "level": 14,
+   "name": "Revenge",
+   "spellId": 6572,
+   "why": "Prot's core hit after a block, dodge or parry; Improved Revenge adds 60% damage."
+  },
+  {
+   "level": 14,
+   "name": "Demoralizing Shout",
+   "spellId": 1160,
+   "why": "Debuffs are strong in Forever; keep it on packs. It generates threat since Oct 8."
+  },
+  {
+   "level": 16,
+   "name": "Shield Block",
+   "spellId": 2565,
+   "why": "Blocks feed Shield Specialization Rage and Revenge."
+  },
+  {
+   "level": 20,
+   "name": "Victory Rush",
+   "spellId": 402927,
+   "why": "New baseline at 20: 30 sec cooldown, heals 10% of max health, usable for 20 sec after a kill. Press it after every kill."
+  },
+  {
+   "level": 20,
+   "name": "Slam",
+   "spellId": 1240193,
+   "why": "Forever Slam rank 1 at 20. 18 sec cooldown and no spell pushback; Improved Slam (Arms) speeds it up."
+  },
+  {
+   "level": 20,
+   "name": "Cleave",
+   "spellId": 845,
+   "why": "Two-target rage dump; Raging Blows (Fury) cuts its cost by 3."
+  },
+  {
+   "level": 20,
+   "name": "Retaliation",
+   "spellId": 20230,
+   "why": "No longer shares a cooldown with Recklessness or Shield Wall (15 min cooldown)."
+  },
+  {
+   "level": 22,
+   "name": "Intimidating Shout",
+   "spellId": 5246,
+   "why": "Panic button vs adds and in world PvP."
+  },
+  {
+   "level": 24,
+   "name": "Execute",
+   "spellId": 5308,
+   "why": "Finisher under 20% health."
+  },
+  {
+   "level": 28,
+   "name": "Shield Wall",
+   "spellId": 871,
+   "why": "15 min cooldown in Forever; Improved Shield Wall 2/2 cuts it by 11 min."
+  },
+  {
+   "level": 30,
+   "name": "Berserker Stance",
+   "spellId": 2458,
+   "why": "Learned from the quest The Affray at 30, which also gives Intercept."
+  },
+  {
+   "level": 30,
+   "name": "Intercept",
+   "spellId": 20252,
+   "why": "From The Affray at 30. Gap closer in Berserker Stance."
+  },
+  {
+   "level": 30,
+   "name": "Berserker Rage",
+   "spellId": 18499,
+   "why": "Fear break; Improved Berserker Rage adds Rage and removes slows."
+  },
+  {
+   "level": 36,
+   "name": "Whirlwind",
+   "spellId": 1680,
+   "why": "Berserker Stance only; always hits with both weapons in Forever (no talent needed)."
+  },
+  {
+   "level": 38,
+   "name": "Pummel",
+   "spellId": 6552,
+   "why": "Berserker Stance interrupt."
+  },
+  {
+   "level": 50,
+   "name": "Recklessness",
+   "spellId": 1719,
+   "why": "Burst cooldown; no shared cooldown with Retaliation or Shield Wall."
+  }
+ ],
+ "skip_training": [
+  "Mocking Blow ranks (16/26/36/46/56): a taunt backup you rarely press while questing; Taunt from the level 10 quest covers dungeons. (derived)",
+  "Heroic Strike ranks as Fury/Arms: wow.gg calls Heroic Strike 'rarely used while leveling' for DPS Warriors; as Protection it is your rage dump, so keep it current.",
+  "Challenging Shout (26): dungeon emergency only; it can wait if gold is tight. (derived)"
+ ],
+ "rotation": {
+  "leveling": [
+   "Keep Battle Shout up; Bloodrage between pulls",
+   "Charge in (with Vanguard you can stay in Defensive Stance)",
+   "Rend if the mob will live through a few ticks",
+   "Revenge whenever it lights up; Shield Block to force blocks and Revenge procs",
+   "Thunder Clap on every pack (6 sec cooldown, scales with Attack Power)",
+   "Heroic Strike only with spare Rage; don't overspend as the mob dies, because Rage decays",
+   "Victory Rush after every kill (20 sec window, heals 10%)",
+   "Shield Slam on cooldown from 40"
+  ],
+  "aoe": [
+   "Thunder Clap + Demoralizing Shout on the pack",
+   "Revenge and Cleave as Rage allows",
+   "Concussion Blow or Intimidating Shout if it gets dicey",
+   "Arms: Sweeping Strikes; Fury and Arms: Whirlwind from 36 (Berserker Stance)"
+  ],
+  "raid": [
+   "Fury DPS: Bloodthirst on cooldown, Whirlwind on cooldown, Heroic Strike or Cleave to spend extra Rage, Execute under 20%, Death Wish + Recklessness for burn windows (derived from talent and ability text; no Forever raid rotation is published yet)",
+   "Tank: Shield Slam > Revenge > Sunder Armor; Shield Block for block-triggered Rage; Thunder Clap and Demoralizing Shout on adds (derived)"
+  ]
+ },
+ "pet_or_form_notes": [
+  "Stances: Battle (neutral), Defensive (from the level 10 quest; less damage dealt and taken, more threat) and Berserker (from The Affray at 30; more crit, more damage taken).",
+  "Tactical Mastery (14, baseline) keeps 10 Rage on a stance swap; Improved Tactical Mastery adds up to +15 (25 total).",
+  "Whirlwind and Intercept need Berserker Stance; Thunder Clap works in Battle or Defensive."
+ ],
+ "stat_priority": {
+  "leveling": "Weapon damage > Hit > Crit > Strength > Agility > Stamina (wow.gg Fury beta guide). Rage scales with weapon speed, not weapon damage, so a slow hard-hitting weapon still matters for damage.",
+  "raid": "Not published for Forever yet; Warcraft Tavern says stat priorities will be added later. Forever unified Hit and Crit across attack types and replaced some weapon skill bonuses with Expertise, so Classic hit-cap math may not carry over.",
+  "src": [
+   "https://wow.gg/guides/wow-forever-fury-warrior-beta",
+   "https://www.warcrafttavern.com/forever/guides/warrior/"
+  ]
+ },
+ "raid_build_60": {
+  "spec": "Fury",
+  "role": "dps",
+  "points": "17/34/0",
+  "key_talents": [
+   "Cruelty",
+   "Unbridled Wrath",
+   "Furious Precision",
+   "Dual Wield Specialization",
+   "Enrage",
+   "Raging Blows",
+   "Death Wish",
+   "Flurry",
+   "Bloodthirst",
+   "Deep Wounds",
+   "Impale",
+   "Improved Tactical Mastery",
+   "Anger Management"
+  ],
+  "allocation": [
+   {
+    "tree": "Arms",
+    "talent": "Improved Heroic Strike",
+    "row": 1,
+    "col": 1,
+    "rank": 3
+   },
+   {
+    "tree": "Arms",
+    "talent": "Improved Rend",
+    "row": 1,
+    "col": 3,
+    "rank": 3
+   },
+   {
+    "tree": "Arms",
+    "talent": "Improved Tactical Mastery",
+    "row": 2,
+    "col": 2,
+    "rank": 5
+   },
+   {
+    "tree": "Arms",
+    "talent": "Anger Management",
+    "row": 3,
+    "col": 2,
+    "rank": 1
+   },
+   {
+    "tree": "Arms",
+    "talent": "Deep Wounds",
+    "row": 3,
+    "col": 3,
+    "rank": 3
+   },
+   {
+    "tree": "Arms",
+    "talent": "Impale",
+    "row": 4,
+    "col": 3,
+    "rank": 2
+   },
+   {
+    "tree": "Fury",
+    "talent": "Cruelty",
+    "row": 1,
+    "col": 3,
+    "rank": 5
+   },
+   {
+    "tree": "Fury",
+    "talent": "Lingering Rage",
+    "row": 2,
+    "col": 2,
+    "rank": 2
+   },
+   {
+    "tree": "Fury",
+    "talent": "Unbridled Wrath",
+    "row": 2,
+    "col": 3,
+    "rank": 5
+   },
+   {
+    "tree": "Fury",
+    "talent": "Furious Precision",
+    "row": 3,
+    "col": 1,
+    "rank": 3
+   },
+   {
+    "tree": "Fury",
+    "talent": "Dual Wield Specialization",
+    "row": 4,
+    "col": 1,
+    "rank": 5
+   },
+   {
+    "tree": "Fury",
+    "talent": "Raging Blows",
+    "row": 4,
+    "col": 2,
+    "rank": 1
+   },
+   {
+    "tree": "Fury",
+    "talent": "Enrage",
+    "row": 4,
+    "col": 3,
+    "rank": 5
+   },
+   {
+    "tree": "Fury",
+    "talent": "Improved Execute",
+    "row": 4,
+    "col": 4,
+    "rank": 1
+   },
+   {
+    "tree": "Fury",
+    "talent": "Death Wish",
+    "row": 5,
+    "col": 2,
+    "rank": 1
+   },
+   {
+    "tree": "Fury",
+    "talent": "Flurry",
+    "row": 6,
+    "col": 2,
+    "rank": 5
+   },
+   {
+    "tree": "Fury",
+    "talent": "Bloodthirst",
+    "row": 7,
+    "col": 2,
+    "rank": 1
+   }
+  ],
+  "why": "The most-used Fury family among 25,682 Warrior builds with 41+ points since the Oct 8 patch (talentsforever #2 overall; Fury leads 36% of builds). The exact ranks come from the full crowd Fury order, which ends at this build.",
+  "src": [
+   "https://talentsforever.com/warrior/builds",
+   "https://talentsforever.com/warrior/leveling"
+  ],
+  "conf": "community"
+ },
+ "other_builds_60": [
+  {
+   "name": "Protection tank",
+   "points": "7/5/39",
+   "key_talents": [
+    "Shield Specialization",
+    "Master of Defense",
+    "Defiance",
+    "Vanguard",
+    "Concussion Blow",
+    "Focused Rage",
+    "Bastion",
+    "Shield Slam",
+    "Improved Shield Wall",
+    "Anticipation",
+    "Improved Revenge",
+    "Last Stand"
+   ],
+   "allocation": [
+    {
+     "tree": "Arms",
+     "talent": "Deflection",
+     "row": 1,
+     "col": 2,
+     "rank": 5
+    },
+    {
+     "tree": "Arms",
+     "talent": "Improved Charge",
+     "row": 2,
+     "col": 1,
+     "rank": 2
+    },
+    {
+     "tree": "Fury",
+     "talent": "Cruelty",
+     "row": 1,
+     "col": 3,
+     "rank": 5
+    },
+    {
+     "tree": "Protection",
+     "talent": "Improved Bloodrage",
+     "row": 1,
+     "col": 1,
+     "rank": 2
+    },
+    {
+     "tree": "Protection",
+     "talent": "Shield Specialization",
+     "row": 1,
+     "col": 2,
+     "rank": 5
+    },
+    {
+     "tree": "Protection",
+     "talent": "Anticipation",
+     "row": 2,
+     "col": 1,
+     "rank": 5
+    },
+    {
+     "tree": "Protection",
+     "talent": "Improved Revenge",
+     "row": 2,
+     "col": 3,
+     "rank": 3
+    },
+    {
+     "tree": "Protection",
+     "talent": "Improved Thunder Clap",
+     "row": 2,
+     "col": 4,
+     "rank": 3
+    },
+    {
+     "tree": "Protection",
+     "talent": "Last Stand",
+     "row": 3,
+     "col": 1,
+     "rank": 1
+    },
+    {
+     "tree": "Protection",
+     "talent": "Master of Defense",
+     "row": 3,
+     "col": 2,
+     "rank": 2
+    },
+    {
+     "tree": "Protection",
+     "talent": "Defiance",
+     "row": 3,
+     "col": 4,
+     "rank": 3
+    },
+    {
+     "tree": "Protection",
+     "talent": "Improved Sunder Armor",
+     "row": 4,
+     "col": 1,
+     "rank": 2
+    },
+    {
+     "tree": "Protection",
+     "talent": "Vanguard",
+     "row": 4,
+     "col": 2,
+     "rank": 1
+    },
+    {
+     "tree": "Protection",
+     "talent": "Improved Shield Wall",
+     "row": 5,
+     "col": 1,
+     "rank": 2
+    },
+    {
+     "tree": "Protection",
+     "talent": "Concussion Blow",
+     "row": 5,
+     "col": 2,
+     "rank": 1
+    },
+    {
+     "tree": "Protection",
+     "talent": "Focused Rage",
+     "row": 5,
+     "col": 3,
+     "rank": 3
+    },
+    {
+     "tree": "Protection",
+     "talent": "Bastion",
+     "row": 6,
+     "col": 3,
+     "rank": 5
+    },
+    {
+     "tree": "Protection",
+     "talent": "Shield Slam",
+     "row": 7,
+     "col": 2,
+     "rank": 1
+    }
+   ],
+   "why": "#1 Warrior build on talentsforever (tagged Leveling and PvE). It is exactly where the leveling order above ends. The allocation is reconstructed: the crowd order to 49 plus the four most-taken picks for 50-60 (Deflection, Anticipation, Improved Charge, Improved Sunder Armor) land exactly on 7/5/39; the page itself doesn't list ranks."
+  },
+  {
+   "name": "Arms (two-hander) PvE",
+   "points": "35/16/0",
+   "key_talents": [
+    "Improved Rend",
+    "Improved Tactical Mastery",
+    "Improved Overpower",
+    "Anger Management",
+    "Deep Wounds",
+    "Two-Handed Weapon Specialization"
+   ],
+   "why": "Top full 51-point Arms build tagged PvE/DPS on talentsforever; the page names Improved Rend, Improved Tactical Mastery, Improved Overpower, Anger Management, Deep Wounds and Two-Handed Weapon Specialization as maxed (+10 more not listed). The most-used Arms family overall, 37/11/0 (#3: Bloodthrill 5/5, Sweeping Strikes, Weaponmaster 5/5, Improved Slam 2/2, Mortal Strike), is a 48-point plan, so it isn't used here."
+  },
+  {
+   "name": "Arms PvP (world PvP on a PvP realm)",
+   "points": "39/5/7",
+   "key_talents": [
+    "Mortal Strike",
+    "Improved Hamstring",
+    "Spearing Strike",
+    "Improved Charge",
+    "Improved Overpower",
+    "Deep Wounds"
+   ],
+   "why": "Top PvP-tagged Warrior build on talentsforever. Warcraft Tavern: Arms is favored for PvP; Mortal Strike, Improved Hamstring and Spearing Strike (dismounts) shine vs players. Exact ranks are not listed."
+  }
+ ],
+ "professions": {
+  "leveling": "Mining + Blacksmithing (Method, Warcraft Tavern, wow.gg): weapon stones add flat weapon damage, and Forever Blacksmithing has new Bind on Pickup gear with defensive stats. Skinning is Method's money option (its camp buff gives 2% crit). Cooking for +5% XP Well Fed food and campsites; First Aid for bandages.",
+  "at_60": "Blacksmithing for the BoP pieces, or Engineering (wow.gg, especially Gnomes) for trinkets and explosives. Don't drop Mining early if you go Engineering.",
+  "why": "A Warrior's leveling speed is mostly the weapon; Method says 95-100% of Warrior leveling damage comes from it.",
+  "src": [
+   "https://www.method.gg/wow-forever/wow-forever-warrior-leveling-guide-and-talents",
+   "https://www.warcrafttavern.com/forever/guides/warrior-leveling/",
+   "https://wow.gg/guides/wow-forever-fury-warrior-beta"
+  ]
+ },
+ "consumables_60": [
+  "Weapon Stones (Blacksmithing; flat weapon damage, Method)",
+  "Well Fed buff food from Cooking",
+  "Healing Potions on their own keybind (wow.gg)",
+  "Bandages from First Aid (Method pairs them with Hamstring and Intimidating Shout)",
+  "Specific Forever raid elixirs and flasks are not confirmed yet (still an open question)"
+ ],
+ "pre_raid_targets": [],
+ "leveling_gear_milestones": [
+  {
+   "level": 20,
+   "item": "Brutal Hauberk / Fire Hardened Hauberk",
+   "from": "level 20 quests (Warcraft Tavern)",
+   "src": "https://www.warcrafttavern.com/forever/guides/warrior-leveling/"
+  },
+  {
+   "level": 30,
+   "item": "Whirlwind Axe, Whirlwind Sword or Whirlwind Warhammer",
+   "from": "Whirlwind Weapon quest, level 30 (Warcraft Tavern); Method places the Whirlwind Axe quest in Alterac Mountains and notes many reagents can be bought on the Auction House",
+   "src": "https://www.warcrafttavern.com/forever/guides/warrior-leveling/"
+  }
+ ],
+ "macros": [
+  {
+   "name": "Charge or Intercept",
+   "body": "#showtooltip\n/cast [stance:3] Intercept; Charge",
+   "why": "One gap-closer key; with Vanguard, Charge works in Battle and Defensive Stance."
+  },
+  {
+   "name": "Overpower stance dance",
+   "body": "#showtooltip Overpower\n/cast [nostance:1] Battle Stance; Overpower",
+   "why": "First press goes to Battle Stance, second press Overpowers; Tactical Mastery keeps 10+ Rage through the swap."
+  },
+  {
+   "name": "Interrupt",
+   "body": "#showtooltip\n/cast [stance:3] Pummel; Shield Bash",
+   "why": "Pummel in Berserker Stance, Shield Bash otherwise (needs a shield)."
+  },
+  {
+   "name": "Bloodrage + Battle Shout",
+   "body": "#showtooltip Battle Shout\n/cast Bloodrage\n/cast Battle Shout",
+   "why": "Bloodrage is off the global cooldown, so one press gives Rage and the shout."
+  }
+ ],
+ "pvp_realm_survival": [
+  "Bind Hamstring and Piercing Howl (Fury talent) to stop kiters and runners; Intimidating Shout breaks a 2v1.",
+  "Victory Rush after every kill is your only baseline self-heal; keep a Healing Potion and bandages (First Aid) on bars.",
+  "Iron Will (Protection 1st row) reduces Stun and Fear durations by up to 15%; Human Will to Survive removes stuns outright.",
+  "Shield Wall (15 min, cut to 4 min with Improved Shield Wall 2/2) and Last Stand are your oh-no buttons as Protection.",
+  "Dwarf Stoneform shuts down Rogue poisons and bleeds; Gnome Escape Artist breaks roots and slows; Night Elf Shadowmeld drops you out of a fight.",
+  "Spearing Strike (Arms 16-point talent) dismounts a mounted target and does extra damage to it."
+ ],
+ "forever_changes": [
+  {
+   "change": "Rage from damage dealt depends on weapon speed; crits give more Rage (75% more, raised to 100% on Oct 1). Rage from damage taken ignores armor and absorbs.",
+   "date": "2026-10-01",
+   "src": "https://us.forums.blizzard.com/en/wow/t/2360696/4",
+   "conf": "blizzard"
+  },
+  {
+   "change": "Rage-from-damage-taken bugs fixed; rage rebalanced around 20-40% armor for questing Warriors (was 50%).",
+   "date": "2026-10-08",
+   "src": "https://us.forums.blizzard.com/en/wow/t/2360696/5",
+   "conf": "blizzard"
+  },
+  {
+   "change": "Baseline: Tactical Mastery at 14 (keep 10 Rage), Victory Rush at 20 (30 sec cd, heals 10% max health). Thunder Clap: AP scaling, Defensive Stance, 6 sec cd. Rend: AP scaling. Recklessness, Retaliation and Shield Wall no longer share a cooldown (Retaliation and Shield Wall 15 min). Improved Battle Shout, Improved Demoralizing Shout, Improved Shield Block and Improved Taunt are baseline.",
+   "date": "2026-09-30",
+   "src": "https://worldofwarcraft.blizzard.com/en-us/news/24301514",
+   "conf": "blizzard"
+  },
+  {
+   "change": "Weaponmaster replaces Axe, Mace, Sword and Polearm Specialization: Axe/Polearm crit, Mace/Staff armor ignore, Sword extra attack. Racial weapon specializations became generic (Human Ruthless).",
+   "date": "2026-09-30",
+   "src": "https://worldofwarcraft.blizzard.com/en-us/news/24301514",
+   "conf": "blizzard"
+  },
+  {
+   "change": "Bloodthrill proc chance 4/8/12/16/20% (main hand only); Slam cooldown 18 sec; Improved Slam cuts Slam's cooldown by 1.5/3 sec; Bastion and Focused Rage swapped (Focused Rage now row 5).",
+   "date": "2026-09-24",
+   "src": "https://us.forums.blizzard.com/en/wow/t/2360696/1",
+   "conf": "blizzard"
+  },
+  {
+   "change": "Fury rework: Lingering Rage and Furious Precision added, Gore Drinker added (row 6, needs Enrage), Improved Cleave and Boundless Rage removed, Flurry now needs Death Wish, Whirlwind always hits with both weapons, Bloodthirst AP ratio 45%, Berserker Rage at 30. Protection: Iron Will moved to row 1, Toughness removed. Spearing Strike no longer needs a two-hander (needs Battle Stance).",
+   "date": "2026-10-01",
+   "src": "https://us.forums.blizzard.com/en/wow/t/2360696/4",
+   "conf": "blizzard"
+  },
+  {
+   "change": "Battle Shout is raid-wide; Slam has no spell pushback; Overpower works vs much lower-level mobs; Lingering Rage no longer stops health regen after combat.",
+   "date": "2026-10-15",
+   "src": "https://us.forums.blizzard.com/en/wow/t/2360696/6",
+   "conf": "blizzard"
+  },
+  {
+   "change": "Racials: Ruthless (Human) +1% crit (was 2%); Human Spirit +10% Spirit; Dwarf Earth Fury removed and Artisan's Precision (+1% hit) added; Skyborne Wind-Blessed haste 2% (was 3%).",
+   "date": "2026-10-26",
+   "src": "https://us.forums.blizzard.com/en/wow/t/2360696/7",
+   "conf": "blizzard"
+  },
+  {
+   "change": "Talent milestones at 11, 16 (new), 21 and 31 points; 16-point talents are Spearing Strike, Raging Blows and Vanguard. Dual spec at 40.",
+   "date": "2026-09-30",
+   "src": "https://worldofwarcraft.blizzard.com/en-us/news/24301514",
+   "conf": "blizzard"
+  },
+  {
+   "change": "Legacy perk Talented: up to 5 ranks, first talent point at level 9 down to 5, still capped at 51 points.",
+   "date": "2026-10-30",
+   "src": "https://talentsforever.com/export/warrior.json",
+   "conf": "game"
+  }
+ ],
+ "mistakes_to_avoid": [
+  "Don't follow beta talent lists that name Boundless Rage, Improved Cleave, Toughness (Warrior), Improved Shield Block or Improved Taunt; they were removed or made baseline.",
+  "Do the level 10 Defensive Stance quest (Bartleby's Mug) right away: it is also where Sunder Armor and Taunt come from.",
+  "Don't stance-dance before Tactical Mastery at 14; until then a swap throws away all your Rage (wow.gg).",
+  "Don't expect self-healing before 20: Victory Rush is your first heal, so pull carefully and carry food and bandages (wow.gg).",
+  "Don't take Raging Blows before Whirlwind at 36; it only cuts Cleave and Whirlwind costs (Warcraft Tavern).",
+  "Don't plan around Classic gear lists or weapon-race bonuses: Forever reworked dungeon loot and removed race weapon specializations (wow.gg, LFCarry).",
+  "Don't forget the level 30 quest The Affray: Berserker Stance and Intercept come from it, not the trainer.",
+  "Polearms can only be trained from level 20 (Warcraft Tavern)."
+ ],
+ "role_in_account": "The account's tank and Blacksmith/Miner. A Protection Warrior lets the account run any dungeon on demand. Battle Shout is raid-wide, and Mining + Blacksmithing supplies weapon stones and BoP gear for alts. No portals, healthstones or resurrection.",
+ "open_questions": [
+  "Guides naming Warrior talents or racials not in the reference (outdated, beta): Warcraft Tavern lists Whirlwind among Fury talents (it is a baseline ability at 36); Method calls Tactical Mastery a talent (baseline at 14; the talent is Improved Tactical Mastery); Warcraft Tavern and LFCarry still list the Dwarf racial Earth Fury (removed Oct 26); Blizzard's Sep 30 deep dive lists Boundless Rage and Precision (row 5) for Fury, and Improved Cleave, which the Oct 1 build removed.",
+  "Talent trees come from the Forever talent data (beta client 70630 + Oct 28/30 hotfixes). Every Warrior talent there also exists as a spell in the installed 70707 client, but rank counts from hotfixes can't be checked against client files. Re-check the tree once in game on Nov 4.",
+  "talentsforever's leveling counts are from 18 Sep-16 Oct (before the Oct 28/30 hotfixes) and measure what people planned, not what is fastest. No source has a tested 1-60 Forever Warrior order.",
+  "Bloodthrill: Blizzard (Sep 24) says 4/8/12/16/20%; the reference's max-rank text says 20%; spell 1289682 in the 70707 client renders 15%. Exact per-rank values are unconfirmed.",
+  "Warcraft Tavern and Method undated/beta builds assumed a level 30 cap; their level 60 builds were promised for launch.",
+  "Level 60 Forever pre-raid gear, raid consumables and stat weights are not published yet. the pre-raid gear list is empty on purpose.",
+  "Item IDs for the Whirlwind weapons and hauberks are not on any page read, so they are omitted.",
+  "Skipped sources: Icy Veins, Mobalytics and Zockify returned HTTP 403; reddit is blocked for this agent; the Playfulls Oct 30 datamine was not found. Their claims (for example 'Icy Veins says Protection is fastest') are unverified here."
+ ],
+ "sources_read": [
+  {
+   "src": "Forever talent data (talentsforever.com export, beta client 1.60.1.70630 + server hotfixes Oct 28/30)",
+   "date": "2026-10-30",
+   "conf": "game"
+  },
+  {
+   "src": "data/gamedata.js (wago.tools DB2, client build 1.60.1.70707)",
+   "date": "2026-11-01",
+   "conf": "game"
+  },
+  {
+   "src": "https://us.forums.blizzard.com/en/wow/t/2360696",
+   "date": "2026-09-24..2026-10-27",
+   "conf": "blizzard",
+   "note": "WoW Forever Beta Development Notes, posts 1 (Sep 24), 4 (Oct 1), 5 (Oct 8), 6 (Oct 15 build 70425), 7-8 (Oct 26-27 racials)"
+  },
+  {
+   "src": "https://worldofwarcraft.blizzard.com/en-us/news/24301514",
+   "date": "2026-09-30",
+   "conf": "blizzard"
+  },
+  {
+   "src": "https://warcraft.wiki.gg/wiki/Warrior_abilities_(Forever)",
+   "date": "2026-10-19",
+   "conf": "community"
+  },
+  {
+   "src": "https://talentsforever.com/warrior/leveling",
+   "date": "2026-10-16",
+   "conf": "community"
+  },
+  {
+   "src": "https://talentsforever.com/warrior/builds",
+   "date": "2026-11-01",
+   "conf": "community"
+  },
+  {
+   "src": "https://talentsforever.com/export/warrior.json",
+   "date": "2026-10-30",
+   "conf": "game"
+  },
+  {
+   "src": "https://www.warcrafttavern.com/forever/guides/warrior-leveling/",
+   "date": "undated (beta)",
+   "conf": "community"
+  },
+  {
+   "src": "https://www.warcrafttavern.com/forever/guides/warrior/",
+   "date": "undated (beta)",
+   "conf": "community"
+  },
+  {
+   "src": "https://www.method.gg/wow-forever/wow-forever-warrior-leveling-guide-and-talents",
+   "date": "2026-10-09",
+   "conf": "community"
+  },
+  {
+   "src": "https://wow.gg/guides/wow-forever-fury-warrior-beta",
+   "date": "2026-10-01",
+   "conf": "community"
+  },
+  {
+   "src": "https://lfcarry.com/guides/wow-forever-warrior",
+   "date": "2026-10-25",
+   "conf": "community",
+   "note": "boosting sales page"
+  }
+ ]
+}

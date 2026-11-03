@@ -1,0 +1,1697 @@
+{
+ "class": "Shaman",
+ "checked": "2026-11-01",
+ "summary": "New for the Alliance: in Forever, Dwarves can be Shamans (the only Alliance Shaman race). Enhancement is the clear leveling pick (Warcraft Tavern: 'the cleanest path'; Method: 'the strongest leveling specialization'; 61.8% of planned orders). New tools: Fire Nova as a spell, Call of the Elements multi-totem drops, Totemic Projection, and new talents (Mental Dexterity turns Intellect into Attack Power, Maelstrom Weapon, Rage of the Farseer, Lava Burst, Riptide, Water Shield). Raid-wide Grace of Air, Strength of Earth, Windfury and Flametongue totems (Oct 15) make every raid want Shamans.",
+ "ratings": {
+  "leveling": "A",
+  "solo_safety_pvp_realm": "A",
+  "raid_dps_or_role": "A",
+  "gold_farming": "B",
+  "group_demand": "A",
+  "notes": "Derived judgments, not a published tier list. Leveling A: Warcraft Tavern, Method and the talentsforever crowd all pick Enhancement; instant indoor Ghost Wolf from 20 speeds questing. Safety A: self-heals, Earthbind and Frost Shock kiting, Ghost Wolf, Reincarnation (30), and Dwarf Stoneform. Raid A and demand A: four totems are raid-wide since Oct 15, plus Chain Heal and Mana Tide; Alliance had no Shamans in Classic. Gold B: Fire Nova around Magma/Searing Totem plus Earthbind gives an AoE pull option (Method: Fire Nova threat goes to you, supporting AoE tanking).",
+  "src": [
+   "https://www.warcrafttavern.com/forever/guides/shaman-leveling/",
+   "https://www.method.gg/wow-forever/wow-forever-shaman-leveling-guide-and-talents",
+   "https://talentsforever.com/shaman/leveling",
+   "https://us.forums.blizzard.com/en/wow/t/2360696/6"
+  ]
+ },
+ "alliance_races": [
+  {
+   "race": "Dwarf",
+   "verdict": "best",
+   "why": "The only Alliance race that can be a Shaman in Forever (client CharBaseInfo; Windshaper Skyborne Shamans are Horde). Artisan's Precision (+1% hit with spells and attacks) helps Enhancement and Elemental, and Stoneform is an anti-Rogue/bleed button and a 10% physical damage cut for 8 sec.",
+   "racials": [
+    "Stoneform: 3 min cd, removes and grants immunity to Bleed, Poison and Disease, -10% Physical damage taken for 8 sec",
+    "Artisan's Precision: +1% hit with spells and attacks",
+    "Big Game Hunter: +5% damage vs Beasts",
+    "Find Treasure: shows treasure on the minimap"
+   ],
+   "start_zone": "Coldridge Valley (Dun Morogh), hub Anvilmar (Call of Earth starts from Teo Hammerstorm in Anvilmar)",
+   "src": [
+    "data/gamedata.js (wago.tools DB2, client build 1.60.1.70707)",
+    "https://talentsforever.com/export/shaman.json",
+    "https://us.forums.blizzard.com/en/wow/t/2360696/7",
+    "https://conquestcapped.com/guides/wow-forever/wow-forever-shaman-totem-quests/",
+    "Leveling route research"
+   ],
+   "conf": "game"
+  }
+ ],
+ "leveling": {
+  "spec": "Enhancement (two-hander from 30) to 60",
+  "why": "Warcraft Tavern, Method and 61.8% of 104,893 planned Shaman orders on talentsforever agree on Enhancement. Thundering Strikes gives +5% crit, and Mental Dexterity gives Attack Power equal to 100% of Intellect, so Intellect is a melee stat. Improved Ghost Wolf (instant and indoors) comes before 20. Shamanistic Focus cuts Shock and Lightning Shield costs by 45%. Stormstrike comes at 25, Flurry (+25% attack speed after crits) next, then Improved Stormstrike (mana regen while casting and resets on dodge/parry). Maelstrom Weapon gives instant, cheaper Lightning Bolts, and Rage of the Farseer (+30% attack speed for 25 sec) comes at 40. The last 18 points go to Elemental for Concussion, Elemental Devastation (melee crit after spell crits), Call of Flame, Reverberation and Trial by Fire (Fire Nova). That ends at 18/33/0, the #1 Shaman build at 60.",
+  "talent_order": [
+   {
+    "level": 10,
+    "tree": "Enhancement",
+    "talent": "Thundering Strikes",
+    "rank": 1,
+    "row": 1,
+    "col": 2
+   },
+   {
+    "level": 11,
+    "tree": "Enhancement",
+    "talent": "Thundering Strikes",
+    "rank": 2,
+    "row": 1,
+    "col": 2
+   },
+   {
+    "level": 12,
+    "tree": "Enhancement",
+    "talent": "Thundering Strikes",
+    "rank": 3,
+    "row": 1,
+    "col": 2
+   },
+   {
+    "level": 13,
+    "tree": "Enhancement",
+    "talent": "Thundering Strikes",
+    "rank": 4,
+    "row": 1,
+    "col": 2
+   },
+   {
+    "level": 14,
+    "tree": "Enhancement",
+    "talent": "Thundering Strikes",
+    "rank": 5,
+    "row": 1,
+    "col": 2
+   },
+   {
+    "level": 15,
+    "tree": "Enhancement",
+    "talent": "Mental Dexterity",
+    "rank": 1,
+    "row": 2,
+    "col": 2
+   },
+   {
+    "level": 16,
+    "tree": "Enhancement",
+    "talent": "Mental Dexterity",
+    "rank": 2,
+    "row": 2,
+    "col": 2
+   },
+   {
+    "level": 17,
+    "tree": "Enhancement",
+    "talent": "Mental Dexterity",
+    "rank": 3,
+    "row": 2,
+    "col": 2
+   },
+   {
+    "level": 18,
+    "tree": "Enhancement",
+    "talent": "Improved Ghost Wolf",
+    "rank": 1,
+    "row": 2,
+    "col": 3
+   },
+   {
+    "level": 19,
+    "tree": "Enhancement",
+    "talent": "Improved Ghost Wolf",
+    "rank": 2,
+    "row": 2,
+    "col": 3
+   },
+   {
+    "level": 20,
+    "tree": "Enhancement",
+    "talent": "Shamanistic Focus",
+    "rank": 1,
+    "row": 3,
+    "col": 3
+   },
+   {
+    "level": 21,
+    "tree": "Enhancement",
+    "talent": "Elemental Weapons",
+    "rank": 1,
+    "row": 3,
+    "col": 1
+   },
+   {
+    "level": 22,
+    "tree": "Enhancement",
+    "talent": "Elemental Weapons",
+    "rank": 2,
+    "row": 3,
+    "col": 1
+   },
+   {
+    "level": 23,
+    "tree": "Enhancement",
+    "talent": "Elemental Weapons",
+    "rank": 3,
+    "row": 3,
+    "col": 1
+   },
+   {
+    "level": 24,
+    "tree": "Enhancement",
+    "talent": "Ancestral Knowledge",
+    "rank": 1,
+    "row": 1,
+    "col": 3
+   },
+   {
+    "level": 25,
+    "tree": "Enhancement",
+    "talent": "Stormstrike",
+    "rank": 1,
+    "row": 4,
+    "col": 3
+   },
+   {
+    "level": 26,
+    "tree": "Enhancement",
+    "talent": "Flurry",
+    "rank": 1,
+    "row": 4,
+    "col": 2
+   },
+   {
+    "level": 27,
+    "tree": "Enhancement",
+    "talent": "Flurry",
+    "rank": 2,
+    "row": 4,
+    "col": 2
+   },
+   {
+    "level": 28,
+    "tree": "Enhancement",
+    "talent": "Flurry",
+    "rank": 3,
+    "row": 4,
+    "col": 2
+   },
+   {
+    "level": 29,
+    "tree": "Enhancement",
+    "talent": "Flurry",
+    "rank": 4,
+    "row": 4,
+    "col": 2
+   },
+   {
+    "level": 30,
+    "tree": "Enhancement",
+    "talent": "Flurry",
+    "rank": 5,
+    "row": 4,
+    "col": 2
+   },
+   {
+    "level": 31,
+    "tree": "Enhancement",
+    "talent": "Improved Stormstrike",
+    "rank": 1,
+    "row": 5,
+    "col": 3
+   },
+   {
+    "level": 32,
+    "tree": "Enhancement",
+    "talent": "Improved Stormstrike",
+    "rank": 2,
+    "row": 5,
+    "col": 3
+   },
+   {
+    "level": 33,
+    "tree": "Enhancement",
+    "talent": "Mental Quickness",
+    "rank": 1,
+    "row": 5,
+    "col": 2
+   },
+   {
+    "level": 34,
+    "tree": "Enhancement",
+    "talent": "Mental Quickness",
+    "rank": 2,
+    "row": 5,
+    "col": 2
+   },
+   {
+    "level": 35,
+    "tree": "Enhancement",
+    "talent": "Maelstrom Weapon",
+    "rank": 1,
+    "row": 6,
+    "col": 3
+   },
+   {
+    "level": 36,
+    "tree": "Enhancement",
+    "talent": "Maelstrom Weapon",
+    "rank": 2,
+    "row": 6,
+    "col": 3
+   },
+   {
+    "level": 37,
+    "tree": "Enhancement",
+    "talent": "Maelstrom Weapon",
+    "rank": 3,
+    "row": 6,
+    "col": 3
+   },
+   {
+    "level": 38,
+    "tree": "Enhancement",
+    "talent": "Maelstrom Weapon",
+    "rank": 4,
+    "row": 6,
+    "col": 3
+   },
+   {
+    "level": 39,
+    "tree": "Enhancement",
+    "talent": "Maelstrom Weapon",
+    "rank": 5,
+    "row": 6,
+    "col": 3
+   },
+   {
+    "level": 40,
+    "tree": "Enhancement",
+    "talent": "Rage of the Farseer",
+    "rank": 1,
+    "row": 7,
+    "col": 2
+   },
+   {
+    "level": 41,
+    "tree": "Enhancement",
+    "talent": "Spirit Weapons",
+    "rank": 1,
+    "row": 5,
+    "col": 1
+   },
+   {
+    "level": 42,
+    "tree": "Elemental",
+    "talent": "Concussion",
+    "rank": 1,
+    "row": 1,
+    "col": 3
+   },
+   {
+    "level": 43,
+    "tree": "Elemental",
+    "talent": "Concussion",
+    "rank": 2,
+    "row": 1,
+    "col": 3
+   },
+   {
+    "level": 44,
+    "tree": "Elemental",
+    "talent": "Concussion",
+    "rank": 3,
+    "row": 1,
+    "col": 3
+   },
+   {
+    "level": 45,
+    "tree": "Elemental",
+    "talent": "Concussion",
+    "rank": 4,
+    "row": 1,
+    "col": 3
+   },
+   {
+    "level": 46,
+    "tree": "Elemental",
+    "talent": "Concussion",
+    "rank": 5,
+    "row": 1,
+    "col": 3
+   },
+   {
+    "level": 47,
+    "tree": "Elemental",
+    "talent": "Elemental Devastation",
+    "rank": 1,
+    "row": 2,
+    "col": 1
+   },
+   {
+    "level": 48,
+    "tree": "Elemental",
+    "talent": "Elemental Devastation",
+    "rank": 2,
+    "row": 2,
+    "col": 1
+   },
+   {
+    "level": 49,
+    "tree": "Elemental",
+    "talent": "Elemental Devastation",
+    "rank": 3,
+    "row": 2,
+    "col": 1
+   },
+   {
+    "level": 50,
+    "tree": "Elemental",
+    "talent": "Call of Flame",
+    "rank": 1,
+    "row": 2,
+    "col": 4
+   },
+   {
+    "level": 51,
+    "tree": "Elemental",
+    "talent": "Call of Flame",
+    "rank": 2,
+    "row": 2,
+    "col": 4
+   },
+   {
+    "level": 52,
+    "tree": "Elemental",
+    "talent": "Call of Flame",
+    "rank": 3,
+    "row": 2,
+    "col": 4
+   },
+   {
+    "level": 53,
+    "tree": "Elemental",
+    "talent": "Reverberation",
+    "rank": 1,
+    "row": 2,
+    "col": 2
+   },
+   {
+    "level": 54,
+    "tree": "Elemental",
+    "talent": "Reverberation",
+    "rank": 2,
+    "row": 2,
+    "col": 2
+   },
+   {
+    "level": 55,
+    "tree": "Elemental",
+    "talent": "Reverberation",
+    "rank": 3,
+    "row": 2,
+    "col": 2
+   },
+   {
+    "level": 56,
+    "tree": "Elemental",
+    "talent": "Reverberation",
+    "rank": 4,
+    "row": 2,
+    "col": 2
+   },
+   {
+    "level": 57,
+    "tree": "Elemental",
+    "talent": "Reverberation",
+    "rank": 5,
+    "row": 2,
+    "col": 2
+   },
+   {
+    "level": 58,
+    "tree": "Enhancement",
+    "talent": "Ancestral Knowledge",
+    "rank": 2,
+    "row": 1,
+    "col": 3
+   },
+   {
+    "level": 59,
+    "tree": "Elemental",
+    "talent": "Trial by Fire",
+    "rank": 1,
+    "row": 4,
+    "col": 1
+   },
+   {
+    "level": 60,
+    "tree": "Elemental",
+    "talent": "Trial by Fire",
+    "rank": 2,
+    "row": 4,
+    "col": 1
+   }
+  ],
+  "final_split": "18/33/0",
+  "talented_perk": "Legacy perk 'Talented' (5 ranks) moves the first talent point from level 10 down to 9/8/7/6/5; the cap stays 51 points. With rank 5, point #n arrives at level 4+n and all 51 points are in by 55.",
+  "respec_points": [
+   {
+    "level": 40,
+    "to": "Add Restoration (0/10/41 path) as a second spec for dungeon and raid healing",
+    "why": "Warcraft Tavern recommends dual spec at 40 for healing; Dual Talent Specialization unlocks at 40 for 10 gold (warcraft.wiki.gg)."
+   },
+   {
+    "level": 60,
+    "to": "Raid: Enhancement 18/33/0, Restoration 0/10/41 or Elemental 33/7/11",
+    "why": "At 60, 51% of planned Shaman builds lead in Enhancement, 29% Elemental, 20% Restoration (talentsforever, since the Oct 15 patch)."
+   }
+  ],
+  "alt_orders": [
+   {
+    "name": "Restoration 10-60",
+    "spec": "Restoration",
+    "final_split": "0/10/41",
+    "conf": "community",
+    "why": "Full crowd order on talentsforever (21.8% of planned orders); it also matches the #2 Shaman build at 60 (0/10/41). Warcraft Tavern calls Resto sub-optimal for solo leveling, so treat this as the healer spec for dual spec, not your questing spec.",
+    "talent_order": [
+     {
+      "level": 10,
+      "tree": "Restoration",
+      "talent": "Improved Healing Wave",
+      "rank": 1,
+      "row": 1,
+      "col": 2
+     },
+     {
+      "level": 11,
+      "tree": "Restoration",
+      "talent": "Improved Healing Wave",
+      "rank": 2,
+      "row": 1,
+      "col": 2
+     },
+     {
+      "level": 12,
+      "tree": "Restoration",
+      "talent": "Improved Healing Wave",
+      "rank": 3,
+      "row": 1,
+      "col": 2
+     },
+     {
+      "level": 13,
+      "tree": "Restoration",
+      "talent": "Improved Healing Wave",
+      "rank": 4,
+      "row": 1,
+      "col": 2
+     },
+     {
+      "level": 14,
+      "tree": "Restoration",
+      "talent": "Improved Healing Wave",
+      "rank": 5,
+      "row": 1,
+      "col": 2
+     },
+     {
+      "level": 15,
+      "tree": "Restoration",
+      "talent": "Mindfulness",
+      "rank": 1,
+      "row": 2,
+      "col": 1
+     },
+     {
+      "level": 16,
+      "tree": "Restoration",
+      "talent": "Mindfulness",
+      "rank": 2,
+      "row": 2,
+      "col": 1
+     },
+     {
+      "level": 17,
+      "tree": "Restoration",
+      "talent": "Mindfulness",
+      "rank": 3,
+      "row": 2,
+      "col": 1
+     },
+     {
+      "level": 18,
+      "tree": "Restoration",
+      "talent": "Tidal Focus",
+      "rank": 1,
+      "row": 1,
+      "col": 3
+     },
+     {
+      "level": 19,
+      "tree": "Restoration",
+      "talent": "Tidal Focus",
+      "rank": 2,
+      "row": 1,
+      "col": 3
+     },
+     {
+      "level": 20,
+      "tree": "Restoration",
+      "talent": "Tidal Focus",
+      "rank": 3,
+      "row": 1,
+      "col": 3
+     },
+     {
+      "level": 21,
+      "tree": "Restoration",
+      "talent": "Tidal Focus",
+      "rank": 4,
+      "row": 1,
+      "col": 3
+     },
+     {
+      "level": 22,
+      "tree": "Restoration",
+      "talent": "Tidal Focus",
+      "rank": 5,
+      "row": 1,
+      "col": 3
+     },
+     {
+      "level": 23,
+      "tree": "Restoration",
+      "talent": "Water Shield",
+      "rank": 1,
+      "row": 3,
+      "col": 3
+     },
+     {
+      "level": 24,
+      "tree": "Restoration",
+      "talent": "Ancestral Healing",
+      "rank": 1,
+      "row": 3,
+      "col": 1
+     },
+     {
+      "level": 25,
+      "tree": "Restoration",
+      "talent": "Ancestral Healing",
+      "rank": 2,
+      "row": 3,
+      "col": 1
+     },
+     {
+      "level": 26,
+      "tree": "Restoration",
+      "talent": "Ancestral Healing",
+      "rank": 3,
+      "row": 3,
+      "col": 1
+     },
+     {
+      "level": 27,
+      "tree": "Restoration",
+      "talent": "Healing Focus",
+      "rank": 1,
+      "row": 3,
+      "col": 2
+     },
+     {
+      "level": 28,
+      "tree": "Restoration",
+      "talent": "Healing Focus",
+      "rank": 2,
+      "row": 3,
+      "col": 2
+     },
+     {
+      "level": 29,
+      "tree": "Restoration",
+      "talent": "Healing Focus",
+      "rank": 3,
+      "row": 3,
+      "col": 2
+     },
+     {
+      "level": 30,
+      "tree": "Restoration",
+      "talent": "Tidal Mastery",
+      "rank": 1,
+      "row": 4,
+      "col": 1
+     },
+     {
+      "level": 31,
+      "tree": "Restoration",
+      "talent": "Tidal Mastery",
+      "rank": 2,
+      "row": 4,
+      "col": 1
+     },
+     {
+      "level": 32,
+      "tree": "Restoration",
+      "talent": "Tidal Mastery",
+      "rank": 3,
+      "row": 4,
+      "col": 1
+     },
+     {
+      "level": 33,
+      "tree": "Restoration",
+      "talent": "Tidal Mastery",
+      "rank": 4,
+      "row": 4,
+      "col": 1
+     },
+     {
+      "level": 34,
+      "tree": "Restoration",
+      "talent": "Tidal Mastery",
+      "rank": 5,
+      "row": 4,
+      "col": 1
+     },
+     {
+      "level": 35,
+      "tree": "Restoration",
+      "talent": "Mana Tide Totem",
+      "rank": 1,
+      "row": 4,
+      "col": 3
+     },
+     {
+      "level": 36,
+      "tree": "Restoration",
+      "talent": "Healing Way",
+      "rank": 1,
+      "row": 5,
+      "col": 2
+     },
+     {
+      "level": 37,
+      "tree": "Restoration",
+      "talent": "Healing Way",
+      "rank": 2,
+      "row": 5,
+      "col": 2
+     },
+     {
+      "level": 38,
+      "tree": "Restoration",
+      "talent": "Healing Way",
+      "rank": 3,
+      "row": 5,
+      "col": 2
+     },
+     {
+      "level": 39,
+      "tree": "Restoration",
+      "talent": "Nature's Swiftness",
+      "rank": 1,
+      "row": 5,
+      "col": 3
+     },
+     {
+      "level": 40,
+      "tree": "Restoration",
+      "talent": "Restorative Totems",
+      "rank": 1,
+      "row": 4,
+      "col": 2
+     },
+     {
+      "level": 41,
+      "tree": "Restoration",
+      "talent": "Restorative Totems",
+      "rank": 2,
+      "row": 4,
+      "col": 2
+     },
+     {
+      "level": 42,
+      "tree": "Restoration",
+      "talent": "Restorative Totems",
+      "rank": 3,
+      "row": 4,
+      "col": 2
+     },
+     {
+      "level": 43,
+      "tree": "Restoration",
+      "talent": "Restorative Totems",
+      "rank": 4,
+      "row": 4,
+      "col": 2
+     },
+     {
+      "level": 44,
+      "tree": "Restoration",
+      "talent": "Restorative Totems",
+      "rank": 5,
+      "row": 4,
+      "col": 2
+     },
+     {
+      "level": 45,
+      "tree": "Restoration",
+      "talent": "Purification",
+      "rank": 1,
+      "row": 6,
+      "col": 3
+     },
+     {
+      "level": 46,
+      "tree": "Restoration",
+      "talent": "Purification",
+      "rank": 2,
+      "row": 6,
+      "col": 3
+     },
+     {
+      "level": 47,
+      "tree": "Restoration",
+      "talent": "Purification",
+      "rank": 3,
+      "row": 6,
+      "col": 3
+     },
+     {
+      "level": 48,
+      "tree": "Restoration",
+      "talent": "Purification",
+      "rank": 4,
+      "row": 6,
+      "col": 3
+     },
+     {
+      "level": 49,
+      "tree": "Restoration",
+      "talent": "Purification",
+      "rank": 5,
+      "row": 6,
+      "col": 3
+     },
+     {
+      "level": 50,
+      "tree": "Enhancement",
+      "talent": "Ancestral Knowledge",
+      "rank": 1,
+      "row": 1,
+      "col": 3
+     },
+     {
+      "level": 51,
+      "tree": "Enhancement",
+      "talent": "Ancestral Knowledge",
+      "rank": 2,
+      "row": 1,
+      "col": 3
+     },
+     {
+      "level": 52,
+      "tree": "Enhancement",
+      "talent": "Ancestral Knowledge",
+      "rank": 3,
+      "row": 1,
+      "col": 3
+     },
+     {
+      "level": 53,
+      "tree": "Enhancement",
+      "talent": "Ancestral Knowledge",
+      "rank": 4,
+      "row": 1,
+      "col": 3
+     },
+     {
+      "level": 54,
+      "tree": "Enhancement",
+      "talent": "Ancestral Knowledge",
+      "rank": 5,
+      "row": 1,
+      "col": 3
+     },
+     {
+      "level": 55,
+      "tree": "Enhancement",
+      "talent": "Thundering Strikes",
+      "rank": 1,
+      "row": 1,
+      "col": 2
+     },
+     {
+      "level": 56,
+      "tree": "Enhancement",
+      "talent": "Thundering Strikes",
+      "rank": 2,
+      "row": 1,
+      "col": 2
+     },
+     {
+      "level": 57,
+      "tree": "Enhancement",
+      "talent": "Thundering Strikes",
+      "rank": 3,
+      "row": 1,
+      "col": 2
+     },
+     {
+      "level": 58,
+      "tree": "Enhancement",
+      "talent": "Thundering Strikes",
+      "rank": 4,
+      "row": 1,
+      "col": 2
+     },
+     {
+      "level": 59,
+      "tree": "Enhancement",
+      "talent": "Thundering Strikes",
+      "rank": 5,
+      "row": 1,
+      "col": 2
+     },
+     {
+      "level": 60,
+      "tree": "Restoration",
+      "talent": "Riptide",
+      "rank": 1,
+      "row": 7,
+      "col": 2
+     }
+    ],
+    "src": [
+     "https://talentsforever.com/shaman/leveling",
+     "https://talentsforever.com/shaman/builds"
+    ]
+   },
+   {
+    "name": "Elemental 10-29",
+    "spec": "Elemental",
+    "conf": "community",
+    "why": "Crowd order agrees only to 29: Convection 5, Concussion 5, Call of Flame 3, Elemental Alacrity 3, Elemental Focus, Eye of the Storm 3; after 30 most take Lightning Overload (96%), Elemental Fury (76%), Elemental Reach (74%), Lava Burst (44%). Warcraft Tavern: viable but with mana problems.",
+    "talent_order": null,
+    "src": [
+     "https://talentsforever.com/shaman/leveling",
+     "https://www.warcrafttavern.com/forever/guides/shaman-leveling/"
+    ]
+   }
+  ],
+  "src": [
+   "https://www.warcrafttavern.com/forever/guides/shaman-leveling/",
+   "https://www.method.gg/wow-forever/wow-forever-shaman-leveling-guide-and-talents",
+   "https://talentsforever.com/shaman/leveling",
+   "https://talentsforever.com/shaman/builds",
+   "Forever talent data (talentsforever.com export, beta client 1.60.1.70630 + server hotfixes Oct 28/30)",
+   "https://warcraft.wiki.gg/wiki/World_of_Warcraft:_Forever"
+  ],
+  "conf": "derived"
+ },
+ "key_abilities": [
+  {
+   "level": 1,
+   "name": "Lightning Bolt",
+   "spellId": 403,
+   "why": "Pull with it; Maelstrom Weapon later makes it instant and cheap at 5 stacks."
+  },
+  {
+   "level": 1,
+   "name": "Rockbiter Weapon",
+   "why": "Best imbue until Windfury Weapon at 30 (Method: 'much better than' Flametongue or Frostbrand early). Also adds threat."
+  },
+  {
+   "level": 1,
+   "name": "Healing Wave",
+   "spellId": 331,
+   "why": "Self-heal between pulls."
+  },
+  {
+   "level": 4,
+   "name": "Earth Shock",
+   "spellId": 8042,
+   "why": "Damage, interrupt and threat (Method). Concussion and Reverberation boost it."
+  },
+  {
+   "level": 4,
+   "name": "Stoneskin Totem",
+   "spellId": 8071,
+   "why": "Comes with the Earth Totem from the quest Call of Earth (Teo Hammerstorm, Anvilmar)."
+  },
+  {
+   "level": 6,
+   "name": "Earthbind Totem",
+   "spellId": 2484,
+   "why": "Kiting and holding packs; the Earthbound talent (Elemental) makes it root on cast."
+  },
+  {
+   "level": 8,
+   "name": "Lightning Shield",
+   "spellId": 324,
+   "why": "Keep it up while leveling (Warcraft Tavern); Shamanistic Focus cuts its cost by 45%."
+  },
+  {
+   "level": 10,
+   "name": "Flame Shock",
+   "spellId": 8050,
+   "why": "DoT to maintain on targets (Method, Warcraft Tavern)."
+  },
+  {
+   "level": 10,
+   "name": "Searing Totem",
+   "spellId": 3599,
+   "why": "From the quest Call of Fire (level 10, harder for Dwarves: middle steps are quest level 14). Drop it on most fights."
+  },
+  {
+   "level": 10,
+   "name": "Strength of Earth Totem",
+   "spellId": 8075,
+   "why": "Enhancement keeps it down in combat (Warcraft Tavern); raid-wide since Oct 15."
+  },
+  {
+   "level": 10,
+   "name": "Flametongue Weapon",
+   "why": "Alternative imbue; Rockbiter is better early (Method)."
+  },
+  {
+   "level": 12,
+   "name": "Fire Nova",
+   "spellId": 408341,
+   "why": "Now a spell: instant Fire damage around your active Fire totem, so drop Searing or Magma first. Threat goes to you, not the totem (Method)."
+  },
+  {
+   "level": 12,
+   "name": "Purge",
+   "spellId": 370,
+   "why": "Strip a magic buff (PvP, dungeons)."
+  },
+  {
+   "level": 12,
+   "name": "Ancestral Spirit",
+   "spellId": 2008,
+   "why": "Resurrection."
+  },
+  {
+   "level": 16,
+   "name": "Cure Poison",
+   "spellId": 526,
+   "why": "Self-cleanse vs Rogues and spiders."
+  },
+  {
+   "level": 18,
+   "name": "Tremor Totem",
+   "spellId": 8143,
+   "why": "Fear/charm/sleep breaker."
+  },
+  {
+   "level": 20,
+   "name": "Ghost Wolf",
+   "spellId": 2645,
+   "why": "+40% speed outdoors; Improved Ghost Wolf 2/2 makes it instant and usable indoors. Take those 2 points before 20 (Method)."
+  },
+  {
+   "level": 20,
+   "name": "Frost Shock",
+   "spellId": 8056,
+   "why": "Slow for kiting and runners."
+  },
+  {
+   "level": 20,
+   "name": "Call of the Elements",
+   "spellId": 66842,
+   "why": "Drops up to 4 totems set on your Totem Bar in one press (client tooltip). Set Searing + Strength of Earth for questing."
+  },
+  {
+   "level": 20,
+   "name": "Totemic Recall",
+   "spellId": 36936,
+   "why": "Picks your totems back up and refunds 25% of their mana (client tooltip)."
+  },
+  {
+   "level": 20,
+   "name": "Healing Stream Totem",
+   "spellId": 5394,
+   "why": "From the quest Call of Water (level 20, nine quests across five zones)."
+  },
+  {
+   "level": 20,
+   "name": "Lesser Healing Wave",
+   "spellId": 8004,
+   "why": "Fast emergency heal."
+  },
+  {
+   "level": 22,
+   "name": "Totemic Projection",
+   "spellId": 437009,
+   "why": "Moves your active totems to a target spot; Elemental Reach shortens its cooldown."
+  },
+  {
+   "level": 26,
+   "name": "Magma Totem",
+   "spellId": 8190,
+   "why": "AoE fire totem; pairs with Fire Nova."
+  },
+  {
+   "level": 26,
+   "name": "Mana Spring Totem",
+   "spellId": 5675,
+   "why": "Mana regen when you stay in one place (Warcraft Tavern)."
+  },
+  {
+   "level": 28,
+   "name": "Flametongue Totem",
+   "spellId": 8227,
+   "why": "Raid-wide since Oct 15; doesn't stack with Windfury Totem or Flametongue Weapon."
+  },
+  {
+   "level": 30,
+   "name": "Windfury Weapon",
+   "spellId": 8232,
+   "why": "The Enhancement imbue from 30 (Method: two-hander + Windfury). On your main hand it turns off your own Windfury Totem benefit."
+  },
+  {
+   "level": 30,
+   "name": "Reincarnation",
+   "spellId": 20608,
+   "why": "Self-resurrect (needs an Ankh)."
+  },
+  {
+   "level": 30,
+   "name": "Grounding Totem",
+   "spellId": 8177,
+   "why": "Eats one spell; good in PvP."
+  },
+  {
+   "level": 30,
+   "name": "Astral Recall",
+   "why": "Second hearthstone."
+  },
+  {
+   "level": 32,
+   "name": "Chain Lightning",
+   "spellId": 421,
+   "why": "Multi-target nuke; 35% cheaper since Oct 15."
+  },
+  {
+   "level": 32,
+   "name": "Windfury Totem",
+   "spellId": 8512,
+   "why": "Raid-wide melee buff since Oct 15."
+  },
+  {
+   "level": 40,
+   "name": "Chain Heal",
+   "spellId": 1064,
+   "why": "Group heal; Riptide (Resto talent) boosts it on the Riptide target."
+  },
+  {
+   "level": 42,
+   "name": "Grace of Air Totem",
+   "spellId": 8835,
+   "why": "Raid-wide since Oct 15 and no longer exclusive with Windfury or Flametongue Totem."
+  }
+ ],
+ "skip_training": [
+  "Flametongue Weapon and Frostbrand Weapon ranks before 30 as Enhancement: Method says Rockbiter is 'much better' at those levels. (derived: buy them only if you use them)",
+  "Resistance totems (Frost 24, Fire 28, Nature 30), Sentry Totem (34) and Windwall Totem (36): situational. Warcraft Tavern says to summon only totems that are immediately useful. (derived)",
+  "Far Sight (26), Water Walking (28) and Water Breathing (22): utility only; they can wait if gold is tight. (derived)"
+ ],
+ "rotation": {
+  "leveling": [
+   "Before the pull: Lightning Shield + Rockbiter (Windfury Weapon from 30)",
+   "Pull with Lightning Bolt",
+   "Searing Totem + Strength of Earth Totem in combat (Call of the Elements from 20)",
+   "Flame Shock, refresh when it is about to fall off",
+   "Stormstrike on cooldown (from 25)",
+   "Earth Shock as filler (it also interrupts)",
+   "Spend Maelstrom Weapon at 5 stacks on an instant Lightning Bolt (damage or a self-heal window)",
+   "Totemic Recall after the fight to refund mana"
+  ],
+  "aoe": [
+   "Drop Magma Totem (26) or Searing Totem, then Fire Nova around it (12+; Trial by Fire cuts its cooldown)",
+   "Chain Lightning from 32",
+   "Earthbind Totem to hold or kite the pack",
+   "Rage of the Farseer (40) for a burst window"
+  ],
+  "raid": [
+   "Enhancement: Windfury Weapon, raid-wide Strength of Earth / Grace of Air / Windfury totems up, Stormstrike on cooldown, Flame Shock up, Earth Shock filler, Maelstrom Lightning Bolts at 5 stacks, Rage of the Farseer on burn (derived from talent and ability text; no Forever raid rotation is published)",
+   "Restoration: Water Shield, Healing Wave / Lesser Healing Wave, Chain Heal on stacked groups, Riptide on the tank, Mana Tide Totem on the healing group (derived)"
+  ]
+ },
+ "pet_or_form_notes": [
+  "Ghost Wolf (20): +40% speed outdoors; with Improved Ghost Wolf 2/2 it is instant and works indoors (Method: take the 2 points before 20).",
+  "Totem quests (Dwarf, conquestcapped, updated Nov 1): Call of Earth at 4 (Teo Hammerstorm, Anvilmar) gives Earth Totem + Stoneskin; Call of Fire at 10 (Eldrun Stormbreaker, Ironforge, or Ingrid Dunwald, Kharanos; via Bruegs Kindleborn above South Gate Outpost and Braldir Ashmantle in Loch Modan) gives Fire Totem + Searing Totem + Totem of Charged Flames; Call of Water at 20 (Eldrun Stormbreaker; nine quests across Loch Modan, Wetlands, Redridge, Ashenvale and Westfall) gives Water Totem + Healing Stream; Call of Air at 30 (to Veyric Thunderhame, Arathi Highlands) gives Air Totem.",
+  "Call of Air (30) also leads into the spec weapon quest: Rage Of The Storm (Enhancement), Lightnings Grasp (Elemental), Tidebringers Claw (Restoration), with Elementalists Guard for casters (Warcraft Tavern; conquestcapped hasn't confirmed this for the Dwarf version).",
+  "Totem twisting is no longer possible in Forever (Warcraft Tavern). Windfury and Flametongue Totems still exclude each other; Grace of Air no longer excludes them (Oct 15)."
+ ],
+ "stat_priority": {
+  "leveling": "Enhancement: Hit/Expertise > Strength > Intellect > Crit > Spell Damage > Agility (Warcraft Tavern). Method (Oct 23) instead says Agility > Strength > Stamina > Intellect, but its guide never mentions Mental Dexterity. The client talent says Mental Dexterity gives Attack Power equal to 100% of Intellect, which backs Warcraft Tavern's Intellect weighting.",
+  "raid": "Not published for Forever yet. Hit from Dwarf Artisan's Precision and gear first. (derived)",
+  "src": [
+   "https://www.warcrafttavern.com/forever/guides/shaman-leveling/",
+   "https://www.method.gg/wow-forever/wow-forever-shaman-leveling-guide-and-talents",
+   "Forever talent data (talentsforever.com export, beta client 1.60.1.70630 + server hotfixes Oct 28/30)"
+  ]
+ },
+ "raid_build_60": {
+  "spec": "Enhancement",
+  "role": "dps",
+  "points": "18/33/0",
+  "key_talents": [
+   "Thundering Strikes",
+   "Mental Dexterity",
+   "Improved Ghost Wolf",
+   "Shamanistic Focus",
+   "Elemental Weapons",
+   "Stormstrike",
+   "Flurry",
+   "Improved Stormstrike",
+   "Mental Quickness",
+   "Maelstrom Weapon",
+   "Rage of the Farseer",
+   "Spirit Weapons",
+   "Concussion",
+   "Elemental Devastation",
+   "Call of Flame",
+   "Reverberation",
+   "Trial by Fire"
+  ],
+  "allocation": [
+   {
+    "tree": "Elemental",
+    "talent": "Concussion",
+    "row": 1,
+    "col": 3,
+    "rank": 5
+   },
+   {
+    "tree": "Elemental",
+    "talent": "Elemental Devastation",
+    "row": 2,
+    "col": 1,
+    "rank": 3
+   },
+   {
+    "tree": "Elemental",
+    "talent": "Reverberation",
+    "row": 2,
+    "col": 2,
+    "rank": 5
+   },
+   {
+    "tree": "Elemental",
+    "talent": "Call of Flame",
+    "row": 2,
+    "col": 4,
+    "rank": 3
+   },
+   {
+    "tree": "Elemental",
+    "talent": "Trial by Fire",
+    "row": 4,
+    "col": 1,
+    "rank": 2
+   },
+   {
+    "tree": "Enhancement",
+    "talent": "Thundering Strikes",
+    "row": 1,
+    "col": 2,
+    "rank": 5
+   },
+   {
+    "tree": "Enhancement",
+    "talent": "Ancestral Knowledge",
+    "row": 1,
+    "col": 3,
+    "rank": 2
+   },
+   {
+    "tree": "Enhancement",
+    "talent": "Mental Dexterity",
+    "row": 2,
+    "col": 2,
+    "rank": 3
+   },
+   {
+    "tree": "Enhancement",
+    "talent": "Improved Ghost Wolf",
+    "row": 2,
+    "col": 3,
+    "rank": 2
+   },
+   {
+    "tree": "Enhancement",
+    "talent": "Elemental Weapons",
+    "row": 3,
+    "col": 1,
+    "rank": 3
+   },
+   {
+    "tree": "Enhancement",
+    "talent": "Shamanistic Focus",
+    "row": 3,
+    "col": 3,
+    "rank": 1
+   },
+   {
+    "tree": "Enhancement",
+    "talent": "Flurry",
+    "row": 4,
+    "col": 2,
+    "rank": 5
+   },
+   {
+    "tree": "Enhancement",
+    "talent": "Stormstrike",
+    "row": 4,
+    "col": 3,
+    "rank": 1
+   },
+   {
+    "tree": "Enhancement",
+    "talent": "Spirit Weapons",
+    "row": 5,
+    "col": 1,
+    "rank": 1
+   },
+   {
+    "tree": "Enhancement",
+    "talent": "Mental Quickness",
+    "row": 5,
+    "col": 2,
+    "rank": 2
+   },
+   {
+    "tree": "Enhancement",
+    "talent": "Improved Stormstrike",
+    "row": 5,
+    "col": 3,
+    "rank": 2
+   },
+   {
+    "tree": "Enhancement",
+    "talent": "Maelstrom Weapon",
+    "row": 6,
+    "col": 3,
+    "rank": 5
+   },
+   {
+    "tree": "Enhancement",
+    "talent": "Rage of the Farseer",
+    "row": 7,
+    "col": 2,
+    "rank": 1
+   }
+  ],
+  "why": "#1 Shaman build on talentsforever (51% of 26,423 Shaman builds with 41+ points lead in Enhancement, since the Oct 15 patch): Spirit Weapons, Mental Quickness 2/2, Improved Stormstrike 2/2, Maelstrom Weapon 5/5, Rage of the Farseer, with Concussion, Elemental Devastation, Reverberation, Call of Flame and Trial by Fire. It is where the leveling order ends.",
+  "src": [
+   "https://talentsforever.com/shaman/builds"
+  ],
+  "conf": "derived"
+ },
+ "other_builds_60": [
+  {
+   "name": "Restoration healer",
+   "points": "0/10/41",
+   "key_talents": [
+    "Improved Healing Wave",
+    "Mindfulness",
+    "Tidal Focus",
+    "Water Shield",
+    "Tidal Mastery",
+    "Mana Tide Totem",
+    "Healing Way",
+    "Nature's Swiftness",
+    "Restorative Totems",
+    "Purification",
+    "Riptide"
+   ],
+   "allocation": [
+    {
+     "tree": "Enhancement",
+     "talent": "Thundering Strikes",
+     "row": 1,
+     "col": 2,
+     "rank": 5
+    },
+    {
+     "tree": "Enhancement",
+     "talent": "Ancestral Knowledge",
+     "row": 1,
+     "col": 3,
+     "rank": 5
+    },
+    {
+     "tree": "Restoration",
+     "talent": "Improved Healing Wave",
+     "row": 1,
+     "col": 2,
+     "rank": 5
+    },
+    {
+     "tree": "Restoration",
+     "talent": "Tidal Focus",
+     "row": 1,
+     "col": 3,
+     "rank": 5
+    },
+    {
+     "tree": "Restoration",
+     "talent": "Mindfulness",
+     "row": 2,
+     "col": 1,
+     "rank": 3
+    },
+    {
+     "tree": "Restoration",
+     "talent": "Ancestral Healing",
+     "row": 3,
+     "col": 1,
+     "rank": 3
+    },
+    {
+     "tree": "Restoration",
+     "talent": "Healing Focus",
+     "row": 3,
+     "col": 2,
+     "rank": 3
+    },
+    {
+     "tree": "Restoration",
+     "talent": "Water Shield",
+     "row": 3,
+     "col": 3,
+     "rank": 1
+    },
+    {
+     "tree": "Restoration",
+     "talent": "Tidal Mastery",
+     "row": 4,
+     "col": 1,
+     "rank": 5
+    },
+    {
+     "tree": "Restoration",
+     "talent": "Restorative Totems",
+     "row": 4,
+     "col": 2,
+     "rank": 5
+    },
+    {
+     "tree": "Restoration",
+     "talent": "Mana Tide Totem",
+     "row": 4,
+     "col": 3,
+     "rank": 1
+    },
+    {
+     "tree": "Restoration",
+     "talent": "Healing Way",
+     "row": 5,
+     "col": 2,
+     "rank": 3
+    },
+    {
+     "tree": "Restoration",
+     "talent": "Nature's Swiftness",
+     "row": 5,
+     "col": 3,
+     "rank": 1
+    },
+    {
+     "tree": "Restoration",
+     "talent": "Purification",
+     "row": 6,
+     "col": 3,
+     "rank": 5
+    },
+    {
+     "tree": "Restoration",
+     "talent": "Riptide",
+     "row": 7,
+     "col": 2,
+     "rank": 1
+    }
+   ],
+   "why": "#2 Shaman build (0/10/41): Healing Way 3/3, Nature's Swiftness, Purification 5/5, Riptide; the Resto crowd order ends exactly here."
+  },
+  {
+   "name": "Elemental caster",
+   "points": "33/7/11",
+   "key_talents": [
+    "Concussion",
+    "Elemental Alacrity",
+    "Call of Flame",
+    "Elemental Focus",
+    "Trial by Fire",
+    "Eye of the Storm",
+    "Elemental Reach",
+    "Lava Burst",
+    "Lightning Overload",
+    "Elemental Fury",
+    "Elemental Mastery"
+   ],
+   "why": "#3 Shaman build: Elemental Reach 2/2, Lava Burst, Lightning Overload 3/3, Elemental Fury 5/5, Elemental Mastery. Exact ranks of the 18 off-tree points are not on the page."
+  },
+  {
+   "name": "Shield tank (dungeons)",
+   "points": null,
+   "key_talents": [
+    "Spirit Weapons",
+    "Anticipation",
+    "Toughness",
+    "Elemental Weapons"
+   ],
+   "why": "Method: Shamans can tank dungeons with a one-hander and shield using Rockbiter Weapon and Earth Shock for threat; Spirit Weapons adds 30% threat while Rockbiter is active. No published full build."
+  }
+ ],
+ "professions": {
+  "leveling": "Leatherworking + Skinning (Method: Dark Leather Boots around 10, Brawler's Leather Hood around 20). Warcraft Tavern adds Enchanting early for the BoP Polished Driftwood Icon, Engineering for trinkets, and Mining for its camp buff. Cooking (+5% XP Well Fed, campsites) and First Aid.",
+  "at_60": "Leatherworking for mail/leather gear or Engineering for trinkets; Forever's profession changes are covered in Harvest & professions.",
+  "why": "Mail-wearing hybrid; leather and mail crafting covers both melee and caster sets.",
+  "src": [
+   "https://www.method.gg/wow-forever/wow-forever-shaman-leveling-guide-and-talents",
+   "https://www.warcrafttavern.com/forever/guides/shaman-leveling/"
+  ]
+ },
+ "consumables_60": [
+  "Ankhs for Reincarnation (Warcraft Tavern)",
+  "Water and Mana Potions (Warcraft Tavern; Enhancement can run out of mana on Stormstrike + Shocks + Fire Nova)",
+  "Healing Potions",
+  "Well Fed food (Cooking)",
+  "Shiny Fish Scales (Water Breathing) and Fish Oil (Water Walking); a Legacy perk removes the Water Walking reagent (Warcraft Tavern)"
+ ],
+ "pre_raid_targets": [],
+ "class_quests": [
+  {
+   "level": 4,
+   "quest": "Call of Earth",
+   "giver": "Teo Hammerstorm (Anvilmar, Dun Morogh)",
+   "reward": "Earth Totem, Stoneskin Totem",
+   "src": "https://conquestcapped.com/guides/wow-forever/wow-forever-shaman-totem-quests/",
+   "conf": "community"
+  },
+  {
+   "level": 10,
+   "quest": "Call of Fire",
+   "giver": "Eldrun Stormbreaker (Ironforge) or Ingrid Dunwald (Kharanos)",
+   "reward": "Fire Totem, Searing Totem, Totem of Charged Flames",
+   "note": "Middle steps are quest level 14; mind the fall into Bruegs Kindleborn's cave.",
+   "src": "https://conquestcapped.com/guides/wow-forever/wow-forever-shaman-totem-quests/",
+   "conf": "community"
+  },
+  {
+   "level": 20,
+   "quest": "Call of Water",
+   "giver": "Eldrun Stormbreaker (Ironforge)",
+   "reward": "Water Totem, Healing Stream Totem",
+   "note": "Nine quests across Loch Modan, Wetlands, Redridge Mountains, Ashenvale and Westfall.",
+   "src": "https://conquestcapped.com/guides/wow-forever/wow-forever-shaman-totem-quests/",
+   "conf": "community"
+  },
+  {
+   "level": 30,
+   "quest": "Call of Air",
+   "giver": "Eldrun Stormbreaker (Ironforge)",
+   "reward": "Air Totem",
+   "note": "Leads to Veyric Thunderhame in Arathi Highlands; the level 30 weapon chain follows (not confirmed for Dwarves).",
+   "src": "https://conquestcapped.com/guides/wow-forever/wow-forever-shaman-totem-quests/",
+   "conf": "community"
+  }
+ ],
+ "macros": [
+  {
+   "name": "Rank 1 Earth Shock interrupt",
+   "body": "#showtooltip Earth Shock\n/stopcasting\n/cast Earth Shock(Rank 1)",
+   "why": "Cheap interrupt: stops your own cast and kicks with the lowest rank."
+  },
+  {
+   "name": "Mouseover Lesser Healing Wave",
+   "body": "#showtooltip Lesser Healing Wave\n/cast [@mouseover,help,nodead][help,nodead][@player] Lesser Healing Wave",
+   "why": "Heal a party member or yourself without changing target."
+  },
+  {
+   "name": "Totems or recall",
+   "body": "#showtooltip\n/cast [mod:shift] Totemic Recall; Call of the Elements",
+   "why": "One key: drop your Totem Bar set, Shift to pick totems back up for the 25% mana refund."
+  },
+  {
+   "name": "Ghost Wolf",
+   "body": "#showtooltip Ghost Wolf\n/cast [nocombat] Ghost Wolf",
+   "why": "Travel key that won't fire mid-fight by accident."
+  }
+ ],
+ "pvp_realm_survival": [
+  "Ghost Wolf (instant with Improved Ghost Wolf) plus Frost Shock is your escape; Earthbind Totem behind you stops melee chasers.",
+  "Grounding Totem (30) eats a Polymorph or Fear; Tremor Totem (18) breaks fear and charm.",
+  "Purge enemy buffs; Cure Poison vs Rogues; Dwarf Stoneform removes bleeds and poisons instantly.",
+  "Rage of the Farseer (40) + Stormstrike + a 5-stack Maelstrom Lightning Bolt is your kill window.",
+  "Reincarnation (30) lets you stand back up where you died: keep Ankhs in your bags.",
+  "Earth Shock interrupts healers; keep a rank 1 Earth Shock macro for cheap kicks."
+ ],
+ "forever_changes": [
+  {
+   "change": "Alliance Dwarves can be Shamans (CharBaseInfo lists Dwarf: Hunter, Paladin, Priest, Rogue, Shaman, Warrior).",
+   "date": "2026-11-01",
+   "src": "data/gamedata.js (wago.tools DB2, client build 1.60.1.70707)",
+   "conf": "game"
+  },
+  {
+   "change": "Lightning Bolt ranks 3-4 buffed; Flametongue Totem no duration and no stacking with Flametongue Weapon or Windfury Totem; Elemental Fury and Elemental Alacrity swapped; Lava Burst ranks 1-2 +10%; Rage of the Far Seer no longer increases spell casting speed; Riptide can crit.",
+   "date": "2026-09-24",
+   "src": "https://us.forums.blizzard.com/en/wow/t/2360696/1",
+   "conf": "blizzard"
+  },
+  {
+   "change": "Totemic Recall now restores mana; Disease Cleansing Totem 5 min duration.",
+   "date": "2026-10-01",
+   "src": "https://us.forums.blizzard.com/en/wow/t/2360696/4",
+   "conf": "blizzard"
+  },
+  {
+   "change": "Lightning Bolt ranks 1-5 retuned so new ranks are always upgrades; Elemental Focus no longer consumed by Fire Nova.",
+   "date": "2026-10-08",
+   "src": "https://us.forums.blizzard.com/en/wow/t/2360696/5",
+   "conf": "blizzard"
+  },
+  {
+   "change": "Grace of Air, Strength of Earth, Windfury and Flametongue Totems raid-wide; Grace of Air no longer exclusive with Windfury/Flametongue Totem; Chain Lightning ~35% cheaper; Fire Nova coefficient 0.143 with lower damage and much lower mana cost; Stormstrike costs 8% of base mana; Water Shield triggers from any critical spell; Mana Tide Totem rank at 38; Tidal Focus and Totemic Focus swapped; Totemic Recall costs 22 silver.",
+   "date": "2026-10-15",
+   "src": "https://us.forums.blizzard.com/en/wow/t/2360696/6",
+   "conf": "blizzard"
+  },
+  {
+   "change": "Elemental tree: Lava Burst moved to row 5 as the 21-point talent (4 ranks, no prerequisite), Elemental Mastery returns as the 31-point talent (needs Lava Burst), Call of Thunder removed, Elemental Alacrity to row 2, Elemental Warding to row 3, Earthbound row 4 (16-point), Call of Flame also extends Flame Shock.",
+   "date": "2026-10-15",
+   "src": "https://us.forums.blizzard.com/en/wow/t/2360696/6",
+   "conf": "blizzard"
+  },
+  {
+   "change": "Baseline multi-totem tools: Call of the Elements (20), Call of the Ancestors (30) and Call of the Spirits (40) each drop up to 4 Totem Bar totems; Totemic Projection (22) relocates totems; Fire Nova is a spell at 12 that hits around your Fire totem.",
+   "date": "2026-11-01",
+   "src": "data/gamedata.js (wago.tools DB2, client build 1.60.1.70707)",
+   "conf": "game"
+  },
+  {
+   "change": "Lightning Overload is 3 ranks in the current tree (warcraft.wiki.gg on Oct 19 showed 2).",
+   "date": "2026-10-30",
+   "src": "Forever talent data (talentsforever.com export, beta client 1.60.1.70630 + server hotfixes Oct 28/30)",
+   "conf": "game"
+  },
+  {
+   "change": "Racial pass: Dwarf Earth Fury removed, Artisan's Precision (+1% hit) added.",
+   "date": "2026-10-26",
+   "src": "https://us.forums.blizzard.com/en/wow/t/2360696/7",
+   "conf": "blizzard"
+  },
+  {
+   "change": "Legacy perk Talented: up to 5 ranks, first talent point at level 9 down to 5, still capped at 51 points.",
+   "date": "2026-10-30",
+   "src": "https://talentsforever.com/export/shaman.json",
+   "conf": "game"
+  }
+ ],
+ "mistakes_to_avoid": [
+  "Take Improved Ghost Wolf 2/2 before 20 so Ghost Wolf is instant and works indoors the day you learn it (Method).",
+  "Don't cast Fire Nova without a Fire totem down: it explodes around your active Fire totem (client tooltip).",
+  "Don't put Windfury Weapon on your main hand and expect your own Windfury Totem to stack: the imbue turns off your personal totem benefit (client tooltip).",
+  "Don't drop every totem every pull: Warcraft Tavern says unneeded totems waste mana and global cooldowns. Use Call of the Elements with a lean Totem Bar and Totemic Recall after fights.",
+  "Don't skip Call of Fire at 10. It's hard for Dwarves (middle steps are quest level 14), so do it with a friend or at 12-14, but Searing Totem drives Enhancement leveling (conquestcapped).",
+  "Don't follow beta builds naming Call of Thunder or Improved Fire Nova (now Trial by Fire), or expecting Rage of the Farseer to speed casting: changed or removed.",
+  "Watch mana: Stormstrike on cooldown + Shocks + Fire Nova in dungeons will drain you (Warcraft Tavern notes mana problems; Improved Stormstrike helps)."
+ ],
+ "role_in_account": "The account's buff totem bank and backup healer. Raid-wide Strength of Earth, Grace of Air, Windfury and Flametongue Totems, Chain Heal and Mana Tide, Reincarnation, Astral Recall (second hearth), Ancestral Spirit resurrection, and Water Walking/Breathing for the group. Dwarf Shaman is the only way for an Alliance account to have one.",
+ "open_questions": [
+  "Guides naming Shaman talents not in the current reference: none of the guides read lists a missing one by name. Blizzard's own notes call Trial by Fire 'the talent formerly known as Improved Fire Nova' and removed Call of Thunder (Oct 15), so any older list using those names is outdated.",
+  "Talent trees come from the Forever talent data (beta client 70630 + Oct 28/30 hotfixes). Shaman talents in it with no SpellName row in the installed 70707 client: none.",
+  "The Enhancement order is the talentsforever crowd order (counted Oct 16) with two derived edits: Rage of the Farseer moved from 46 to 40, and Elemental Focus replaced by a 2nd Ancestral Knowledge point to end at the #1 build 18/33/0. No source has a tested 1-60 Forever Shaman order.",
+  "Stat priority conflict: Warcraft Tavern (undated) ranks Intellect above Crit and Agility last; Method (Oct 23) ranks Agility first and Intellect last. The client's Mental Dexterity text (AP = 100% of Intellect) supports Warcraft Tavern.",
+  "Rage of the Farseer: Method (Oct 23) still describes cast speed; Blizzard removed it on Sep 24 and the current talent text is attack speed only. Its cooldown isn't in the reference text.",
+  "Call of Air's spec weapon chain is documented by Warcraft Tavern but conquestcapped hasn't confirmed it for the Dwarf version; item IDs unknown.",
+  "Elemental Alacrity row: Blizzard's Sep 24 and Oct 15 notes and the current reference agree on row 2 now; earlier wording ('row 3/row 6 swap') was the Sep 24 state.",
+  "Forever pre-raid gear, raid consumables and stat weights are not published; the pre-raid gear list is empty on purpose.",
+  "Skipped sources: Icy Veins, Mobalytics and Zockify returned HTTP 403; reddit is blocked for this agent; the Playfulls Oct 30 datamine was not found. 'Mobalytics recommends Dwarf as best' is moot since Dwarf is the only option."
+ ],
+ "sources_read": [
+  {
+   "src": "Forever talent data (talentsforever.com export, beta client 1.60.1.70630 + server hotfixes Oct 28/30)",
+   "date": "2026-10-30",
+   "conf": "game"
+  },
+  {
+   "src": "data/gamedata.js (wago.tools DB2, client build 1.60.1.70707)",
+   "date": "2026-11-01",
+   "conf": "game"
+  },
+  {
+   "src": "https://us.forums.blizzard.com/en/wow/t/2360696",
+   "date": "2026-09-24..2026-10-27",
+   "conf": "blizzard",
+   "note": "WoW Forever Beta Development Notes, posts 1, 4, 5, 6, 7, 8"
+  },
+  {
+   "src": "https://warcraft.wiki.gg/wiki/Shaman_abilities_(Forever)",
+   "date": "2026-10-19",
+   "conf": "community"
+  },
+  {
+   "src": "https://talentsforever.com/shaman/leveling",
+   "date": "2026-10-16",
+   "conf": "community"
+  },
+  {
+   "src": "https://talentsforever.com/shaman/builds",
+   "date": "2026-11-01",
+   "conf": "community",
+   "note": "counted since the Oct 15 patch (build 70425)"
+  },
+  {
+   "src": "https://talentsforever.com/export/shaman.json",
+   "date": "2026-10-30",
+   "conf": "game"
+  },
+  {
+   "src": "https://www.warcrafttavern.com/forever/guides/shaman-leveling/",
+   "date": "undated (beta)",
+   "conf": "community"
+  },
+  {
+   "src": "https://www.method.gg/wow-forever/wow-forever-shaman-leveling-guide-and-talents",
+   "date": "2026-10-23",
+   "conf": "community"
+  },
+  {
+   "src": "https://conquestcapped.com/guides/wow-forever/wow-forever-shaman-totem-quests/",
+   "date": "2026-11-01",
+   "conf": "community"
+  },
+  {
+   "src": "https://lfcarry.com/guides/wow-forever-patch-notes",
+   "date": "2026-10-16",
+   "conf": "community",
+   "note": "digest of the Oct 15 notes; boosting site"
+  }
+ ]
+}

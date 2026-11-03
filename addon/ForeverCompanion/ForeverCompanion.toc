@@ -1,0 +1,10 @@
+## Interface: 16001
+## Title: Forever Companion
+## Notes: Saves your level, XP, gold, zone, professions and Auctionator's prices so the Forever Companion guide can follow you. It only reads; it never acts in the game.
+## Author: RIPRODUCTIONS
+## Version: 1.0.0
+## SavedVariables: FOREVER_COMPANION_DB
+## OptionalDeps: Auctionator
+
+Items.lua
+ForeverCompanion.lua

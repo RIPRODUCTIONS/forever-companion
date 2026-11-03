@@ -1,0 +1,1346 @@
+{
+ "class": "Priest",
+ "checked": "2026-11-01",
+ "summary": "Forever keeps the three Classic Priest trees but rebuilds each around new 16- and 31-point talents. Discipline gets Penance (21 points) and Power Infusion. Holy gets Holy Binding (16; an Oct 31 server hotfix replaced Binding Heal) and Prayer of Mending (31). Shadow gets Mind Flay at 11 points, Vampiric Embrace at 16 and Shadowform at 31. Every race now has Devouring Plague and Fear Ward, Shadow Word: Death is baseline at 32 (with 30% max-health backlash), and Gnome is a new Priest race. Pick it for the most-wanted group role (healer) and a strong solo game after 40 as Shadow. It starts slow and has little AoE.",
+ "ratings": {
+  "leveling": "B",
+  "solo_safety_pvp_realm": "B",
+  "raid_dps_or_role": "A",
+  "gold_farming": "C",
+  "group_demand": "S",
+  "notes": "Leveling is slow until wand upgrades, Mind Flay and Shadowform. Warcraft Tavern says healer leveling is slow, and Method says healer-build damage falls off in the mid-to-late 30s. Maxroll calls Shadow a lot faster for solo questing. Method lists no AoE as a weakness, hence C for gold farming. The raid A is for the healer role, and is unverified until raids open Dec 9. LFCarry (Oct 16) has Discipline at A for PvP and Shadow at B for DPS. Group demand: healers are always needed, and Olympus is many 1,000-member guilds.",
+  "src": [
+   "https://www.warcrafttavern.com/forever/guides/priest-leveling/",
+   "https://www.method.gg/wow-forever/wow-forever-priest-leveling-guide-and-talents",
+   "https://maxroll.gg/wow-forever/class-guides/priest-leveling-guide",
+   "https://lfcarry.com/guides/wow-forever-priest",
+   "https://talentsforever.com/priest/builds"
+  ],
+  "date": "2026-10-30"
+ },
+ "alliance_races": [
+  {
+   "race": "Gnome",
+   "verdict": "best",
+   "why": "New Priest combo in Forever (client CharBaseInfo). The priest Eureka! is a 2 min throughput cooldown on both damage and healing, Expansive Mind adds 5% mana, Escape Artist frees you in world PvP, and the priest racials Confounding Flash and Contingency Plan are both defensive. LFCarry rates Gnome S for Priest; conquestcapped picks Gnome or Human.",
+   "racials": [
+    "Eureka! (priest version, spell 1259823): for 8 sec, non-periodic damaging or healing spells cost 10% less mana and deal 10% more damage or healing; 2 min cooldown",
+    "Expansive Mind: maximum Mana +5%",
+    "Escape Artist: removes movement-impairing effects and grants 3 sec immunity to them; 2 min cooldown",
+    "Engineering Specialization: engineering devices fail or backfire 20% less often",
+    "Confounding Flash (priest, learned at 10): confuses nearby enemies for 3 sec, any damage breaks it; 2 min cooldown",
+    "Contingency Plan (priest, learned at 20): 30 sec Holy ward on an ally; when they drop below 35% health they get an absorb shield and a 15 sec heal; 10 min cooldown"
+   ],
+   "start_zone": "Coldridge Valley, Dun Morogh",
+   "src": [
+    "https://wago.tools/db2/SkillLineAbility?build=1.60.1.70707",
+    "https://wago.tools/db2/Spell?build=1.60.1.70707",
+    "https://wago.tools/db2/SpellCooldowns?build=1.60.1.70707",
+    "https://us.forums.blizzard.com/en/wow/t/wow-forever-beta-development-notes-%E2%80%93-updated-october-26/2360696",
+    "https://lfcarry.com/guides/wow-forever-priest",
+    "https://conquestcapped.com/guides/wow-forever/wow-forever-priest-leveling/",
+    "https://www.curseforge.com/wow/addons/guidelime_tugs"
+   ],
+   "conf": "community",
+   "date": "2026-10-30"
+  },
+  {
+   "race": "Human",
+   "verdict": "best",
+   "why": "The Human Spirit doubled to +10% Spirit on Oct 26, and Spirit Tap doubles Spirit again after kills, so regen is the best of the four. Will to Survive is a 3 min stun break for world PvP. Divine Grace heals an ally under 50% and removes Weakened Soul so you can shield them again, which Leprestore calls the strongest Discipline racial.",
+   "racials": [
+    "The Human Spirit: Spirit +10% (Oct 26: was 5%)",
+    "Ruthless: +1% critical strike chance with spells and attacks (Oct 26: was 2%)",
+    "Will to Survive: instantly removes all stun effects; 3 min cooldown",
+    "Perception: greatly increased stealth detection for 20 sec; 3 min cooldown",
+    "Divine Grace (priest, learned at 10): instant heal on a friendly target below 50% health that also removes Weakened Soul; can't target yourself; 10 min cooldown",
+    "Feedback (priest, learned at 20): 15 sec anti-magic aura that burns the mana of casters who hit you; 3 min cooldown"
+   ],
+   "start_zone": "Northshire Valley, Elwynn Forest",
+   "src": [
+    "https://wago.tools/db2/SkillLineAbility?build=1.60.1.70707",
+    "https://wago.tools/db2/Spell?build=1.60.1.70707",
+    "https://wago.tools/db2/SpellCooldowns?build=1.60.1.70707",
+    "https://us.forums.blizzard.com/en/wow/t/wow-forever-beta-development-notes-%E2%80%93-updated-october-26/2360696",
+    "https://conquestcapped.com/guides/wow-forever/wow-forever-priest-leveling/",
+    "https://leprestore.com/guides/world-of-warcraft-forever/wow-forever-discipline-priest-guide-best-builds-race-professions/",
+    "https://www.curseforge.com/wow/addons/guidelime_tugs"
+   ],
+   "conf": "community",
+   "date": "2026-10-30"
+  },
+  {
+   "race": "Dwarf",
+   "verdict": "good",
+   "why": "Best raw survival kit for a PvP realm. Stoneform cleanses rogue poisons and bleeds, Desperate Prayer is now Dwarf-only (client race mask) and is a free 10 min self-heal, and Chastise roots a Humanoid (including players) for 2 sec. Artisan's Precision (+1% hit) replaced Earth Fury on Oct 26.",
+   "racials": [
+    "Stoneform: removes and grants immunity to Bleed, Poison and Disease, and -10% Physical damage taken for 8 sec; 3 min cooldown",
+    "Artisan's Precision: +1% hit chance with spells and attacks (Oct 26: replaced Earth Fury)",
+    "Find Treasure: shows treasure on the minimap and now gives a chance at extra items in most chests (Oct 16)",
+    "Big Game Hunter: +5% damage against Beasts",
+    "Desperate Prayer (priest, learned at 10, Dwarf-only in Forever): instant self-heal (149 at rank 1); 10 min cooldown",
+    "Chastise (priest, learned at 20): Holy damage plus up to 2 sec immobilize on a Humanoid, very low threat; 2 min cooldown"
+   ],
+   "start_zone": "Coldridge Valley, Dun Morogh",
+   "src": [
+    "https://wago.tools/db2/SkillLineAbility?build=1.60.1.70707",
+    "https://wago.tools/db2/Spell?build=1.60.1.70707",
+    "https://wago.tools/db2/SpellCooldowns?build=1.60.1.70707",
+    "https://us.forums.blizzard.com/en/wow/t/wow-forever-beta-development-notes-%E2%80%93-updated-october-26/2360696",
+    "https://lfcarry.com/guides/wow-forever-priest",
+    "https://www.curseforge.com/wow/addons/guidelime_tugs"
+   ],
+   "conf": "community",
+   "date": "2026-10-30"
+  },
+  {
+   "race": "Night Elf",
+   "verdict": "good",
+   "why": "Elune's Light is a 3 min +10% crit burst, Shadowmeld avoids or drops fights, and Starshards (learned at 10, 30 sec cooldown) is a strong early leveling nuke. Elune's Grace halves your chance to be hit by melee and ranged attacks for 15 sec.",
+   "racials": [
+    "Elune's Light: +10% critical strike chance with all spells and attacks for 15 sec; 3 min cooldown",
+    "Shadowmeld: hide while standing still; using it in combat discourages enemies from attacking you",
+    "Quickness: +1% dodge and +2% movement speed (stacks with other speed increases since Oct 16)",
+    "Wisp Spirit: +75% movement speed as a wisp after death",
+    "Starshards (priest, learned at 10): Arcane damage over 6 sec (162 at rank 1); 30 sec cooldown",
+    "Elune's Grace (priest, learned at 20): 50% less chance to be hit by melee and ranged attacks for 15 sec; 5 min cooldown"
+   ],
+   "start_zone": "Shadowglen, Teldrassil",
+   "src": [
+    "https://wago.tools/db2/SkillLineAbility?build=1.60.1.70707",
+    "https://wago.tools/db2/Spell?build=1.60.1.70707",
+    "https://wago.tools/db2/SpellCooldowns?build=1.60.1.70707",
+    "https://us.forums.blizzard.com/en/wow/t/wow-forever-beta-development-notes-%E2%80%93-updated-october-26/2360696",
+    "https://maxroll.gg/wow-forever/class-guides/priest-leveling-guide",
+    "https://www.curseforge.com/wow/addons/guidelime_tugs"
+   ],
+   "conf": "community",
+   "date": "2026-10-30"
+  }
+ ],
+ "leveling": {
+  "spec": "Shadow, with Wand Specialization first (16/0/35 at 60, no respec needed)",
+  "why": "Every current guide ends up in Shadow. Maxroll (Oct 30) calls Shadow a lot faster than Discipline for solo questing. Method (Oct 29) and conquestcapped (Oct 28) both say to respec into full Shadow at 40 for Shadowform. Guides also agree on the first points: Wand Specialization (+25% wand damage, and wands no longer scale with spell damage), then Spirit Tap, which mostly removes drinking. This order builds the same Shadow core without paying for a respec. Mind Flay comes at 22, Vampiric Embrace (self-healing) at 27, Silence at 34 for world PvP, and Shadowform at 42. Skip the two Wand Specialization points to get Shadowform at 40. After Shadowform, the points go into Discipline throughput and mana talents.",
+  "talented_note": "Legacy Talented rank N: subtract N from every level; total stays 51 (TraitCurrency 3820 SourcedMax 51)",
+  "talent_order": [
+   {
+    "level": 10,
+    "tree": "Discipline",
+    "talent": "Wand Specialization",
+    "rank": 1
+   },
+   {
+    "level": 11,
+    "tree": "Discipline",
+    "talent": "Wand Specialization",
+    "rank": 2
+   },
+   {
+    "level": 12,
+    "tree": "Shadow",
+    "talent": "Spirit Tap",
+    "rank": 1
+   },
+   {
+    "level": 13,
+    "tree": "Shadow",
+    "talent": "Spirit Tap",
+    "rank": 2
+   },
+   {
+    "level": 14,
+    "tree": "Shadow",
+    "talent": "Spirit Tap",
+    "rank": 3
+   },
+   {
+    "level": 15,
+    "tree": "Shadow",
+    "talent": "Spirit Tap",
+    "rank": 4
+   },
+   {
+    "level": 16,
+    "tree": "Shadow",
+    "talent": "Spirit Tap",
+    "rank": 5
+   },
+   {
+    "level": 17,
+    "tree": "Shadow",
+    "talent": "Improved Shadow Word: Pain",
+    "rank": 1
+   },
+   {
+    "level": 18,
+    "tree": "Shadow",
+    "talent": "Improved Shadow Word: Pain",
+    "rank": 2
+   },
+   {
+    "level": 19,
+    "tree": "Shadow",
+    "talent": "Improved Mind Blast",
+    "rank": 1
+   },
+   {
+    "level": 20,
+    "tree": "Shadow",
+    "talent": "Improved Mind Blast",
+    "rank": 2
+   },
+   {
+    "level": 21,
+    "tree": "Shadow",
+    "talent": "Improved Mind Blast",
+    "rank": 3
+   },
+   {
+    "level": 22,
+    "tree": "Shadow",
+    "talent": "Mind Flay",
+    "rank": 1
+   },
+   {
+    "level": 23,
+    "tree": "Shadow",
+    "talent": "Improved Mind Flay",
+    "rank": 1
+   },
+   {
+    "level": 24,
+    "tree": "Shadow",
+    "talent": "Improved Mind Flay",
+    "rank": 2
+   },
+   {
+    "level": 25,
+    "tree": "Shadow",
+    "talent": "Improved Mind Blast",
+    "rank": 4
+   },
+   {
+    "level": 26,
+    "tree": "Shadow",
+    "talent": "Improved Mind Blast",
+    "rank": 5
+   },
+   {
+    "level": 27,
+    "tree": "Shadow",
+    "talent": "Vampiric Embrace",
+    "rank": 1
+   },
+   {
+    "level": 28,
+    "tree": "Shadow",
+    "talent": "Shadow Weaving",
+    "rank": 1
+   },
+   {
+    "level": 29,
+    "tree": "Shadow",
+    "talent": "Shadow Weaving",
+    "rank": 2
+   },
+   {
+    "level": 30,
+    "tree": "Shadow",
+    "talent": "Shadow Weaving",
+    "rank": 3
+   },
+   {
+    "level": 31,
+    "tree": "Shadow",
+    "talent": "Dark Inspiration",
+    "rank": 1
+   },
+   {
+    "level": 32,
+    "tree": "Shadow",
+    "talent": "Devouring Contagion",
+    "rank": 1
+   },
+   {
+    "level": 33,
+    "tree": "Shadow",
+    "talent": "Devouring Contagion",
+    "rank": 2
+   },
+   {
+    "level": 34,
+    "tree": "Shadow",
+    "talent": "Silence",
+    "rank": 1
+   },
+   {
+    "level": 35,
+    "tree": "Shadow",
+    "talent": "Dark Inspiration",
+    "rank": 2
+   },
+   {
+    "level": 36,
+    "tree": "Shadow",
+    "talent": "Dark Inspiration",
+    "rank": 3
+   },
+   {
+    "level": 37,
+    "tree": "Shadow",
+    "talent": "Darkness",
+    "rank": 1
+   },
+   {
+    "level": 38,
+    "tree": "Shadow",
+    "talent": "Darkness",
+    "rank": 2
+   },
+   {
+    "level": 39,
+    "tree": "Shadow",
+    "talent": "Darkness",
+    "rank": 3
+   },
+   {
+    "level": 40,
+    "tree": "Shadow",
+    "talent": "Darkness",
+    "rank": 4
+   },
+   {
+    "level": 41,
+    "tree": "Shadow",
+    "talent": "Darkness",
+    "rank": 5
+   },
+   {
+    "level": 42,
+    "tree": "Shadow",
+    "talent": "Shadowform",
+    "rank": 1
+   },
+   {
+    "level": 43,
+    "tree": "Discipline",
+    "talent": "Twin Disciplines",
+    "rank": 1
+   },
+   {
+    "level": 44,
+    "tree": "Discipline",
+    "talent": "Twin Disciplines",
+    "rank": 2
+   },
+   {
+    "level": 45,
+    "tree": "Discipline",
+    "talent": "Twin Disciplines",
+    "rank": 3
+   },
+   {
+    "level": 46,
+    "tree": "Discipline",
+    "talent": "Twin Disciplines",
+    "rank": 4
+   },
+   {
+    "level": 47,
+    "tree": "Discipline",
+    "talent": "Twin Disciplines",
+    "rank": 5
+   },
+   {
+    "level": 48,
+    "tree": "Shadow",
+    "talent": "Early Demise",
+    "rank": 1
+   },
+   {
+    "level": 49,
+    "tree": "Shadow",
+    "talent": "Early Demise",
+    "rank": 2
+   },
+   {
+    "level": 50,
+    "tree": "Discipline",
+    "talent": "Mental Strength",
+    "rank": 1
+   },
+   {
+    "level": 51,
+    "tree": "Discipline",
+    "talent": "Mental Strength",
+    "rank": 2
+   },
+   {
+    "level": 52,
+    "tree": "Discipline",
+    "talent": "Mental Strength",
+    "rank": 3
+   },
+   {
+    "level": 53,
+    "tree": "Discipline",
+    "talent": "Mental Strength",
+    "rank": 4
+   },
+   {
+    "level": 54,
+    "tree": "Discipline",
+    "talent": "Mental Strength",
+    "rank": 5
+   },
+   {
+    "level": 55,
+    "tree": "Discipline",
+    "talent": "Inner Focus",
+    "rank": 1
+   },
+   {
+    "level": 56,
+    "tree": "Discipline",
+    "talent": "Meditation",
+    "rank": 1
+   },
+   {
+    "level": 57,
+    "tree": "Discipline",
+    "talent": "Meditation",
+    "rank": 2
+   },
+   {
+    "level": 58,
+    "tree": "Discipline",
+    "talent": "Meditation",
+    "rank": 3
+   },
+   {
+    "level": 59,
+    "tree": "Shadow",
+    "talent": "Dark Inspiration",
+    "rank": 4
+   },
+   {
+    "level": 60,
+    "tree": "Shadow",
+    "talent": "Dark Inspiration",
+    "rank": 5
+   }
+  ],
+  "respec_points": [
+   {
+    "level": 30,
+    "to": "Discipline with 21+ points for Penance, only if you mostly heal dungeons in your 30s",
+    "why": "conquestcapped offers this. Penance is Discipline row 5, so 30 is the earliest. Shadow levels faster solo."
+   },
+   {
+    "level": 40,
+    "to": "If you followed the guides' Discipline/Shadow wand hybrid for 10-39, respec into this order's level-42 Shadow core now",
+    "why": "Method (Oct 29), Maxroll (Oct 30) and conquestcapped (Oct 28) all respec into full Shadow at 40, because Shadowform is the 31-point talent."
+   },
+   {
+    "level": 60,
+    "to": "the raid build (Discipline/Holy 33/18/0 healer), or Shadow 14/0/37 for DPS",
+    "why": "Wand Specialization and Spirit Tap stop mattering at 60, and raid groups want healers. Raids open Dec 9."
+   }
+  ],
+  "src": [
+   "https://wago.tools/db2/TraitNode?build=1.60.1.70707",
+   "https://www.method.gg/wow-forever/wow-forever-priest-leveling-guide-and-talents",
+   "https://maxroll.gg/wow-forever/class-guides/priest-leveling-guide",
+   "https://conquestcapped.com/guides/wow-forever/wow-forever-priest-leveling/",
+   "https://www.warcrafttavern.com/forever/guides/priest-leveling/",
+   "https://talentsforever.com/priest/leveling"
+  ],
+  "conf": "derived",
+  "date": "2026-10-30"
+ },
+ "key_abilities": [
+  {
+   "level": 1,
+   "name": "Smite",
+   "spellId": 585,
+   "why": "Opener before you have a wand. Stop training ranks once you're Shadow and have a wand."
+  },
+  {
+   "level": 1,
+   "name": "Power Word: Fortitude",
+   "spellId": 1243,
+   "why": "Keep it on yourself and your group. Prayer of Fortitude (48) is the raid-wide version."
+  },
+  {
+   "level": 4,
+   "name": "Shadow Word: Pain",
+   "spellId": 589,
+   "why": "Instant DoT that tags mobs immediately when they're contested. Train every rank."
+  },
+  {
+   "level": 6,
+   "name": "Power Word: Shield",
+   "spellId": 17,
+   "why": "Shield before every pull: casting can't be interrupted while it holds. Weakened Soul blocks a re-shield for 15 sec. Train every rank."
+  },
+  {
+   "level": 8,
+   "name": "Renew",
+   "spellId": 139,
+   "why": "Cheap heal-over-time between pulls. Renew can crit (Sept 24 fix)."
+  },
+  {
+   "level": 8,
+   "name": "Fade",
+   "spellId": 586,
+   "why": "Drops threat in groups. It does nothing against players."
+  },
+  {
+   "level": 10,
+   "name": "Mind Blast",
+   "spellId": 8092,
+   "why": "Pull spell with high threat and an 8 sec cooldown (6.5 sec with Improved Mind Blast 5/5). Train every rank."
+  },
+  {
+   "level": 12,
+   "name": "Inner Fire",
+   "spellId": 588,
+   "why": "Armor buff that lasts 10 min. Method calls it and Fortitude the buffs that matter most when solo."
+  },
+  {
+   "level": 14,
+   "name": "Psychic Scream",
+   "spellId": 8122,
+   "why": "8 sec AoE fear on a 30 sec cooldown. Your main peel against mobs and players."
+  },
+  {
+   "level": 16,
+   "name": "Heal",
+   "spellId": 2054,
+   "why": "Efficient mid-size heal for dungeons."
+  },
+  {
+   "level": 18,
+   "name": "Dispel Magic",
+   "spellId": 527,
+   "why": "Removes magic debuffs from friends or buffs from enemies (2 per cast from rank 2 at 36)."
+  },
+  {
+   "level": 20,
+   "name": "Devouring Plague",
+   "spellId": 2944,
+   "why": "Every race has it now (client race mask). 24 sec cooldown (Oct 16), and its damage heals you. Devouring Contagion halves its cost and spreads it to 2 enemies when the target dies."
+  },
+  {
+   "level": 20,
+   "name": "Fear Ward",
+   "spellId": 6346,
+   "why": "Every race has it now (client race mask). Blocks the next Fear for 3 min, with a 3 min cooldown."
+  },
+  {
+   "level": 20,
+   "name": "Flash Heal",
+   "spellId": 2061,
+   "why": "Emergency heal only, because it's mana-hungry (Maxroll). With Holy Binding it also heals you."
+  },
+  {
+   "level": 20,
+   "name": "Holy Fire",
+   "spellId": 14914,
+   "why": "Only worth casting to pull (Maxroll). As Shadow you can skip ranks."
+  },
+  {
+   "level": 20,
+   "name": "Mind Flay",
+   "spellId": 15407,
+   "why": "Rank 1 comes from the Shadow talent (row 3), and later ranks from the trainer at 28/36/44/52/60. It slows the target 50%: your filler and kiting tool."
+  },
+  {
+   "level": 25,
+   "name": "Vampiric Embrace",
+   "spellId": 15286,
+   "why": "Rank 1 comes from the Shadow talent (row 4). It heals the party for 20% of your Shadow damage, with a 30 sec cooldown (Oct 16). The client still lists its learn level as 30 (still an open question)."
+  },
+  {
+   "level": 30,
+   "name": "Penance",
+   "spellId": 402174,
+   "why": "Discipline only. Rank 1 comes from the talent (row 5), and ranks from the trainer at 40/50/60. Damages or heals over 2 sec on a 12 sec cooldown; use it on cooldown (Maxroll)."
+  },
+  {
+   "level": 30,
+   "name": "Silence",
+   "spellId": 15487,
+   "why": "Rank 1 comes from the Shadow talent (row 5). 5 sec silence on a 45 sec cooldown: the counter to enemy healers and casters in world PvP."
+  },
+  {
+   "level": 30,
+   "name": "Mind Control",
+   "spellId": 605,
+   "why": "Controls a Humanoid. Situational. Rank 1 is capped at level-32 targets."
+  },
+  {
+   "level": 30,
+   "name": "Prayer of Healing",
+   "spellId": 596,
+   "why": "Group heal for when 4+ party members are hurt (Maxroll)."
+  },
+  {
+   "level": 32,
+   "name": "Shadow Word: Death",
+   "spellId": 1309595,
+   "why": "Trained at 32. 18 sec cooldown (Oct 16). If the target survives, you take 30% of your max health (Oct 30), so use it only as an execute."
+  },
+  {
+   "level": 40,
+   "name": "Shadowform",
+   "spellId": 15473,
+   "why": "The Shadow 31-point talent (42 in this order). +10% Shadow damage, -50% Shadow mana cost, +100% Shadow crit bonus, less Physical damage taken. Stay in it."
+  },
+  {
+   "level": 40,
+   "name": "Greater Heal",
+   "spellId": 2060,
+   "why": "Big single-target heal for dungeons and raids."
+  },
+  {
+   "level": 40,
+   "name": "Prayer of Mending",
+   "spellId": 401859,
+   "why": "Holy 31-point talent; ranks at 50/60. Bouncing heal on a 10 sec cooldown."
+  },
+  {
+   "level": 48,
+   "name": "Prayer of Fortitude",
+   "spellId": 21562,
+   "why": "Raid-wide Stamina buff, listed as a level-48 priest spell in the client. Classic taught it from a book (still an open question)."
+  },
+  {
+   "level": 56,
+   "name": "Prayer of Shadow Protection",
+   "spellId": 27683,
+   "why": "Raid-wide Shadow resistance for 20 min."
+  },
+  {
+   "level": 10,
+   "name": "Racial priest spells",
+   "spellId": 1277370,
+   "why": "Learned at 10 and 20 by race (client race masks): Human Divine Grace 1277370 and Feedback 13896, Dwarf Desperate Prayer 13908 and Chastise 1277331, Night Elf Starshards 10797 and Elune's Grace 2651, Gnome Confounding Flash 1277455 and Contingency Plan 1277462. Bind all of them."
+  }
+ ],
+ "skip_training": [
+  "Smite ranks once you have a wand and are Shadow: a pre-40 Shadow priest opens with Mind Blast and Shadow Word: Pain and finishes with the wand (Method, conquestcapped).",
+  "Holy Fire ranks as Shadow. Maxroll says it's only worth casting to pull.",
+  "Lesser Heal ranks after Heal (16) and Flash Heal (20). You won't cast it again.",
+  "Mind Soothe, Mind Vision and Shackle Undead ranks until a group or quest needs them.",
+  "Mana Burn ranks while questing. It's a PvP tool.",
+  "Don't plan on downranking heals at 60. Low ranks get much less benefit from Spell Damage and Healing (Blizzard, Oct 1), so the gold you'd save by skipping top ranks costs you healing.",
+  "Method's general rule: don't buy every rank at every level, so you can afford your level-40 mount on a fresh server."
+ ],
+ "rotation": {
+  "leveling": [
+   "Power Word: Shield yourself before the pull so casts can't be interrupted.",
+   "Open with Mind Blast. It has high threat and an 8 sec cooldown.",
+   "Shadow Word: Pain, plus Devouring Plague (20+) on tough mobs. Its damage heals you.",
+   "From 22, Mind Flay to finish the mob or slow a runner. Without Mind Flay, use the wand.",
+   "Wand when you're low on mana. Stand still for 0.5 sec before it fires (Oct 16).",
+   "Pull the next mob within 15 sec to use Spirit Tap's Spirit and casting regen.",
+   "Shadow Word: Death only when it will kill the target. A survivor deals 30% of your max health back to you.",
+   "From 42, stay in Shadowform. Renew and Power Word: Shield are still allowed in Classic (check in game)."
+  ],
+  "aoe": [
+   "Priests have little AoE (Method).",
+   "Shield, then Mind Blast the first target.",
+   "Shadow Word: Pain on every target. Devouring Plague on the main one (Maxroll).",
+   "Kill the Devouring Plague target first so Devouring Contagion spreads the DoT to 2 nearby enemies.",
+   "Mind Flay and wand the rest. Vampiric Embrace keeps you up.",
+   "Psychic Scream if more than 2 mobs reach you."
+  ],
+  "raid": [
+   "Raid healer (Discipline/Holy 33/18/0), from Leprestore's provisional priority:",
+   "Pre-shield whoever takes the next hit, usually the tank. Soul Warding cuts the cooldown and cost.",
+   "While Weakened Soul is up, heal with Penance on cooldown and direct heals. Renewed Hope adds crit chance on Weakened Soul targets.",
+   "Flash Heal for urgent recovery. Greater Heal or Heal for measured casts, Renew for steady damage.",
+   "Prayer of Healing for group damage. It doesn't trigger Renewed Hope.",
+   "Save Power Infusion for planned bursts, and Inner Focus for one big heal."
+  ]
+ },
+ "pet_or_form_notes": [
+  "Shadowform (Shadow 31-point talent): +10% Shadow damage, -50% Shadow spell mana cost, +100% Shadow crit damage bonus and reduced Physical damage taken. The live tooltip is cut off before the exact percentage.",
+  "Classic blocked Holy spells in Shadowform. Forever's tooltip doesn't say, so test it in game before relying on Flash Heal mid-fight.",
+  "Power Word: Shield applies Weakened Soul for 15 sec. Human Divine Grace removes it, and Discipline's Renewed Hope rewards healing through it.",
+  "Spirit of Redemption (Holy talent, row 5) lets you keep healing for 15 sec after death. It's required for Prayer of Mending."
+ ],
+ "stat_priority": {
+  "leveling": "Wand first: upgrade it before armor, because wands no longer gain spell damage (conquestcapped; Blizzard, Sept 24). Then spell damage until about 40-50, then Spirit, which Spirit Tap doubles (conquestcapped). Then Intellect, then Stamina. Maxroll puts Spirit and spell/healing power first because mana is the limit. Strength and Agility do nothing.",
+  "raid": "Healer: healing power and Spirit/mana regeneration, then Intellect, then Stamina (Maxroll's mana-first logic). Unverified until raids open Dec 9. Shadow: spell damage and hit (Shadow Focus covers 5%). Dwarf's Artisan's Precision adds 1%.",
+  "src": [
+   "https://conquestcapped.com/guides/wow-forever/wow-forever-priest-leveling/",
+   "https://maxroll.gg/wow-forever/class-guides/priest-leveling-guide",
+   "https://www.warcrafttavern.com/forever/guides/priest-leveling/",
+   "https://us.forums.blizzard.com/en/wow/t/wow-forever-beta-development-notes-%E2%80%93-updated-october-26/2360696"
+  ],
+  "date": "2026-10-26"
+ },
+ "raid_build_60": {
+  "spec": "Discipline (Holy support)",
+  "role": "heal",
+  "points": "33/18/0",
+  "key_talents": [
+   "Penance",
+   "Power Infusion",
+   "Divine Aegis",
+   "Renewed Hope",
+   "Soul Warding",
+   "Inner Focus",
+   "Meditation",
+   "Mental Strength",
+   "Twin Disciplines",
+   "Improved Power Word: Shield",
+   "Divine Fury",
+   "Holy Specialization",
+   "Improved Healing"
+  ],
+  "allocation": [
+   {
+    "tree": "Discipline",
+    "talent": "Twin Disciplines",
+    "rank": 5
+   },
+   {
+    "tree": "Discipline",
+    "talent": "Silent Resolve",
+    "rank": 2
+   },
+   {
+    "tree": "Discipline",
+    "talent": "Mental Strength",
+    "rank": 5
+   },
+   {
+    "tree": "Discipline",
+    "talent": "Improved Power Word: Shield",
+    "rank": 3
+   },
+   {
+    "tree": "Discipline",
+    "talent": "Mental Agility",
+    "rank": 3
+   },
+   {
+    "tree": "Discipline",
+    "talent": "Inner Focus",
+    "rank": 1
+   },
+   {
+    "tree": "Discipline",
+    "talent": "Meditation",
+    "rank": 3
+   },
+   {
+    "tree": "Discipline",
+    "talent": "Soul Warding",
+    "rank": 1
+   },
+   {
+    "tree": "Discipline",
+    "talent": "Penance",
+    "rank": 1
+   },
+   {
+    "tree": "Discipline",
+    "talent": "Renewed Hope",
+    "rank": 5
+   },
+   {
+    "tree": "Discipline",
+    "talent": "Divine Aegis",
+    "rank": 3
+   },
+   {
+    "tree": "Discipline",
+    "talent": "Power Infusion",
+    "rank": 1
+   },
+   {
+    "tree": "Holy",
+    "talent": "Improved Renew",
+    "rank": 3
+   },
+   {
+    "tree": "Holy",
+    "talent": "Holy Specialization",
+    "rank": 5
+   },
+   {
+    "tree": "Holy",
+    "talent": "Divine Fury",
+    "rank": 5
+   },
+   {
+    "tree": "Holy",
+    "talent": "Inspiration",
+    "rank": 2
+   },
+   {
+    "tree": "Holy",
+    "talent": "Improved Healing",
+    "rank": 3
+   }
+  ],
+  "why": "Two sources agree on this exact 33/18/0. Leprestore's full point list (Oct 21) is the #2 most-used level-60 Priest build on talentsforever, counted Nov 1 after the Oct 30 hotfixes. Discipline gets shields, Penance, Divine Aegis absorbs and Power Infusion. The Holy points add healing crit, faster Heal and Greater Heal, and cheaper heals.",
+  "src": [
+   "https://leprestore.com/guides/world-of-warcraft-forever/wow-forever-discipline-priest-guide-best-builds-race-professions/",
+   "https://talentsforever.com/priest/builds",
+   "https://wago.tools/db2/TraitNode?build=1.60.1.70707"
+  ],
+  "conf": "unverified",
+  "date": "2026-10-30",
+  "conf_note": "was 'community'; no level-60 testing exists before raids open Dec 9"
+ },
+ "other_builds_60": [
+  {
+   "name": "Shadow PvE / world PvP DPS",
+   "points": "14/0/37",
+   "key_talents": [
+    "Shadowform",
+    "Darkness",
+    "Shadow Weaving",
+    "Silence",
+    "Devouring Contagion",
+    "Early Demise",
+    "Shadow Focus",
+    "Improved Mind Blast",
+    "Twin Disciplines",
+    "Mental Strength",
+    "Inner Focus",
+    "Meditation"
+   ],
+   "allocation": [
+    {
+     "tree": "Discipline",
+     "talent": "Twin Disciplines",
+     "rank": 5
+    },
+    {
+     "tree": "Discipline",
+     "talent": "Mental Strength",
+     "rank": 5
+    },
+    {
+     "tree": "Discipline",
+     "talent": "Inner Focus",
+     "rank": 1
+    },
+    {
+     "tree": "Discipline",
+     "talent": "Meditation",
+     "rank": 3
+    },
+    {
+     "tree": "Shadow",
+     "talent": "Shadow Focus",
+     "rank": 5
+    },
+    {
+     "tree": "Shadow",
+     "talent": "Improved Mind Blast",
+     "rank": 5
+    },
+    {
+     "tree": "Shadow",
+     "talent": "Improved Shadow Word: Pain",
+     "rank": 2
+    },
+    {
+     "tree": "Shadow",
+     "talent": "Shadow Reach",
+     "rank": 2
+    },
+    {
+     "tree": "Shadow",
+     "talent": "Mind Flay",
+     "rank": 1
+    },
+    {
+     "tree": "Shadow",
+     "talent": "Improved Mind Flay",
+     "rank": 2
+    },
+    {
+     "tree": "Shadow",
+     "talent": "Dark Inspiration",
+     "rank": 5
+    },
+    {
+     "tree": "Shadow",
+     "talent": "Vampiric Embrace",
+     "rank": 1
+    },
+    {
+     "tree": "Shadow",
+     "talent": "Shadow Weaving",
+     "rank": 3
+    },
+    {
+     "tree": "Shadow",
+     "talent": "Silence",
+     "rank": 1
+    },
+    {
+     "tree": "Shadow",
+     "talent": "Devouring Contagion",
+     "rank": 2
+    },
+    {
+     "tree": "Shadow",
+     "talent": "Early Demise",
+     "rank": 2
+    },
+    {
+     "tree": "Shadow",
+     "talent": "Darkness",
+     "rank": 5
+    },
+    {
+     "tree": "Shadow",
+     "talent": "Shadowform",
+     "rank": 1
+    }
+   ],
+   "why": "talentsforever's #1 most-used level-60 Priest build (Nov 1), tagged PvE. The page names 13 talents, and the remaining Shadow ranks are derived. Dark Inspiration gives the party Spirit, and Silence, Psychic Scream and Shadowform make it the world PvP pick.",
+   "date": "2026-10-30",
+   "conf_note": "was 'None'; no level-60 testing exists before raids open Dec 9",
+   "conf": "unverified"
+  },
+  {
+   "name": "Holy raid healer (Prayer of Mending)",
+   "points": "19/32/0",
+   "key_talents": [
+    "Prayer of Mending",
+    "Spirit of Redemption",
+    "Spiritual Guidance",
+    "Spiritual Healing",
+    "Litany of Light",
+    "Holy Binding",
+    "Soul Warding",
+    "Inner Focus",
+    "Meditation",
+    "Twin Disciplines"
+   ],
+   "allocation": [
+    {
+     "tree": "Discipline",
+     "talent": "Twin Disciplines",
+     "rank": 5
+    },
+    {
+     "tree": "Discipline",
+     "talent": "Silent Resolve",
+     "rank": 3
+    },
+    {
+     "tree": "Discipline",
+     "talent": "Mental Strength",
+     "rank": 2
+    },
+    {
+     "tree": "Discipline",
+     "talent": "Inner Focus",
+     "rank": 1
+    },
+    {
+     "tree": "Discipline",
+     "talent": "Meditation",
+     "rank": 3
+    },
+    {
+     "tree": "Discipline",
+     "talent": "Improved Power Word: Shield",
+     "rank": 3
+    },
+    {
+     "tree": "Discipline",
+     "talent": "Soul Warding",
+     "rank": 1
+    },
+    {
+     "tree": "Discipline",
+     "talent": "Mental Agility",
+     "rank": 1
+    },
+    {
+     "tree": "Holy",
+     "talent": "Improved Renew",
+     "rank": 3
+    },
+    {
+     "tree": "Holy",
+     "talent": "Holy Specialization",
+     "rank": 5
+    },
+    {
+     "tree": "Holy",
+     "talent": "Divine Fury",
+     "rank": 5
+    },
+    {
+     "tree": "Holy",
+     "talent": "Inspiration",
+     "rank": 3
+    },
+    {
+     "tree": "Holy",
+     "talent": "Improved Healing",
+     "rank": 3
+    },
+    {
+     "tree": "Holy",
+     "talent": "Holy Binding",
+     "rank": 1
+    },
+    {
+     "tree": "Holy",
+     "talent": "Litany of Light",
+     "rank": 2
+    },
+    {
+     "tree": "Holy",
+     "talent": "Spirit of Redemption",
+     "rank": 1
+    },
+    {
+     "tree": "Holy",
+     "talent": "Spiritual Guidance",
+     "rank": 5
+    },
+    {
+     "tree": "Holy",
+     "talent": "Spiritual Healing",
+     "rank": 3
+    },
+    {
+     "tree": "Holy",
+     "talent": "Prayer of Mending",
+     "rank": 1
+    }
+   ],
+   "why": "talentsforever's #5 build (Nov 1). It names Litany of Light 2/2, Spirit of Redemption, Spiritual Guidance 5/5, Spiritual Healing 3/3 and Prayer of Mending, plus Discipline Twin Disciplines, Silent Resolve, Inner Focus, Improved Power Word: Shield, Meditation and Soul Warding. The other ranks are derived. Holy Binding is new as of Oct 31, so no guide has tested it.",
+   "date": "2026-10-30",
+   "conf_note": "was 'None'; no level-60 testing exists before raids open Dec 9",
+   "conf": "unverified"
+  },
+  {
+   "name": "Discipline PvP healer",
+   "points": "31/20/0",
+   "key_talents": [
+    "Penance",
+    "Power Infusion",
+    "Divine Aegis",
+    "Renewed Hope",
+    "Martyrdom",
+    "Improved Mana Burn",
+    "Blessed Recovery",
+    "Spell Warding",
+    "Twilight Focus",
+    "Holy Binding"
+   ],
+   "allocation": [
+    {
+     "tree": "Discipline",
+     "talent": "Twin Disciplines",
+     "rank": 5
+    },
+    {
+     "tree": "Discipline",
+     "talent": "Improved Power Word: Shield",
+     "rank": 3
+    },
+    {
+     "tree": "Discipline",
+     "talent": "Martyrdom",
+     "rank": 2
+    },
+    {
+     "tree": "Discipline",
+     "talent": "Mental Agility",
+     "rank": 3
+    },
+    {
+     "tree": "Discipline",
+     "talent": "Inner Focus",
+     "rank": 1
+    },
+    {
+     "tree": "Discipline",
+     "talent": "Meditation",
+     "rank": 1
+    },
+    {
+     "tree": "Discipline",
+     "talent": "Improved Inner Fire",
+     "rank": 1
+    },
+    {
+     "tree": "Discipline",
+     "talent": "Mental Strength",
+     "rank": 3
+    },
+    {
+     "tree": "Discipline",
+     "talent": "Soul Warding",
+     "rank": 1
+    },
+    {
+     "tree": "Discipline",
+     "talent": "Improved Mana Burn",
+     "rank": 1
+    },
+    {
+     "tree": "Discipline",
+     "talent": "Penance",
+     "rank": 1
+    },
+    {
+     "tree": "Discipline",
+     "talent": "Renewed Hope",
+     "rank": 5
+    },
+    {
+     "tree": "Discipline",
+     "talent": "Divine Aegis",
+     "rank": 3
+    },
+    {
+     "tree": "Discipline",
+     "talent": "Power Infusion",
+     "rank": 1
+    },
+    {
+     "tree": "Holy",
+     "talent": "Twilight Focus",
+     "rank": 3
+    },
+    {
+     "tree": "Holy",
+     "talent": "Improved Renew",
+     "rank": 2
+    },
+    {
+     "tree": "Holy",
+     "talent": "Spell Warding",
+     "rank": 5
+    },
+    {
+     "tree": "Holy",
+     "talent": "Divine Fury",
+     "rank": 1
+    },
+    {
+     "tree": "Holy",
+     "talent": "Blessed Recovery",
+     "rank": 3
+    },
+    {
+     "tree": "Holy",
+     "talent": "Inspiration",
+     "rank": 2
+    },
+    {
+     "tree": "Holy",
+     "talent": "Improved Healing",
+     "rank": 3
+    },
+    {
+     "tree": "Holy",
+     "talent": "Holy Binding",
+     "rank": 1
+    }
+   ],
+   "why": "Leprestore's provisional PvP build (Oct 21), taken point for point. Its Binding Heal 1/1 is now Holy Binding, which a hotfix put in the same row-4 Holy slot on Oct 31. Spell Warding (-10% spell damage), Martyrdom and Blessed Recovery help you survive focus fire.",
+   "date": "2026-10-30",
+   "conf_note": "was 'None'; no level-60 testing exists before raids open Dec 9",
+   "conf": "unverified"
+  }
+ ],
+ "professions": {
+  "leveling": "Tailoring + Enchanting. Enchanting makes Lesser Magic Wand (item 11287, level 5) and Greater Magic Wand (item 11288, level 13), and Tailoring's Brown Linen Robe is the disenchant fodder (Method, conquestcapped, Warcraft Tavern). Cooking's XP food and campsite help on any class (Warcraft Tavern). Skinning or Herbalism instead if you want gold (Method, conquestcapped).",
+  "at_60": "PvE: Tailoring + Enchanting, or Herbalism + Alchemy if mana consumables matter most. PvP: Engineering + Tailoring (Leprestore).",
+  "why": "Early priest damage is the wand, so making your own wands is the biggest early power gain. Reaching 150/225/300 in Tailoring, Enchanting, Alchemy and other crafts also earns one Legacy point per step (client TraitCurrencySource).",
+  "src": [
+   "https://www.method.gg/wow-forever/wow-forever-priest-leveling-guide-and-talents",
+   "https://conquestcapped.com/guides/wow-forever/wow-forever-priest-leveling/",
+   "https://www.warcrafttavern.com/forever/guides/priest-leveling/",
+   "https://maxroll.gg/wow-forever/class-guides/priest-leveling-guide",
+   "https://leprestore.com/guides/world-of-warcraft-forever/wow-forever-discipline-priest-guide-best-builds-race-professions/",
+   "https://wago.tools/db2/TraitCurrencySource?build=1.60.1.70707",
+   "https://wago.tools/db2/ItemSparse?build=1.60.1.70707"
+  ],
+  "date": "2026-10-30"
+ },
+ "consumables_60": [
+  "Major Mana Potion (item 13444, level 49): exists in client data; Forever availability unverified",
+  "Brilliant Mana Oil (item 20748, healer) / Brilliant Wizard Oil (item 20749, Shadow): exist in client data; Forever recipe unverified",
+  "Flask of Distilled Wisdom (item 13511) / Flask of Supreme Power (item 13512): exist in client data; Forever availability unverified",
+  "Greater Arcane Elixir (item 13454) and Elixir of Shadow Power (item 9264, Shadow): exist in client data; Forever availability unverified",
+  "Nightfin Soup (item 13931) or Runn Tum Tuber Surprise (item 18254): exist in client data; Forever availability unverified",
+  "Demonic Rune (item 12662) / Dark Rune (item 20520): exist in client data; Forever drop sources unverified",
+  "Healthstones from a Warlock, and conjured water from a Mage (Conjured Crystal Water, item 8079, level 55)"
+ ],
+ "pre_raid_targets": [],
+ "macros": [
+  {
+   "name": "Wand",
+   "body": "#showtooltip Shoot\n/cast !Shoot",
+   "why": "Starts your wand and won't toggle it off if you press it twice (Classic client syntax). It still needs the 0.5 sec stand-still before it fires."
+  },
+  {
+   "name": "Shield",
+   "body": "#showtooltip Power Word: Shield\n/cast [@mouseover,help,nodead][help,nodead][@player] Power Word: Shield",
+   "why": "Shields your mouseover, else your friendly target, else yourself, with no target swapping in dungeons or world PvP."
+  },
+  {
+   "name": "Fear Ward",
+   "body": "#showtooltip Fear Ward\n/cast [@mouseover,help,nodead][help,nodead][@player] Fear Ward",
+   "why": "Every race has Fear Ward in Forever. Ward the tank before fear pulls, or yourself against Warlocks and Priests."
+  },
+  {
+   "name": "Inner Focus nuke/heal",
+   "body": "#showtooltip Greater Heal\n/cast Inner Focus\n/cast Greater Heal",
+   "why": "Makes your next Greater Heal free with +25% crit in one press. Inner Focus is off the global cooldown in Classic; check in Forever. Swap in Mind Blast as Shadow."
+  },
+  {
+   "name": "Power Infusion",
+   "body": "#showtooltip Power Infusion\n/cast [@mouseover,help,nodead][help,nodead][@player] Power Infusion",
+   "why": "Casts Power Infusion on the raid's burst caster or healer without losing your target."
+  },
+  {
+   "name": "Dispel",
+   "body": "#showtooltip Dispel Magic\n/cast [@mouseover,exists,nodead][exists,nodead][@player] Dispel Magic",
+   "why": "One button: dispels your mouseover or target, friendly or enemy, else yourself."
+  }
+ ],
+ "pvp_realm_survival": [
+  "Shield before every fight, and keep Inner Fire up. Shadowform also cuts Physical damage taken.",
+  "Psychic Scream (8 sec fear, 30 sec cooldown) and, as Shadow, Silence (5 sec, 45 sec cooldown) are your two answers to a ganker. Silence healers first.",
+  "Racials: Human Will to Survive breaks stuns (3 min). Dwarf Stoneform cleanses rogue poisons and bleeds, and Desperate Prayer is a free self-heal (Dwarf-only). Gnome Escape Artist frees you from roots and slows. Night Elf Shadowmeld drops combat targeting, and Elune's Grace halves your chance to be hit.",
+  "Don't open on a player with Shadow Word: Death. If they live, you lose 30% of your max health.",
+  "Devouring Plague and Vampiric Embrace heal you while you DoT, so kite with Mind Flay's 50% slow rather than standing to wand. The wand needs 0.5 sec standing still.",
+  "Fear Ward yourself against Warlocks and Priests. Every race has it.",
+  "Contested quest mobs: Shadow Word: Pain tags instantly (Method)."
+ ],
+ "forever_changes": [
+  {
+   "change": "Talent trees rebuilt. New Discipline talents: Power in Light, Twin Disciplines, Holy Precision, Soul Warding (16), Penance (21), Renewed Hope, Divine Aegis. New Holy talents: Litany of Light and Prayer of Mending (31). New Shadow talents: Improved Mind Flay, Dark Inspiration, Devouring Contagion, Early Demise. Lightwell, Divine Spirit, Shadow Affinity and Improved Fade are gone from the trees.",
+   "date": "2026-10-30",
+   "src": "https://wago.tools/db2/TraitNode?build=1.60.1.70707",
+   "conf": "game"
+  },
+  {
+   "change": "Binding Heal (Holy 16-point talent) replaced by Holy Binding: each Flash Heal on someone else also heals you for 50%, with no threat. This came from a server hotfix after the client build.",
+   "date": "2026-10-31",
+   "src": "https://wago.tools/db2/TraitNode?build=1.60.1.70707",
+   "conf": "game"
+  },
+  {
+   "change": "Race locks: Devouring Plague and Fear Ward are open to all races. Desperate Prayer is Dwarf-only (Classic: Human and Dwarf). Each Alliance race gets two priest spells: Human Divine Grace and Feedback, Dwarf Desperate Prayer and Chastise, Night Elf Starshards and Elune's Grace, Gnome Confounding Flash and Contingency Plan.",
+   "date": "2026-10-30",
+   "src": "https://wago.tools/db2/SkillLineAbility?build=1.60.1.70707",
+   "conf": "game"
+  },
+  {
+   "change": "Shadow Word: Death is trained at 32 by all priests. Its cooldown is 18 sec (was 12; Blizzard, Oct 16), and its backlash is 30% of max health if the target survives (was 10%; build 70685, Oct 30).",
+   "date": "2026-10-30",
+   "src": "https://wago.tools/db2/Spell?build=1.60.1.70707",
+   "conf": "game"
+  },
+  {
+   "change": "Devouring Plague cooldown 24 sec (was 1 min). Vampiric Embrace cooldown 30 sec (was 1 min). Power in Light now boosts Smite and Penance on targets with Holy Fire or Shadow Word: Pain. Dark Inspiration added as a new Shadow row-4 talent. Devouring Contagion spreads to 2 targets.",
+   "date": "2026-10-16",
+   "src": "https://us.forums.blizzard.com/en/wow/t/wow-forever-beta-development-notes-%E2%80%93-updated-october-26/2360696",
+   "conf": "blizzard"
+  },
+  {
+   "change": "Mental Strength is now 5 ranks for +10% Intellect, in Discipline row 2 (LFCarry: was 15%).",
+   "date": "2026-10-30",
+   "src": "https://wago.tools/db2/TraitNode?build=1.60.1.70707",
+   "conf": "game"
+  },
+  {
+   "change": "Vampiric Embrace moved to Shadow row 4 (Classic row 5), so 25 is the earliest level. Penance is the 21-point Discipline talent, and Prayer of Mending is Holy's 31-point.",
+   "date": "2026-10-30",
+   "src": "https://wago.tools/db2/TraitNode?build=1.60.1.70707",
+   "conf": "game"
+  },
+  {
+   "change": "Penance: damage and healing reduced (it was being treated like a 3 sec channel), mana costs adjusted, rank 1 cost +50%, and ranks 2 and 4 heal more.",
+   "date": "2026-10-08",
+   "src": "https://us.forums.blizzard.com/en/wow/t/wow-forever-beta-development-notes-%E2%80%93-updated-october-26/2360696",
+   "conf": "blizzard"
+  },
+  {
+   "change": "Downranking: spells cast at ranks far below your level get much less benefit from Spell Damage and Healing.",
+   "date": "2026-10-01",
+   "src": "https://us.forums.blizzard.com/en/wow/t/wow-forever-beta-development-notes-%E2%80%93-updated-october-26/2360696",
+   "conf": "blizzard"
+  },
+  {
+   "change": "Devouring Plague can now crit. Inner Focus no longer adds crit to periodic effects. Shadow Weaving can no longer fail to apply. Shadow Word: Death no longer always gets Early Demise.",
+   "date": "2026-10-01",
+   "src": "https://us.forums.blizzard.com/en/wow/t/wow-forever-beta-development-notes-%E2%80%93-updated-october-26/2360696",
+   "conf": "blizzard"
+  },
+  {
+   "change": "Wands no longer gain damage from spell damage. Power Word: Shield can overwrite another shield on a target without Weakened Soul. Renew can crit.",
+   "date": "2026-09-24",
+   "src": "https://us.forums.blizzard.com/en/wow/t/wow-forever-beta-development-notes-%E2%80%93-updated-october-26/2360696",
+   "conf": "blizzard"
+  },
+  {
+   "change": "Wands now need 0.5 sec of standing still before shooting.",
+   "date": "2026-10-16",
+   "src": "https://us.forums.blizzard.com/en/wow/t/wow-forever-beta-development-notes-%E2%80%93-updated-october-26/2360696",
+   "conf": "blizzard"
+  },
+  {
+   "change": "Racials: Gnome Eureka! is an 8 sec buff with no charges (Oct 16). Human Ruthless crit is 1% (Oct 26; was 2%) and The Human Spirit is 10% Spirit (was 5%). Dwarf Earth Fury was removed for Artisan's Precision, +1% hit (Oct 26).",
+   "date": "2026-10-26",
+   "src": "https://us.forums.blizzard.com/en/wow/t/wow-forever-beta-development-notes-%E2%80%93-updated-october-26/2360696",
+   "conf": "blizzard"
+  },
+  {
+   "change": "The Legacy perk The Quick and the Dead affects more Priest spells.",
+   "date": "2026-10-16",
+   "src": "https://us.forums.blizzard.com/en/wow/t/wow-forever-beta-development-notes-%E2%80%93-updated-october-26/2360696",
+   "conf": "blizzard"
+  }
+ ],
+ "mistakes_to_avoid": [
+  "Using Shadow Word: Death on a target that won't die. Since Oct 30 the backlash is 30% of your max health; Method's Oct 29 \"use it on cooldown\" predates that.",
+  "Following beta guides that name Binding Heal, a 15% Mental Strength, Shadow Affinity, Improved Fade, Lightwell or Divine Spirit as talents. Those are pre-launch trees.",
+  "Pricing up spell damage gear for wand damage. Wands no longer scale with spell damage, so upgrade the wand itself first (conquestcapped).",
+  "Starting the wand while moving. It needs 0.5 sec standing still.",
+  "Putting points in Improved Psychic Scream before Blackout is 5/5 (its prerequisite), or in Improved Mind Flay before Mind Flay.",
+  "Staying in a zone after the mobs turn green: their XP is cut (conquestcapped).",
+  "Spamming Flash Heal while healing dungeons. Use Heal or Greater Heal (Maxroll), and remember low ranks now lose most of their spell power.",
+  "Buying every rank of every spell before 40, which leaves you short for the mount (Method)."
+ ],
+ "role_in_account": "The healer every group wants, and the Stamina buff (Power Word: Fortitude / Prayer of Fortitude) and Shadow Protection for every alt's dungeons and raids. Also Resurrection, Fear Ward (any race now), Dispel Magic, disease cures, Mind Control, Shackle Undead and Levitate. Paired with Tailoring + Enchanting it makes bags, wands and disenchants for the account. Its first trips to 25, 45 and 60 each earn a Legacy point (client TraitCurrencySource).",
+ "open_questions": [
+  "Validated against the corrected Forever talent data (talentsforever.com) and the live-client tree (wago 70707 Trait tables + a live client's DBCache, Nov 1); both pass. The sibling forever_trees.py drops same-row prerequisites, which hid Improved Mind Flay's Mind Flay requirement until it was patched.",
+  "Vampiric Embrace sits in row 4 (earliest point at 25), but the client still gives the spell a learn level of 30. Can it be taken or cast at 25-29?",
+  "Divine Spirit, Prayer of Spirit and Lightwell are still in the client's priest skill line (levels 40-60) but in no Forever talent tree. Does a trainer teach them?",
+  "Binding Heal ranks 2-6 (trainer levels 32-56) are still in the client after the Oct 31 swap to Holy Binding. Are they now unlearnable leftovers?",
+  "Classic taught Prayer of Fortitude (48) and Prayer of Shadow Protection (56) from books. Are they trainer spells in Forever?",
+  "Does Shadowform still block Holy spells, as it did in Classic? The tooltip doesn't say.",
+  "Respec cost at launch is unknown. The beta charged 1 silver, and a Legacy perk lowers the cost.",
+  "The brief's '+2 talent points' for Talented: game data says Talented only moves points earlier (sources at levels 9-5) and the total stays 51.",
+  "Twin Disciplines: the tooltip says instant spells, but LFCarry says it also covers Shadow Word: Death, Mind Flay, Starshards and Penance. Test whether Mind Flay benefits.",
+  "Warcraft Tavern and conquestcapped name the quest wands Gravestone Scepter (Blackfathom Deeps), Sizzle Stick (Wailing Caverns) and Wand of Eventide (world drop). None is in the client item table (19,267 rows) under that name, so check in game.",
+  "No source lists level-60 pre-raid gear for Forever's new dungeons (Ruins of Loradaeron, Excavation: Wetlands, City of Dalaran, Drowned City, Krol'Dok Stronghold, Alcaz Island, Timbermaw Hold, Shaper's Terrace, named in the Legacy challenges), so the pre-raid gear list is empty.",
+  "Everything above level 30 comes from beta data or derivation, because the beta was capped at 30. Raid and healer balance is untested until Dec 9.",
+  "Racial cooldowns come from the client SpellCooldowns table; server cooldown hotfixes weren't checked.",
+  "Sources not reached: Icy Veins, Mobalytics and Zockify returned 403, and old.reddit.com can't be fetched by this tool.",
+  "Maxroll lists Night Elf Elune's Grace at 10 and Starshards at 20; client data has Starshards at 10 and Elune's Grace at 20 (game data used)."
+ ]
+}

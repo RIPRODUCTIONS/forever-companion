@@ -1,0 +1,914 @@
+{
+ "class": "Druid",
+ "checked": "2026-11-01",
+ "summary": "Forever's Druid is a true hybrid. Potions, weapon enchants and some racials work in forms, form damage uses your weapon, Omen of Clarity, Nature's Grasp and Revive are baseline, and Leader of the Pack and Moonkin Form are raid-wide crit auras. The Oct 30 server hotfix gutted Feral's top end: Berserk was removed, Primal Bite was pushed to the 31-point capstone, and Lacerate now costs a talent point. Even so, Feral cat is still the consensus leveling spec. Pick Druid for one character that is safe solo on a PvP realm and can tank or heal on demand, with Restoration the safest raid spot.",
+ "ratings": {
+  "leveling": "A",
+  "solo_safety_pvp_realm": "A",
+  "raid_dps_or_role": "B",
+  "gold_farming": "A",
+  "group_demand": "A",
+  "notes": "These grades are this agent's synthesis of the guides plus game data; the beta was capped at 30, so nothing is tested at 60. Leveling: Warcraft Tavern calls Feral 'the smoothest route' and Method calls it 'the fastest and most popular' (both pre-Oct 30). Levels 1-19 are slower until Cat Form at 20, and the Oct 30 hotfix moved Feral tools deeper. Safety: instant Travel Form, Dash, Prowl, Feral Charge (Cat) leap, shapeshifting out of roots, and Barkskin and Nature's Grasp usable in form. Raid: Restoration plus raid-wide Leader of the Pack or Moonkin crit, but Feral lost its only big cooldown (Berserk). Gold: Herbalism and Skinning from instant Travel Form, with Prowl to reach nodes. Groups: any role, with Dual Specialization at 40 for 10 gold.",
+  "src": [
+   "https://www.warcrafttavern.com/forever/guides/druid-leveling/",
+   "https://www.method.gg/wow-forever/wow-forever-druid-leveling-guide-and-talents",
+   "https://conquestcapped.com/guides/wow-forever/wow-forever-druid-leveling/",
+   "https://news.blizzard.com/en-us/article/24301515/",
+   "https://us.forums.blizzard.com/en/wow/t/feral-druid-completely-gutted-pve-and-pvp/2396878",
+   "https://www.warcrafttavern.com/forever/guides/druid/",
+   "https://warcraft.wiki.gg/wiki/Patch_1.60.1"
+  ]
+ },
+ "alliance_races": [
+  {
+   "race": "Night Elf",
+   "verdict": "best",
+   "why": "Elune's Light is a real damage cooldown, which matters more now that Feral has no Berserk. Quickness adds dodge and movement speed, and Night Elf Druids stealth as if one level higher. Shadowmeld is usable in form, a PvP-realm escape. Method calls Night Elf 'the best all-around' Alliance Druid; games.gg rates it the top Alliance pick. conquestcapped says race differences are small for Feral.",
+   "racials": [
+    "Elune's Light: +10% critical strike chance with all spells and attacks for 15 sec (3 min cooldown)",
+    "Quickness: +1% Dodge and +2% movement speed; Night Elf Rogues and Druids are harder to detect in Stealth, as if 1 level higher",
+    "Shadowmeld: slip into the shadows until you move; using it in combat raises its cooldown to 2 min",
+    "Wisp Spirit: become a wisp on death with +75% movement speed"
+   ],
+   "start_zone": "Teldrassil",
+   "src": [
+    "wago.tools DB2 1.60.1.70707 + client DBCache.bin 2026-11-01",
+    "https://www.warcrafttavern.com/forever/guides/races/",
+    "https://www.method.gg/wow-forever/wow-forever-druid-leveling-guide-and-talents",
+    "https://games.gg/world-of-warcraft/guides/wow-forever-druid-leveling-guide/",
+    "https://conquestcapped.com/guides/wow-forever/wow-forever-druid-leveling/",
+    "https://news.blizzard.com/en-us/article/24301515/"
+   ],
+   "conf": "community"
+  },
+  {
+   "race": "High Order Skyborne",
+   "verdict": "good",
+   "why": "Alliance Skyborne; needs the Heroic or Epic pack, so it's open if you own either. Wind Blessed haste helps every spec. Read Leyline cuts leveling downtime. Walk on Air is usable in form. Skyborne get their own Druid form models. Both were weakened on Oct 26 (Wind Blessed 3% to 2%, Read Leyline 100% to 50%), so older guides overrate them. games.gg calls Skyborne weaker than Night Elf for Feral.",
+   "racials": [
+    "Wind Blessed: +2% spellcasting, melee and ranged Haste (was 3% before Oct 26)",
+    "Read Leyline: +50% Health and Mana regeneration (2 min cooldown); used at a Ley Line it also grants Attuned for 1 hour (100% while Attuned; persists through death, removed on entering a raid)",
+    "Walk on Air: glide downward for 10 sec (90 sec cooldown); usable in form",
+    "Elemental Insight: +5% damage dealt versus Elementals"
+   ],
+   "start_zone": "Zephras Isle (levels 1-12)",
+   "src": [
+    "wago.tools DB2 1.60.1.70707 + client DBCache.bin 2026-11-01",
+    "https://us.forums.blizzard.com/en/wow/t/wow-forever-beta-development-notes-%E2%80%93-updated-october-26/2360696",
+    "https://www.warcrafttavern.com/forever/news/changes-to-racial-abilities-in-wow-forever-ahead-of-name-reservations/",
+    "https://news.blizzard.com/en-us/article/24302071",
+    "https://www.warcrafttavern.com/forever/guides/races/",
+    "https://games.gg/world-of-warcraft/guides/wow-forever-druid-leveling-guide/",
+    "https://news.blizzard.com/en-us/article/24301515/"
+   ],
+   "conf": "community"
+  }
+ ],
+ "leveling": {
+  "spec": "Feral Combat: Bear at 10-19, Cat from 20",
+  "why": "Every leveling guide surveyed picks Feral: Warcraft Tavern, Method, conquestcapped and games.gg. talentsforever.com counts 45.9% of Druid leveling builds as Feral. This order follows conquestcapped, the only curated guide that fits the post-Oct 30 tree (Lacerate in 31-39, Primal Bite at 40, Heart of the Wild in Restoration). It is re-sequenced so cat damage comes before the bear-tank picks (Thick Hide, Lacerate, Primal Bite): Predatory Strikes, Blood Frenzy, Natural Instinct, Rend and Tear, then Heart of the Wild and Naturalist (+10% all damage at 5/5). Shifting Power is skipped while leveling because of its mana cost (conquestcapped). If you tank dungeons while leveling, pull Thick Hide, Lacerate and Primal Bite forward to 37-40 as conquestcapped does. Talented (Legacy perk, game data): ranks 1-5 grant talent points at levels 9, 8, 7, 6 and 5, but the class total is still capped at 51 (TraitCurrency SourcedMax 51). It moves points earlier, not more of them: take this same order earlier.",
+  "talent_order": [
+   {
+    "level": 10,
+    "tree": "Feral Combat",
+    "talent": "Ferocity",
+    "rank": 1
+   },
+   {
+    "level": 11,
+    "tree": "Feral Combat",
+    "talent": "Ferocity",
+    "rank": 2
+   },
+   {
+    "level": 12,
+    "tree": "Feral Combat",
+    "talent": "Ferocity",
+    "rank": 3
+   },
+   {
+    "level": 13,
+    "tree": "Feral Combat",
+    "talent": "Ferocity",
+    "rank": 4
+   },
+   {
+    "level": 14,
+    "tree": "Feral Combat",
+    "talent": "Ferocity",
+    "rank": 5
+   },
+   {
+    "level": 15,
+    "tree": "Feral Combat",
+    "talent": "Feral Swiftness",
+    "rank": 1
+   },
+   {
+    "level": 16,
+    "tree": "Feral Combat",
+    "talent": "Feral Swiftness",
+    "rank": 2
+   },
+   {
+    "level": 17,
+    "tree": "Feral Combat",
+    "talent": "Feral Instinct",
+    "rank": 1
+   },
+   {
+    "level": 18,
+    "tree": "Feral Combat",
+    "talent": "Feral Instinct",
+    "rank": 2
+   },
+   {
+    "level": 19,
+    "tree": "Feral Combat",
+    "talent": "Feral Instinct",
+    "rank": 3
+   },
+   {
+    "level": 20,
+    "tree": "Feral Combat",
+    "talent": "Furor",
+    "rank": 1
+   },
+   {
+    "level": 21,
+    "tree": "Feral Combat",
+    "talent": "Furor",
+    "rank": 2
+   },
+   {
+    "level": 22,
+    "tree": "Feral Combat",
+    "talent": "Furor",
+    "rank": 3
+   },
+   {
+    "level": 23,
+    "tree": "Feral Combat",
+    "talent": "Furor",
+    "rank": 4
+   },
+   {
+    "level": 24,
+    "tree": "Feral Combat",
+    "talent": "Furor",
+    "rank": 5
+   },
+   {
+    "level": 25,
+    "tree": "Feral Combat",
+    "talent": "Sharpened Claws",
+    "rank": 1
+   },
+   {
+    "level": 26,
+    "tree": "Feral Combat",
+    "talent": "Sharpened Claws",
+    "rank": 2
+   },
+   {
+    "level": 27,
+    "tree": "Feral Combat",
+    "talent": "Savage Fury",
+    "rank": 1
+   },
+   {
+    "level": 28,
+    "tree": "Feral Combat",
+    "talent": "Savage Fury",
+    "rank": 2
+   },
+   {
+    "level": 29,
+    "tree": "Feral Combat",
+    "talent": "Feral Charge",
+    "rank": 1
+   },
+   {
+    "level": 30,
+    "tree": "Feral Combat",
+    "talent": "Leader of the Pack",
+    "rank": 1
+   },
+   {
+    "level": 31,
+    "tree": "Feral Combat",
+    "talent": "Predatory Strikes",
+    "rank": 1
+   },
+   {
+    "level": 32,
+    "tree": "Feral Combat",
+    "talent": "Predatory Strikes",
+    "rank": 2
+   },
+   {
+    "level": 33,
+    "tree": "Feral Combat",
+    "talent": "Predatory Strikes",
+    "rank": 3
+   },
+   {
+    "level": 34,
+    "tree": "Feral Combat",
+    "talent": "Blood Frenzy",
+    "rank": 1
+   },
+   {
+    "level": 35,
+    "tree": "Feral Combat",
+    "talent": "Blood Frenzy",
+    "rank": 2
+   },
+   {
+    "level": 36,
+    "tree": "Feral Combat",
+    "talent": "Natural Instinct",
+    "rank": 1
+   },
+   {
+    "level": 37,
+    "tree": "Feral Combat",
+    "talent": "Natural Instinct",
+    "rank": 2
+   },
+   {
+    "level": 38,
+    "tree": "Feral Combat",
+    "talent": "Rend and Tear",
+    "rank": 1
+   },
+   {
+    "level": 39,
+    "tree": "Feral Combat",
+    "talent": "Rend and Tear",
+    "rank": 2
+   },
+   {
+    "level": 40,
+    "tree": "Feral Combat",
+    "talent": "Rend and Tear",
+    "rank": 3
+   },
+   {
+    "level": 41,
+    "tree": "Feral Combat",
+    "talent": "Rend and Tear",
+    "rank": 4
+   },
+   {
+    "level": 42,
+    "tree": "Feral Combat",
+    "talent": "Rend and Tear",
+    "rank": 5
+   },
+   {
+    "level": 43,
+    "tree": "Restoration",
+    "talent": "Heart of the Wild",
+    "rank": 1
+   },
+   {
+    "level": 44,
+    "tree": "Restoration",
+    "talent": "Heart of the Wild",
+    "rank": 2
+   },
+   {
+    "level": 45,
+    "tree": "Restoration",
+    "talent": "Heart of the Wild",
+    "rank": 3
+   },
+   {
+    "level": 46,
+    "tree": "Restoration",
+    "talent": "Heart of the Wild",
+    "rank": 4
+   },
+   {
+    "level": 47,
+    "tree": "Restoration",
+    "talent": "Heart of the Wild",
+    "rank": 5
+   },
+   {
+    "level": 48,
+    "tree": "Restoration",
+    "talent": "Naturalist",
+    "rank": 1
+   },
+   {
+    "level": 49,
+    "tree": "Restoration",
+    "talent": "Naturalist",
+    "rank": 2
+   },
+   {
+    "level": 50,
+    "tree": "Restoration",
+    "talent": "Naturalist",
+    "rank": 3
+   },
+   {
+    "level": 51,
+    "tree": "Restoration",
+    "talent": "Naturalist",
+    "rank": 4
+   },
+   {
+    "level": 52,
+    "tree": "Restoration",
+    "talent": "Naturalist",
+    "rank": 5
+   },
+   {
+    "level": 53,
+    "tree": "Feral Combat",
+    "talent": "Thick Hide",
+    "rank": 1
+   },
+   {
+    "level": 54,
+    "tree": "Feral Combat",
+    "talent": "Thick Hide",
+    "rank": 2
+   },
+   {
+    "level": 55,
+    "tree": "Feral Combat",
+    "talent": "Thick Hide",
+    "rank": 3
+   },
+   {
+    "level": 56,
+    "tree": "Feral Combat",
+    "talent": "Lacerate",
+    "rank": 1
+   },
+   {
+    "level": 57,
+    "tree": "Feral Combat",
+    "talent": "Primal Bite",
+    "rank": 1
+   },
+   {
+    "level": 58,
+    "tree": "Restoration",
+    "talent": "Natural Shapeshifter",
+    "rank": 1
+   },
+   {
+    "level": 59,
+    "tree": "Restoration",
+    "talent": "Natural Shapeshifter",
+    "rank": 2
+   },
+   {
+    "level": 60,
+    "tree": "Restoration",
+    "talent": "Natural Shapeshifter",
+    "rank": 3
+   }
+  ],
+  "respec_points": [
+   {
+    "level": 40,
+    "to": "Dual Specialization (10 gold at a class trainer): keep Feral, set the second spec to Restoration for dungeon healing (or a bear spec for tanking)",
+    "why": "Dual spec unlocks at 40 and swaps anywhere out of combat. Warcraft Tavern suggests a separate dungeon off-spec. Each spec's respec fee decays to 1 gold over time."
+   },
+   {
+    "level": 60,
+    "to": "Raid spec: Restoration 11/0/40 (healer), or Feral bear 7/39/5 if the raid needs a tank",
+    "why": "Healing is the most dependable Druid raid slot. Feral lost Berserk on Oct 30. See the raid build and the other builds at 60."
+   }
+  ],
+  "src": [
+   "https://conquestcapped.com/guides/wow-forever/wow-forever-druid-leveling/",
+   "https://www.warcrafttavern.com/forever/guides/druid-leveling/",
+   "https://www.method.gg/wow-forever/wow-forever-druid-leveling-guide-and-talents",
+   "https://games.gg/world-of-warcraft/guides/wow-forever-druid-leveling-guide/",
+   "https://talentsforever.com/druid/leveling",
+   "https://talentsforever.com/druid/builds",
+   "https://warcraft.wiki.gg/wiki/Patch_1.60.1",
+   "wago.tools DB2 1.60.1.70707 + client DBCache.bin 2026-11-01"
+  ],
+  "conf": "derived"
+ },
+ "key_abilities": [
+  {
+   "level": 1,
+   "name": "Wrath",
+   "spellId": 5176,
+   "why": "Pull and solo nuke for 1-9 (base damage was raised ~50% on Sep 24). Bind it."
+  },
+  {
+   "level": 1,
+   "name": "Mark of the Wild",
+   "spellId": 1126,
+   "why": "Keep it up at all times. Improved Mark of the Wild is now baseline."
+  },
+  {
+   "level": 1,
+   "name": "Healing Touch",
+   "spellId": 5185,
+   "why": "Big heal between pulls; pairs with Nature's Swiftness later. Train a few ranks."
+  },
+  {
+   "level": 4,
+   "name": "Rejuvenation",
+   "spellId": 774,
+   "why": "Cheap pre-HoT before hard pulls. Can crit; Genesis and Bloom boost it."
+  },
+  {
+   "level": 4,
+   "name": "Moonfire",
+   "spellId": 8921,
+   "why": "DoT pull for 4-19. Feral can stop ranking it once Cat is full-time."
+  },
+  {
+   "level": 6,
+   "name": "Thorns",
+   "spellId": 467,
+   "why": "Keep it up while questing. It scales with spell power."
+  },
+  {
+   "level": 8,
+   "name": "Entangling Roots",
+   "spellId": 339,
+   "why": "Roots runners and casters, and is castable indoors in Forever."
+  },
+  {
+   "level": 10,
+   "name": "Bear Form",
+   "spellId": 5487,
+   "why": "From the class quest 'Body and Heart' (Maul and Growl come with it). Do it at 10; it's the first big spike."
+  },
+  {
+   "level": 10,
+   "name": "Nature's Grasp",
+   "spellId": 16689,
+   "why": "Now baseline at 10, castable in form and indoors. Pre-cast it before risky pulls and on PvP realms."
+  },
+  {
+   "level": 10,
+   "name": "Teleport: Moonglade",
+   "spellId": 18960,
+   "why": "Free class teleport from the Moonglade quest."
+  },
+  {
+   "level": 12,
+   "name": "Enrage",
+   "spellId": 5229,
+   "why": "Instant 10 Rage (Improved Enrage is baseline). Open every bear pull with it."
+  },
+  {
+   "level": 12,
+   "name": "Regrowth",
+   "spellId": 8936,
+   "why": "Main shift-out heal (cancel form, cast, shift back)."
+  },
+  {
+   "level": 12,
+   "name": "Revive",
+   "spellId": 437138,
+   "why": "New out-of-combat resurrection. Ranks at 24, 36, 48 and 60."
+  },
+  {
+   "level": 14,
+   "name": "Bash",
+   "spellId": 5211,
+   "why": "Bear stun and interrupt. Brutal Impact makes it longer and cuts its cooldown."
+  },
+  {
+   "level": 16,
+   "name": "Aquatic Form",
+   "spellId": 1066,
+   "why": "Class quest. Do it so Cat Form sits at stance 3 for the macros."
+  },
+  {
+   "level": 16,
+   "name": "Swipe",
+   "spellId": 779,
+   "why": "Bear AoE (3 targets, scales with attack power). Bind it."
+  },
+  {
+   "level": 18,
+   "name": "Faerie Fire",
+   "spellId": 770,
+   "why": "Free in Bear/Cat (6 sec cooldown) and makes threat in bear: pull and debuff with it."
+  },
+  {
+   "level": 20,
+   "name": "Cat Form",
+   "spellId": 768,
+   "why": "From the class quest ('To Darnassus') together with Claw, Prowl and Rip; Shred is trained at 20 (was 22)."
+  },
+  {
+   "level": 20,
+   "name": "Omen of Clarity",
+   "spellId": 16864,
+   "why": "Now baseline at 20 instead of a talent. Train it immediately."
+  },
+  {
+   "level": 20,
+   "name": "Rebirth",
+   "spellId": 20484,
+   "why": "Combat res. A group tool; higher ranks can wait while solo leveling."
+  },
+  {
+   "level": 24,
+   "name": "Ferocious Bite",
+   "spellId": 1328618,
+   "why": "New rank 1 at 24 (it used to start at 32). Main finisher on short fights."
+  },
+  {
+   "level": 24,
+   "name": "Rake",
+   "spellId": 1822,
+   "why": "Bleed on anything that will live; turns on Rend and Tear's bonus vs bleeding targets."
+  },
+  {
+   "level": 26,
+   "name": "Dash",
+   "spellId": 1850,
+   "why": "Cat escape and run speed. Bind it."
+  },
+  {
+   "level": 30,
+   "name": "Travel Form",
+   "spellId": 783,
+   "why": "Instant cast, 10 levels before a mount. Gathering and ganker escapes."
+  },
+  {
+   "level": 32,
+   "name": "Ravage",
+   "spellId": 6785,
+   "why": "Stealth opener from behind."
+  },
+  {
+   "level": 36,
+   "name": "Pounce",
+   "spellId": 9005,
+   "why": "Stealth stun opener. Brutal Impact lengthens the stun."
+  },
+  {
+   "level": 36,
+   "name": "Frenzied Regeneration",
+   "spellId": 22842,
+   "why": "Bear self-heal: up to 100% of max health over its duration with enough Rage."
+  },
+  {
+   "level": 40,
+   "name": "Dire Bear Form",
+   "spellId": 9634,
+   "why": "Tank form upgrade."
+  },
+  {
+   "level": 40,
+   "name": "Innervate",
+   "spellId": 29166,
+   "why": "Mana for you or a healer. Use it often (Warcraft Tavern)."
+  },
+  {
+   "level": 44,
+   "name": "Barkskin",
+   "spellId": 22812,
+   "why": "Usable in form now. Pop it when jumped."
+  },
+  {
+   "level": 50,
+   "name": "Gift of the Wild",
+   "spellId": 21849,
+   "why": "Group and raid version of Mark of the Wild."
+  }
+ ],
+ "skip_training": [
+  "Soothe Animal (22, 38, 54): 'not often useful' because you have stealth [Warcraft Tavern]",
+  "Tranquility (30+) and higher Rebirth ranks: group tools, so delay them while solo leveling as Feral [Warcraft Tavern]",
+  "Caster-only ranks you won't press as a cat: Starfire, Hurricane (40) and late Wrath/Moonfire ranks. Buy them later if you go Balance [derived]",
+  "Hibernate ranks (18, 38, 58): situational crowd control, low priority solo [derived]",
+  "Talent, not training: skip Shifting Power while leveling. It costs 55% of base mana for 40 Energy and is now a 31-point capstone behind Predatory Discipline [conquestcapped; game]"
+ ],
+ "rotation": {
+  "leveling": [
+   "Levels 1-9: Wrath and Moonfire, finish in melee, Rejuvenation between fights",
+   "Levels 10-19 (Bear): Enrage, Demoralizing Roar (skip it vs casters), Maul; Swipe on 2-3 mobs; Faerie Fire to pull from 18",
+   "From 20 (Cat): keep Mark of the Wild and Thorns up, Prowl in",
+   "Open with Pounce (36+) or Ravage (32+) from behind, otherwise Shred from behind or Claw",
+   "Rake if the target will live; Claw to 4-5 combo points",
+   "Finish with Rip on long fights, Ferocious Bite (from 24) on short ones; don't bleed a mob that is about to die",
+   "Between pulls, cancel form to heal (Regrowth, Rejuvenation). With Furor 5/5 your Cat Energy is kept when you shift back"
+  ],
+  "aoe": [
+   "Bear: Enrage, Demoralizing Roar, then Swipe (hits 3 targets and scales with attack power; Feral Instinct 3/3 adds 30%)",
+   "Lacerate (talent, from 25) stacks on the main target for threat; Primal Bite (31-point capstone, from 40) is the big threat hit",
+   "For packs of green mobs, Bear with Swipe beats Cat [conquestcapped]",
+   "Balance alternative: Overgrowth 2/2 lets Entangling Roots hold up to 3 targets; Hurricane has no cooldown in Forever"
+  ],
+  "raid": [
+   "Restoration: Rejuvenation on tanks, Regrowth for spikes (both can crit)",
+   "Swiftmend: an instant heal that consumes your own Rejuvenation or Regrowth (Oct 30 change)",
+   "Wild Growth (3 sec cast, 6 sec cooldown) on the party taking damage; it heals the target's whole party, pets included",
+   "Healing Touch for big heals; Nature's Swiftness then Healing Touch for emergencies",
+   "Cooldowns: Innervate on yourself or a high-Spirit healer, Tranquility for raid-wide damage (Improved Tranquility cuts its cooldown 60%), Rebirth for a dead healer or tank",
+   "Utility: Abolish Poison and Remove Curse"
+  ]
+ },
+ "pet_or_form_notes": [
+  "Forms come from quests: Bear Form at 10 ('Body and Heart'), Aquatic Form at 16, Cat Form at 20 ('To Darnassus'); Travel Form is trained at 30 and is instant; Dire Bear Form at 40; Moonkin Form is the Balance 31-point talent [warcraft.wiki.gg; Warcraft Tavern]",
+  "Form auto-attacks use your equipped weapon's DPS (Cat 1.0 sec swing, Bear 2.5 sec), so weapon upgrades matter. Druids can use Polearms [Blizzard deep dive; games.gg]",
+  "Most potions and consumables work without leaving form; weapon enchants, weightstones and procs work in form; you can open most doors and objects in form [Blizzard deep dive]",
+  "Shadowmeld, War Stomp and Walk on Air are usable in form [Blizzard deep dive]",
+  "All forms are immune to Disarm (Oct 1). Bear crits generate 100% more Rage and Bear threat is +50% (Oct 8). Faerie Fire now generates threat in bear (Oct 16) [Blizzard dev notes]",
+  "Furor 5/5 keeps the Energy you had in Cat Form even after Bear Form; Bear Form still blocks Energy regen [Blizzard dev notes Oct 16; talent text]",
+  "Powershifting is replaced by Shifting Power (instant 40 Energy for mana, 8 sec cooldown since Oct 30) [Blizzard dev notes; game]",
+  "Idol of Shifting Tides, from the Aquatic Form quest, reduces shapeshifting mana costs [Warcraft Tavern]",
+  "Skyborne Druids have their own form models [Blizzard Skyborne article]"
+ ],
+ "stat_priority": {
+  "leveling": "Feral: weapon DPS upgrades first (form damage uses your weapon), then Strength and Agility, then Stamina, with a little Intellect and Spirit for heals between pulls. Guides disagree on the order: games.gg says Strength > Agility = Stamina > Intellect > Spirit; conquestcapped says Agility > Strength = Stamina; Warcraft Tavern says Strength/Agility/Attack Power > Stamina/Intellect/Spirit.",
+  "raid": "Restoration: +Healing, Spirit and Intellect, then crit and haste. The order isn't settled: Warcraft Tavern lists Healing Power, Spirit, Haste, Crit, Intellect and is waiting for 60; LFCarry says Spirit, mp5, +heal, then crit; wow.gg says Spell Power, Intellect, Spirit, Crit, Haste.",
+  "src": [
+   "https://games.gg/world-of-warcraft/guides/wow-forever-druid-leveling-guide/",
+   "https://conquestcapped.com/guides/wow-forever/wow-forever-druid-leveling/",
+   "https://www.warcrafttavern.com/forever/guides/druid-leveling/",
+   "https://www.warcrafttavern.com/forever/guides/restoration-druid/",
+   "https://lfcarry.com/guides/wow-forever-restoration-druid-pve",
+   "https://wow.gg/guides/wow-forever-restoration-druid-beta",
+   "https://news.blizzard.com/en-us/article/24301515/"
+  ]
+ },
+ "raid_build_60": {
+  "spec": "Restoration",
+  "role": "heal",
+  "points": "11/0/40",
+  "key_talents": [
+   "Wild Growth",
+   "Living Spirit",
+   "Nature's Swiftness",
+   "Naturalist",
+   "Improved Regrowth",
+   "Improved Rejuvenation",
+   "Improved Tranquility",
+   "Nature's Focus",
+   "Heart of the Wild",
+   "Genesis",
+   "Moonglow",
+   "Nature's Majesty",
+   "Nature's Splendor"
+  ],
+  "why": "The most-used Restoration split since the Oct 30 hotfix is 11/0/39, 50 points (#2 Druid build); 11/0/40 is its 51-point form (variants with Nature's Focus or Tranquil Spirit). The 11 Balance points buy Genesis (+10% HoTs), Nature's Majesty (+4% crit) and Nature's Splendor (longer Rejuvenation and Regrowth). Naturalist and Improved Rejuvenation are prerequisites for Nature's Swiftness and Improved Regrowth. This is usage data, not a tested raid build; nothing has been tested at 60.",
+  "src": [
+   "https://talentsforever.com/druid/builds",
+   "Forever talent data (talentsforever.com, CC BY 4.0) cross-checked vs client Trait tables",
+   "https://lfcarry.com/guides/wow-forever-restoration-druid-pve",
+   "https://www.warcrafttavern.com/forever/guides/restoration-druid/"
+  ],
+  "conf": "community"
+ },
+ "other_builds_60": [
+  {
+   "name": "Feral bear tank (dungeons/raids)",
+   "points": "7/39/5",
+   "key_talents": [
+    "Natural Reaction",
+    "Leader of the Pack",
+    "Primal Bite",
+    "Natural Instinct",
+    "Rend and Tear"
+   ],
+   "why": "Tank-tagged builds: 9/36/5 is the #1 Druid build since Oct 30 (50 points); 7/39/5 is a 51-point version. Natural Reaction gives dodge and Rage, Primal Bite and Lacerate give threat, and Heart of the Wild gives +20% Stamina in bear. Forum players note Berserk's removal hurts bear threat on pull. [talentsforever.com builds; Blizzard forum Oct 30-31]"
+  },
+  {
+   "name": "Feral cat DPS with Shifting Power",
+   "points": "9/32/10",
+   "key_talents": [
+    "Shifting Power",
+    "Predatory Discipline",
+    "Leader of the Pack",
+    "Natural Instinct",
+    "Rend and Tear",
+    "Furor",
+    "Savage Fury",
+    "Genesis",
+    "Nature's Majesty",
+    "Nature's Reach"
+   ],
+   "why": "#5 by usage (tagged Leveling and PvE). Shifting Power's cooldown is 8 sec since Oct 30, and it needs Predatory Discipline. Balance 9 = Genesis 5, Nature's Majesty 2, Nature's Reach 2. [talentsforever.com builds; game]"
+  },
+  {
+   "name": "Balance (Moonkin) DPS",
+   "points": "36/0/15",
+   "key_talents": [
+    "Moonkin Form",
+    "Nature's Grace",
+    "Eclipse",
+    "Moonfury",
+    "Improved Wrath",
+    "Moonglow",
+    "Improved Moonfire",
+    "Nature's Majesty",
+    "Nature's Reach",
+    "Nature's Splendor"
+   ],
+   "why": "#3 Druid build by usage since Oct 30. Moonkin Form gives a raid-wide crit aura (spell crit only per the Oct 16 dev notes) and doubles Omen of Clarity procs. Wrath is cheap but weaker, and Eclipse speeds up Starfire. [talentsforever.com builds; Blizzard deep dive and dev notes]"
+  },
+  {
+   "name": "PvP healer (Resto/Balance)",
+   "points": "16/11/24",
+   "key_talents": [],
+   "why": "Most-tagged PvP Druid split on talentsforever.com (5 PvP tags); its talent list isn't published. [talentsforever.com builds]"
+  },
+  {
+   "name": "PvP Feral/Resto",
+   "points": "11/24/16",
+   "key_talents": [],
+   "why": "Second PvP split by tags (4); its talent list isn't published. [talentsforever.com builds]"
+  }
+ ],
+ "professions": {
+  "leveling": "Skinning + Leatherworking (or Herbalism + Alchemy for gold), plus Cooking and First Aid",
+  "at_60": "Herbalism + Alchemy for raid consumables and gold; keep Leatherworking only if its endgame patterns matter to you",
+  "why": "conquestcapped and Method rank Skinning + Leatherworking first for a solo Druid: skin from Travel Form, Leatherworking gives soulbound leveling gear and the Camp Tent rested-XP buff. Herbalism is fast from instant Travel Form and stealth reaches contested nodes (Warcraft Tavern). Potions now work in forms, which makes Alchemy better for Druids. Cooking food gives an XP buff (Warcraft Tavern). LFCarry's top PvE pair is Alchemy + Herbalism.",
+  "src": [
+   "https://conquestcapped.com/guides/wow-forever/wow-forever-druid-leveling/",
+   "https://www.method.gg/wow-forever/wow-forever-druid-leveling-guide-and-talents",
+   "https://www.warcrafttavern.com/forever/guides/druid-leveling/",
+   "https://www.warcrafttavern.com/forever/guides/druid/",
+   "https://lfcarry.com/guides/wow-forever-restoration-druid-pve",
+   "https://news.blizzard.com/en-us/article/24301515/"
+  ]
+ },
+ "consumables_60": [
+  "Mana potions: usable in Bear, Cat and Dire Bear Form without shifting out (fixed Oct 8) [Blizzard dev notes; deep dive]",
+  "Rage potions and Thistle Tea: now usable by Druids [Blizzard deep dive]",
+  "Weightstones or sharpening stones and weapon enchants such as Crusader: they work in form because form damage uses your weapon [Blizzard deep dive; Warcraft Tavern]",
+  "Engineering bombs: most still can't be used in form; the SAF-T and EZ-Thro recipes are the exceptions [Blizzard deep dive]",
+  "Well Fed food from Cooking [Warcraft Tavern]",
+  "Healers: Alchemy flasks and a weapon enchant for raid nights (no item names published yet) [LFCarry]"
+ ],
+ "pre_raid_targets": [],
+ "macros": [
+  {
+   "name": "Cat / Prowl",
+   "body": "#showtooltip\n/cast [nostance:3] Cat Form; Prowl",
+   "why": "One key to shift to Cat and then Prowl. Stance 3 assumes you have Bear (1) and Aquatic (2); without Aquatic Form, Cat is stance 2."
+  },
+  {
+   "name": "Shift-out Regrowth",
+   "body": "#showtooltip Regrowth\n/cancelform [form]\n/cast [@player] Regrowth",
+   "why": "Drops your form and heals yourself in one press. Standard Classic macro, one action per press."
+  },
+  {
+   "name": "Mouseover Rebirth",
+   "body": "#showtooltip\n/cast [@mouseover,help,dead][] Rebirth",
+   "why": "Battle res the dead player under your mouse without retargeting."
+  },
+  {
+   "name": "Mouseover Innervate",
+   "body": "#showtooltip\n/cast [@mouseover,help,nodead][@target,help][@player] Innervate",
+   "why": "Innervate a healer by mouseover, else your target, else yourself."
+  },
+  {
+   "name": "Nature's Swiftness heal",
+   "body": "#showtooltip Healing Touch\n/cast Nature's Swiftness\n/cast Healing Touch",
+   "why": "Emergency instant max-rank Healing Touch (Resto talent). If Nature's Swiftness is on cooldown, the macro just casts a normal Healing Touch."
+  }
+ ],
+ "pvp_realm_survival": [
+  "Travel Form is instant and available from 30, before a mount: break line of sight and outrun gankers [Warcraft Tavern]",
+  "Shapeshift out of roots and slows instead of waiting them out [Warcraft Tavern]",
+  "Feral Charge (11-point talent): the Cat version leaps behind a target (8-25 yd, 30 sec cooldown); the Bear version immobilizes and interrupts casts for 4 sec [game; talent text]",
+  "Barkskin (44) is usable in form, and Nature's Grasp (baseline at 10) works in form and indoors. Pre-cast it before risky pulls [Blizzard deep dive]",
+  "Night Elf: Shadowmeld works in form; Elune's Light (+10% crit, 15 sec) wins burst trades [game; Blizzard deep dive]",
+  "Skyborne: Walk on Air (90 sec cooldown) glides you off cliffs and out of reach, even in form [game; Blizzard deep dive]",
+  "Prowl through contested zones; keep Dash (26) for the run; pre-HoT with Rejuvenation before you engage",
+  "Few lockdown tools (no snares or silences): Bash and the Bear Feral Charge are your interrupts, so don't chase casters [Blizzard deep dive]"
+ ],
+ "forever_changes": [
+  {
+   "change": "Oct 30 talent reshuffle. Berserk removed from Feral, and no trainer teaches it. Primal Bite moved from the row-4 16-point talent to the row-7 capstone and needs Leader of the Pack. Lacerate is the new row-4 talent (needs Savage Fury). Shifting Power moved to row 7 (needs the new Predatory Discipline). Improved Shifting Power removed. Heart of the Wild moved to Restoration and Furor to Feral. Gift of the Earthmother replaced by Bloom. Reflection and Subtlety swapped rows.",
+   "date": "2026-10-30",
+   "src": "https://talentsforever.com/druid/changes ; wago.tools DB2 1.60.1.70707 + client DBCache.bin 2026-11-01 (Trait pushes 113283/113336) ; https://wowforever.be/news/druids-and-paladins-get-reshuffled-talent-trees/ ; https://us.forums.blizzard.com/en/wow/t/feral-druid-completely-gutted-pve-and-pvp/2396878",
+   "conf": "game"
+  },
+  {
+   "change": "Primal Bite damage 26/38/59 to 42/62/77; its ranks are now learned at 40/50/60 (rank 1 was 25; the old 4th rank row was deleted)",
+   "date": "2026-10-30",
+   "src": "wago.tools DB2 1.60.1.70707 + client DBCache.bin 2026-11-01 ; https://wowforever.be/news/druids-and-paladins-get-reshuffled-talent-trees/",
+   "conf": "game"
+  },
+  {
+   "change": "Shifting Power cooldown 16 to 8 sec. It converts 55% of base mana into 40 Energy and can't be used at full Energy",
+   "date": "2026-10-30",
+   "src": "wago.tools DB2 1.60.1.70707 + client DBCache.bin 2026-11-01 ; https://us.forums.blizzard.com/en/wow/t/wow-forever-beta-development-notes-%E2%80%93-updated-october-26/2360696 (Oct 1/8 notes)",
+   "conf": "game"
+  },
+  {
+   "change": "Lacerate now starts as a talent (rank 1 at 25: 20 damage over 15 sec plus 10% weapon damage per stack, stacks 5 times, high threat). Trained ranks at 34, 42, 50 and 58 (it was baseline at 42)",
+   "date": "2026-10-30",
+   "src": "wago.tools DB2 1.60.1.70707 + client DBCache.bin 2026-11-01 ; Forever talent data (talentsforever.com, CC BY 4.0) cross-checked vs client Trait tables ; https://news.blizzard.com/en-us/article/24301515/",
+   "conf": "game"
+  },
+  {
+   "change": "Ferocious Bite rank 1 is now trained at 24 (new rank); the old first rank moved to rank 2 at 32",
+   "date": "2026-11-01 (client data; talentsforever already lists Bite at 24 in beta build 70630)",
+   "src": "wago.tools DB2 1.60.1.70707 + client DBCache.bin 2026-11-01 ; https://talentsforever.com/druid/leveling",
+   "conf": "game"
+  },
+  {
+   "change": "Genesis now 2% per rank (10% periodic damage and healing at 5/5). Naturalist now +2% all damage per rank (10%) and also shortens Wild Growth's cast",
+   "date": "2026-10-30",
+   "src": "https://talentsforever.com/druid/changes ; https://wowforever.be/news/druids-and-paladins-get-reshuffled-talent-trees/ ; Forever talent data (talentsforever.com, CC BY 4.0) cross-checked vs client Trait tables",
+   "conf": "community"
+  },
+  {
+   "change": "Wild Growth: now a 3 sec cast (was instant), 6 sec cooldown; heals the target's whole party (pets included) over 7 sec",
+   "date": "2026-10-30",
+   "src": "https://talentsforever.com/druid/changes ; https://wowforever.be/news/druids-and-paladins-get-reshuffled-talent-trees/ ; https://news.blizzard.com/en-us/article/24301515/",
+   "conf": "community"
+  },
+  {
+   "change": "Swiftmend must use your own Rejuvenation or Regrowth and consumes it again (the deep dive had said it would not)",
+   "date": "2026-10-30",
+   "src": "https://talentsforever.com/druid/changes ; https://news.blizzard.com/en-us/article/24301515/",
+   "conf": "community"
+  },
+  {
+   "change": "Leader of the Pack now buffs ALL critical strikes raid-wide (Oct 30); on Oct 16 it had been cut to melee/ranged crit, raid-wide. Moonkin aura: spell crit only, raid-wide (Oct 16)",
+   "date": "2026-10-30",
+   "src": "https://talentsforever.com/druid/changes ; https://us.forums.blizzard.com/en/wow/t/wow-forever-beta-development-notes-%E2%80%93-updated-october-26/2360696 ; https://wow.gg/guides/wow-forever-beta-tuning-15-10-26",
+   "conf": "community"
+  },
+  {
+   "change": "Baseline now: Omen of Clarity (20), Nature's Grasp (10, castable in form and indoors), Revive (out-of-combat res, 12), Improved Mark of the Wild and Improved Enrage; Insect Swarm moved to the Balance tree",
+   "date": "beta (deep dive, undated)",
+   "src": "https://news.blizzard.com/en-us/article/24301515/ ; https://warcraft.wiki.gg/wiki/Druid_abilities_(Forever) ; wago.tools DB2 1.60.1.70707 + client DBCache.bin 2026-11-01",
+   "conf": "game"
+  },
+  {
+   "change": "Forms: potions and consumables usable in form, rage potions and Thistle Tea allowed, weapon enchants/procs work, auto-attack uses weapon DPS, doors usable in form, Barkskin usable in form",
+   "date": "beta (deep dive, undated)",
+   "src": "https://news.blizzard.com/en-us/article/24301515/",
+   "conf": "blizzard"
+  },
+  {
+   "change": "Bear crits +100% Rage and Bear threat +50% (Oct 8); all forms immune to Disarm and Tiger's Fury removed (Oct 1); Mangle renamed Primal Bite (Sep 24)",
+   "date": "2026-10-08",
+   "src": "https://us.forums.blizzard.com/en/wow/t/wow-forever-beta-development-notes-%E2%80%93-updated-october-26/2360696",
+   "conf": "blizzard"
+  },
+  {
+   "change": "Shred rank 1 at 20 (was 22); Furor keeps Cat Energy through Bear Form; Faerie Fire makes threat in bear",
+   "date": "2026-10-16",
+   "src": "https://us.forums.blizzard.com/en/wow/t/wow-forever-beta-development-notes-%E2%80%93-updated-october-26/2360696 ; https://wow.gg/guides/wow-forever-beta-tuning-15-10-26",
+   "conf": "blizzard"
+  },
+  {
+   "change": "Skyborne racials cut: Wind Blessed haste 3% to 2%; Read Leyline 100% to 50% regen (100% while Attuned at a Ley Line), can't be used during Innervate",
+   "date": "2026-10-26",
+   "src": "https://us.forums.blizzard.com/en/wow/t/wow-forever-beta-development-notes-%E2%80%93-updated-october-26/2360696 ; https://www.warcrafttavern.com/forever/news/changes-to-racial-abilities-in-wow-forever-ahead-of-name-reservations/",
+   "conf": "blizzard"
+  },
+  {
+   "change": "Dual Specialization unlocks at 40 for 10 gold at class trainers",
+   "date": "2026-11-01 (wiki)",
+   "src": "https://warcraft.wiki.gg/wiki/Patch_1.60.1",
+   "conf": "community"
+  }
+ ],
+ "mistakes_to_avoid": [
+  "Don't follow pre-Oct 30 guides that put Primal Bite at 25 or Berserk at 40 (Method, Warcraft Tavern, warcraft.wiki.gg). Berserk is gone, and Primal Bite now needs 30 Feral points plus Leader of the Pack (level 40 at the earliest)",
+  "Don't spend points on Shifting Power while leveling: 55% of base mana for 40 Energy, and it now sits behind Predatory Discipline at row 7 [conquestcapped; game]",
+  "Don't level as Restoration solo; Warcraft Tavern calls it slow",
+  "Don't skip the form quests (Bear at 10, Aquatic at 16, Cat at 20); they're the biggest power spikes [Method]",
+  "Don't keep an old weapon: form damage uses your weapon's DPS [Blizzard deep dive; games.gg]",
+  "Don't use Demoralizing Roar on casters [games.gg]",
+  "Don't shift to Bear with Energy unspent unless you have Furor 5/5 [conquestcapped]",
+  "Don't hunt for Omen of Clarity or Nature's Grasp in the talent tree; both are trainer spells now (20 and 10) [game; deep dive]",
+  "Don't let Mark of the Wild or Thorns drop, and use Innervate and Barkskin freely [Warcraft Tavern; Method]"
+ ],
+ "role_in_account": "Rebirth (combat res) and Revive (out-of-combat res from 12), Innervate, Mark and Gift of the Wild, Remove Curse and Abolish Poison, and raid-wide crit (Leader of the Pack, or Moonkin Form for spell crit). It can tank, heal or DPS from one character with Dual Specialization at 40. It is the account's best gatherer: Herbalism or Skinning from instant Travel Form, Prowl to reach contested nodes. Teleport: Moonglade is a free hearth-style trip.",
+ "open_questions": [
+  "Validation: talent names, rows, columns, max ranks and requirements were checked against the Forever talent data (talentsforever.com, beta client 70630 + Oct 28/30 hotfixes). They were cross-checked against a live client's client Trait tables (wago build 1.60.1.70707 + DBCache pushes 113283/113336 (the Oct 30 server hotfix; wago logged them 2026-10-31 10:59)). The Druid trees match exactly.",
+  "Berserk: removed from the tree on Oct 30 and no trainer teaches it; kami-labs speculates it returns at level 60. Unconfirmed",
+  "Most guides predate the Oct 30 rework (Method updated Oct 30, Warcraft Tavern, games.gg Sep 17, warcraft.wiki.gg Oct 19). conquestcapped is the only curated order that fits the current tree, and its 31-60 section is marked provisional",
+  "Moonkin aura: the Oct 16 dev notes say spell crit only, raid-wide; the current tooltip just says 'Critical Strike chance'. Leader of the Pack became all-crit on Oct 30. Are the two still exclusive, as the deep dive said?",
+  "Nature's Reach '+4% hit': does it apply to melee? The popular Feral 9/36/5 build takes it",
+  "Ferocity at 5/5: talentsforever shows 5 Rage/Energy but also a change note lowering it to 1. Final value unverified",
+  "Wild Growth healing: client rank-1 text 280 over 7 sec vs talentsforever 336. Which is live?",
+  "Heart of the Wild per-rank values: talentsforever lists 2% Intellect / cat Strength per rank (down from 4%), undated",
+  "Pre-raid gear: no source lists Forever Druid pre-raid items with item IDs, and Blizzard hasn't published raid loot tables (LFCarry, Oct 25). the pre-raid gear list is left empty",
+  "Level-60 performance: the beta was capped at 30, so raid grades, stat weights and builds are provisional",
+  "Shifting Power after the 8 sec cooldown change: conquestcapped's 'skip while leveling' predates it. Untested",
+  "Macros: confirm the exact spellbook names (Feral Charge vs Feral Charge (Cat)) and Cat Form's stance index in game",
+  "Skyborne: is Read Leyline usable in form? The client text says Attuned lasts 15 min; the dev notes say 1 hour",
+  "Unreachable or thin sources: Icy Veins, Mobalytics and Zockify returned HTTP 403 (skipped per policy); reddit is not reachable from this agent; timesaver.gg has no Druid guide (only a Zephras Isle page); LFCarry's Druid guide is a Sep 23 sales page",
+  "Talented cap: we read TraitCurrency 3820 SourcedMax=51 as a hard cap (the same field caps Legacy points at 16), so Talented moves points earlier instead of adding any. Method, conquestcapped and WT call them 'extra' points, which was true at the beta's level-30 cap. Verify at launch: count talent points at 55-60 on a character with Talented."
+ ]
+}

@@ -1,0 +1,1140 @@
+{
+ "class": "Paladin",
+ "checked": "2026-11-01",
+ "summary": "Forever turns the Paladin into an active hybrid. Holy Strike (6) is a new 10 sec melee strike, Judgement is off the global cooldown and no longer eats your Seal, and Consecration and Blessing of Kings are baseline at 20. Seal of Fury (10) is a real tank seal whose Judgement taunts. The trees were rebuilt again in the Oct 28/30 hotfixes, with new capstones Unsealed Wrath (Ret), Light's Vigil (Holy) and Shieldsworn (Prot). Pick it for a durable, self-healing leveler that can tank, heal or DPS at 60. At 60, 44% of planned builds lead in Protection.",
+ "ratings": {
+  "leveling": "B",
+  "solo_safety_pvp_realm": "A",
+  "raid_dps_or_role": "A",
+  "gold_farming": "B",
+  "group_demand": "A",
+  "notes": "Derived judgments, not a published tier list. Leveling B: steady and safe but mana-limited (Warcraft Tavern: carry water and mana potions, chain-pulling drains mana). Safety A: Divine Protection (6), Blessing of Protection, Lay on Hands, Hammer of Justice and Divine Shield (34) plus self-heals. Raid A: tank (Seal of Fury taunt), healer or DPS, blessings, raid Salvation. Gold B: Warcraft Tavern's Protection build targets avoidance and sustain for pulling large groups. Group demand A: blessings and a flexible role.",
+  "src": [
+   "https://www.warcrafttavern.com/forever/guides/paladin-leveling/",
+   "https://www.method.gg/wow-forever/wow-forever-paladin-leveling-guide-and-talents",
+   "https://talentsforever.com/paladin/builds",
+   "https://us.forums.blizzard.com/en/wow/t/2360696/6"
+  ]
+ },
+ "alliance_races": [
+  {
+   "race": "Human",
+   "verdict": "best",
+   "why": "The Human Spirit (+10% Spirit, doubled on Oct 26) helps a mana-hungry class between pulls. Will to Survive (removes all stuns) is gold on a PvP realm, and Ruthless adds +1% crit.",
+   "racials": [
+    "Ruthless: +1% critical strike chance with all spells and attacks",
+    "The Human Spirit: Spirit +10%",
+    "Perception: 3 min cd, greatly raises stealth detection for 20 sec",
+    "Will to Survive: 3 min cd, removes all Stun effects"
+   ],
+   "start_zone": "Northshire Valley (Elwynn Forest)",
+   "src": [
+    "https://talentsforever.com/export/paladin.json",
+    "https://us.forums.blizzard.com/en/wow/t/2360696/7",
+    "Leveling route research"
+   ],
+   "conf": "game"
+  },
+  {
+   "race": "Dwarf",
+   "verdict": "good",
+   "why": "Stoneform (-10% physical damage for 8 sec and a bleed/poison/disease cleanse) is a tank cooldown and an anti-Rogue tool. Artisan's Precision gives +1% hit with spells and attacks. The Oct 26 pass removed Earth Fury, so ignore guides that still list it.",
+   "racials": [
+    "Stoneform: 3 min cd, removes and grants immunity to Bleed, Poison and Disease, -10% Physical damage taken for 8 sec",
+    "Artisan's Precision: +1% hit with spells and attacks",
+    "Big Game Hunter: +5% damage vs Beasts",
+    "Find Treasure: shows treasure on the minimap"
+   ],
+   "start_zone": "Coldridge Valley (Dun Morogh), hub Anvilmar",
+   "src": [
+    "https://talentsforever.com/export/paladin.json",
+    "https://us.forums.blizzard.com/en/wow/t/2360696/7",
+    "https://conquestcapped.com/guides/wow-forever/wow-forever-shaman-totem-quests/"
+   ],
+   "conf": "game"
+  }
+ ],
+ "leveling": {
+  "spec": "Retribution (two-hander) to 40, then Holy and Protection support points",
+  "why": "Warcraft Tavern says Retribution for the first 20-30 levels even if you plan to tank, and 40.5% of planned leveling orders on talentsforever lead in Ret. Benediction (-10% instant-cast mana) and Sanctified Judgement (Judgement returns 60% of the judged seal's mana) fix Paladin mana. Conviction gives +6% crit and Vengeance stacks up to 9% damage after crits. Seal of Command and Two-Handed Weapon Specialization (+6% physical damage) favor a slow two-hander. Sacred Arbiter makes Holy Strike refresh Judgements, and Champion of the Light turns Intellect into spell damage. Points 41-60 go to Divine Strength, Improved Seals, Holy Conduit, Divine Intellect and Precision. That ends at 12/8/31, the #1 Paladin build since the Oct 30 hotfixes, so no respec is needed for Ret at 60.",
+  "talent_order": [
+   {
+    "level": 10,
+    "tree": "Retribution",
+    "talent": "Benediction",
+    "rank": 1,
+    "row": 1,
+    "col": 3
+   },
+   {
+    "level": 11,
+    "tree": "Retribution",
+    "talent": "Benediction",
+    "rank": 2,
+    "row": 1,
+    "col": 3
+   },
+   {
+    "level": 12,
+    "tree": "Retribution",
+    "talent": "Benediction",
+    "rank": 3,
+    "row": 1,
+    "col": 3
+   },
+   {
+    "level": 13,
+    "tree": "Retribution",
+    "talent": "Benediction",
+    "rank": 4,
+    "row": 1,
+    "col": 3
+   },
+   {
+    "level": 14,
+    "tree": "Retribution",
+    "talent": "Benediction",
+    "rank": 5,
+    "row": 1,
+    "col": 3
+   },
+   {
+    "level": 15,
+    "tree": "Retribution",
+    "talent": "Conviction",
+    "rank": 1,
+    "row": 2,
+    "col": 2
+   },
+   {
+    "level": 16,
+    "tree": "Retribution",
+    "talent": "Conviction",
+    "rank": 2,
+    "row": 2,
+    "col": 2
+   },
+   {
+    "level": 17,
+    "tree": "Retribution",
+    "talent": "Conviction",
+    "rank": 3,
+    "row": 2,
+    "col": 2
+   },
+   {
+    "level": 18,
+    "tree": "Retribution",
+    "talent": "Improved Judgement",
+    "rank": 1,
+    "row": 2,
+    "col": 1
+   },
+   {
+    "level": 19,
+    "tree": "Retribution",
+    "talent": "Improved Judgement",
+    "rank": 2,
+    "row": 2,
+    "col": 1
+   },
+   {
+    "level": 20,
+    "tree": "Retribution",
+    "talent": "Seal of Command",
+    "rank": 1,
+    "row": 3,
+    "col": 3
+   },
+   {
+    "level": 21,
+    "tree": "Retribution",
+    "talent": "Sanctified Judgement",
+    "rank": 1,
+    "row": 2,
+    "col": 3
+   },
+   {
+    "level": 22,
+    "tree": "Retribution",
+    "talent": "Sanctified Judgement",
+    "rank": 2,
+    "row": 2,
+    "col": 3
+   },
+   {
+    "level": 23,
+    "tree": "Retribution",
+    "talent": "Sanctified Judgement",
+    "rank": 3,
+    "row": 2,
+    "col": 3
+   },
+   {
+    "level": 24,
+    "tree": "Retribution",
+    "talent": "Pursuit of Justice",
+    "rank": 1,
+    "row": 3,
+    "col": 4
+   },
+   {
+    "level": 25,
+    "tree": "Retribution",
+    "talent": "Pursuit of Justice",
+    "rank": 2,
+    "row": 3,
+    "col": 4
+   },
+   {
+    "level": 26,
+    "tree": "Retribution",
+    "talent": "Sacred Arbiter",
+    "rank": 1,
+    "row": 4,
+    "col": 2
+   },
+   {
+    "level": 27,
+    "tree": "Retribution",
+    "talent": "Two-Handed Weapon Specialization",
+    "rank": 1,
+    "row": 4,
+    "col": 4
+   },
+   {
+    "level": 28,
+    "tree": "Retribution",
+    "talent": "Two-Handed Weapon Specialization",
+    "rank": 2,
+    "row": 4,
+    "col": 4
+   },
+   {
+    "level": 29,
+    "tree": "Retribution",
+    "talent": "Two-Handed Weapon Specialization",
+    "rank": 3,
+    "row": 4,
+    "col": 4
+   },
+   {
+    "level": 30,
+    "tree": "Retribution",
+    "talent": "Vindication",
+    "rank": 1,
+    "row": 3,
+    "col": 1
+   },
+   {
+    "level": 31,
+    "tree": "Retribution",
+    "talent": "Vengeance",
+    "rank": 1,
+    "row": 5,
+    "col": 3
+   },
+   {
+    "level": 32,
+    "tree": "Retribution",
+    "talent": "Vengeance",
+    "rank": 2,
+    "row": 5,
+    "col": 3
+   },
+   {
+    "level": 33,
+    "tree": "Retribution",
+    "talent": "Vengeance",
+    "rank": 3,
+    "row": 5,
+    "col": 3
+   },
+   {
+    "level": 34,
+    "tree": "Retribution",
+    "talent": "Repentance",
+    "rank": 1,
+    "row": 5,
+    "col": 2
+   },
+   {
+    "level": 35,
+    "tree": "Retribution",
+    "talent": "Champion of the Light",
+    "rank": 1,
+    "row": 6,
+    "col": 3
+   },
+   {
+    "level": 36,
+    "tree": "Retribution",
+    "talent": "Champion of the Light",
+    "rank": 2,
+    "row": 6,
+    "col": 3
+   },
+   {
+    "level": 37,
+    "tree": "Retribution",
+    "talent": "Champion of the Light",
+    "rank": 3,
+    "row": 6,
+    "col": 3
+   },
+   {
+    "level": 38,
+    "tree": "Retribution",
+    "talent": "Champion of the Light",
+    "rank": 4,
+    "row": 6,
+    "col": 3
+   },
+   {
+    "level": 39,
+    "tree": "Retribution",
+    "talent": "Champion of the Light",
+    "rank": 5,
+    "row": 6,
+    "col": 3
+   },
+   {
+    "level": 40,
+    "tree": "Retribution",
+    "talent": "Unsealed Wrath",
+    "rank": 1,
+    "row": 7,
+    "col": 2
+   },
+   {
+    "level": 41,
+    "tree": "Holy",
+    "talent": "Divine Strength",
+    "rank": 1,
+    "row": 1,
+    "col": 3
+   },
+   {
+    "level": 42,
+    "tree": "Holy",
+    "talent": "Divine Strength",
+    "rank": 2,
+    "row": 1,
+    "col": 3
+   },
+   {
+    "level": 43,
+    "tree": "Holy",
+    "talent": "Divine Strength",
+    "rank": 3,
+    "row": 1,
+    "col": 3
+   },
+   {
+    "level": 44,
+    "tree": "Holy",
+    "talent": "Divine Strength",
+    "rank": 4,
+    "row": 1,
+    "col": 3
+   },
+   {
+    "level": 45,
+    "tree": "Holy",
+    "talent": "Divine Strength",
+    "rank": 5,
+    "row": 1,
+    "col": 3
+   },
+   {
+    "level": 46,
+    "tree": "Holy",
+    "talent": "Improved Seals",
+    "rank": 1,
+    "row": 2,
+    "col": 3
+   },
+   {
+    "level": 47,
+    "tree": "Holy",
+    "talent": "Improved Seals",
+    "rank": 2,
+    "row": 2,
+    "col": 3
+   },
+   {
+    "level": 48,
+    "tree": "Holy",
+    "talent": "Improved Seals",
+    "rank": 3,
+    "row": 2,
+    "col": 3
+   },
+   {
+    "level": 49,
+    "tree": "Holy",
+    "talent": "Improved Seals",
+    "rank": 4,
+    "row": 2,
+    "col": 3
+   },
+   {
+    "level": 50,
+    "tree": "Holy",
+    "talent": "Improved Seals",
+    "rank": 5,
+    "row": 2,
+    "col": 3
+   },
+   {
+    "level": 51,
+    "tree": "Holy",
+    "talent": "Holy Conduit",
+    "rank": 1,
+    "row": 3,
+    "col": 3
+   },
+   {
+    "level": 52,
+    "tree": "Holy",
+    "talent": "Holy Conduit",
+    "rank": 2,
+    "row": 3,
+    "col": 3
+   },
+   {
+    "level": 53,
+    "tree": "Protection",
+    "talent": "Divine Intellect",
+    "rank": 1,
+    "row": 1,
+    "col": 2
+   },
+   {
+    "level": 54,
+    "tree": "Protection",
+    "talent": "Divine Intellect",
+    "rank": 2,
+    "row": 1,
+    "col": 2
+   },
+   {
+    "level": 55,
+    "tree": "Protection",
+    "talent": "Divine Intellect",
+    "rank": 3,
+    "row": 1,
+    "col": 2
+   },
+   {
+    "level": 56,
+    "tree": "Protection",
+    "talent": "Divine Intellect",
+    "rank": 4,
+    "row": 1,
+    "col": 2
+   },
+   {
+    "level": 57,
+    "tree": "Protection",
+    "talent": "Divine Intellect",
+    "rank": 5,
+    "row": 1,
+    "col": 2
+   },
+   {
+    "level": 58,
+    "tree": "Protection",
+    "talent": "Precision",
+    "rank": 1,
+    "row": 2,
+    "col": 1
+   },
+   {
+    "level": 59,
+    "tree": "Protection",
+    "talent": "Precision",
+    "rank": 2,
+    "row": 2,
+    "col": 1
+   },
+   {
+    "level": 60,
+    "tree": "Protection",
+    "talent": "Precision",
+    "rank": 3,
+    "row": 2,
+    "col": 1
+   }
+  ],
+  "final_split": "12/8/31",
+  "talented_perk": "Legacy perk 'Talented' (5 ranks) moves the first talent point from level 10 down to 9/8/7/6/5; the cap stays 51 points. With rank 5, point #n arrives at level 4+n and all 51 points are in by 55.",
+  "respec_points": [
+   {
+    "level": 40,
+    "to": "Add a second spec: Protection to tank dungeons, or Holy to heal them",
+    "why": "Dual Talent Specialization unlocks at 40 for 10 gold at the class trainer (warcraft.wiki.gg)."
+   },
+   {
+    "level": 60,
+    "to": "Raid: keep Ret 12/8/31, or Holy 32/11/8 / Protection 0/35/16",
+    "why": "At 60, 44% of planned builds lead in Protection, 37% in Ret and 19% in Holy (talentsforever, since the Oct 30 hotfixes). Ask the guild which role it needs."
+   }
+  ],
+  "src": [
+   "https://www.warcrafttavern.com/forever/guides/paladin-leveling/",
+   "https://talentsforever.com/paladin/leveling",
+   "https://talentsforever.com/paladin/builds",
+   "Forever talent data (talentsforever.com export, beta client 1.60.1.70630 + server hotfixes Oct 28/30)",
+   "https://warcraft.wiki.gg/wiki/World_of_Warcraft:_Forever"
+  ],
+  "conf": "derived"
+ },
+ "key_abilities": [
+  {
+   "level": 1,
+   "name": "Seal of Righteousness",
+   "spellId": 20154,
+   "why": "Main damage seal early; scales with Spell Power. Warcraft Tavern: keep it below 20, with a one-hander, or with high Spell Power."
+  },
+  {
+   "level": 1,
+   "name": "Holy Light",
+   "spellId": 635,
+   "why": "Main heal while leveling."
+  },
+  {
+   "level": 1,
+   "name": "Devotion Aura",
+   "spellId": 465,
+   "why": "Armor aura; swap to Retribution Aura at 16."
+  },
+  {
+   "level": 4,
+   "name": "Judgement",
+   "spellId": 20271,
+   "why": "Off the global cooldown (client StartRecoveryTime 0) and it does not consume your Seal (client tooltip); 10 sec cooldown. Use it every time it's ready."
+  },
+  {
+   "level": 4,
+   "name": "Blessing of Might",
+   "spellId": 19740,
+   "why": "Ret's blessing while leveling (1 hour)."
+  },
+  {
+   "level": 6,
+   "name": "Holy Strike",
+   "spellId": 679,
+   "why": "New Forever attack (weapon + Holy damage), 10 sec cooldown; ranks scale 25% to 50% weapon damage. Keep it on cooldown."
+  },
+  {
+   "level": 6,
+   "name": "Divine Protection",
+   "spellId": 498,
+   "why": "Damage immunity for 6 sec (Method). Your first escape button."
+  },
+  {
+   "level": 6,
+   "name": "Seal of the Crusader",
+   "spellId": 21082,
+   "why": "Alternative seal; Warcraft Tavern doesn't use it for leveling."
+  },
+  {
+   "level": 8,
+   "name": "Hammer of Justice",
+   "spellId": 853,
+   "why": "Stun: interrupts, runners, world PvP."
+  },
+  {
+   "level": 8,
+   "name": "Purify",
+   "spellId": 1152,
+   "why": "Removes Disease and Poison."
+  },
+  {
+   "level": 10,
+   "name": "Seal of Fury",
+   "spellId": 1311649,
+   "why": "New tank seal: melee hits deal extra Holy damage, and with a shield each hit also gives an absorb shield worth 50% of that Holy damage (client tooltip). Judging it taunts (3 sec per talentsforever; Warcraft Tavern says 4). Use it when you tank."
+  },
+  {
+   "level": 10,
+   "name": "Righteous Fury",
+   "spellId": 25780,
+   "why": "Tank threat buff (90% extra Holy threat since Oct 15). The 70707 client and talentsforever teach it at 10; some guides say 16."
+  },
+  {
+   "level": 10,
+   "name": "Lay on Hands",
+   "spellId": 633,
+   "why": "Full heal that costs all your mana (Warcraft Tavern)."
+  },
+  {
+   "level": 10,
+   "name": "Blessing of Protection",
+   "spellId": 1022,
+   "why": "6 sec physical immunity on an ally (Method)."
+  },
+  {
+   "level": 12,
+   "name": "Redemption",
+   "why": "Resurrection, from the quest The Tome of Divinity (Alliance)."
+  },
+  {
+   "level": 14,
+   "name": "Blessing of Wisdom",
+   "spellId": 19742,
+   "why": "Mana regen blessing; use it when mana is your bottleneck."
+  },
+  {
+   "level": 16,
+   "name": "Retribution Aura",
+   "spellId": 7294,
+   "why": "Default leveling aura (Warcraft Tavern); its damage scales with your Spell Power (fixed Oct 8)."
+  },
+  {
+   "level": 18,
+   "name": "Blessing of Freedom",
+   "spellId": 1044,
+   "why": "Removes and prevents roots and slows; key in world PvP."
+  },
+  {
+   "level": 20,
+   "name": "Consecration",
+   "spellId": 26573,
+   "why": "Baseline at 20 in Forever (was a Holy talent). Big damage to the first 4 targets that enter it; your AoE button."
+  },
+  {
+   "level": 20,
+   "name": "Exorcism",
+   "spellId": 879,
+   "why": "Ranged Holy damage spell; Holy Conduit cuts its cost."
+  },
+  {
+   "level": 20,
+   "name": "Flash of Light",
+   "spellId": 19750,
+   "why": "Fast, cheap heal."
+  },
+  {
+   "level": 20,
+   "name": "Blessing of Kings",
+   "spellId": 20217,
+   "why": "Baseline at 20 in Forever (+10% stats for 1 hour)."
+  },
+  {
+   "level": 22,
+   "name": "Concentration Aura",
+   "spellId": 19746,
+   "why": "Mostly PvP or specific boss mechanics (Warcraft Tavern)."
+  },
+  {
+   "level": 26,
+   "name": "Salvation",
+   "spellId": 1038,
+   "why": "Replaces Blessing of Salvation since Oct 15 and does not take a Blessing slot; you also learn Revoke."
+  },
+  {
+   "level": 26,
+   "name": "Revoke",
+   "spellId": 1325499,
+   "why": "Removes your Salvation or Mass Salvation from a party or raid member (tanks)."
+  },
+  {
+   "level": 30,
+   "name": "Divine Intervention",
+   "spellId": 19752,
+   "why": "Sacrifice yourself to protect an ally; needs Symbol of Divinity."
+  },
+  {
+   "level": 34,
+   "name": "Divine Shield",
+   "spellId": 642,
+   "why": "Full immunity; Sacred Duty (Protection) shortens its cooldown."
+  },
+  {
+   "level": 40,
+   "name": "Blessing of Light",
+   "spellId": 19977,
+   "why": "Raises heals received; group/raid blessing."
+  },
+  {
+   "level": 42,
+   "name": "Cleanse",
+   "spellId": 4987,
+   "why": "Removes poison, disease and magic."
+  },
+  {
+   "level": 44,
+   "name": "Hammer of Wrath",
+   "spellId": 24275,
+   "why": "Execute-range ranged finisher; Champion of the Light cuts its cast time by 1 sec."
+  },
+  {
+   "level": 46,
+   "name": "Blessing of Sacrifice",
+   "spellId": 6940,
+   "why": "Redirect damage from an ally."
+  }
+ ],
+ "skip_training": [
+  "Seal of Justice (22): 'almost never used in PvE' (Warcraft Tavern).",
+  "Concentration Aura (22): mainly PvP or specific boss mechanics (Warcraft Tavern).",
+  "Turn Undead (24): very situational (Warcraft Tavern).",
+  "Seal of Light (30) and Seal of Wisdom (38): niche (Warcraft Tavern); buy them when you start healing or grouping.",
+  "Seal of the Crusader ranks while leveling as Ret: Warcraft Tavern's rotations use Righteousness or Command instead. (derived)"
+ ],
+ "rotation": {
+  "leveling": [
+   "Blessing of Might + Retribution Aura up",
+   "Seal of Righteousness before the pull (Seal of Command from 20 with a two-hander)",
+   "Judgement as you run in (off the global cooldown, Seal stays up)",
+   "Holy Strike on cooldown (10 sec); keep Judgement and Holy Strike on cooldown and refresh the Seal",
+   "Consecration when 2+ mobs are on you (first 4 take extra damage)",
+   "Hammer of Wrath to finish from 44",
+   "Heal between pulls with Holy Light; drink often"
+  ],
+  "aoe": [
+   "Gather up to about 4 mobs (Warcraft Tavern's Protection AoE)",
+   "Consecration, then Judgement + Holy Strike on the main target",
+   "Seal of Fury and Righteous Fury when tanking packs in dungeons"
+  ],
+  "raid": [
+   "Ret: Seal of Command + Judgement on cooldown, Holy Strike on cooldown (Sacred Arbiter refreshes Judgements), Unsealed Wrath rewards swapping seals after 3 stacks, Hammer of Wrath in execute range (derived from talent text; no Forever raid rotation is published yet)",
+   "Holy: Holy Light / Flash of Light, Holy Shock and Light's Vigil for burst party healing (derived)"
+  ]
+ },
+ "pet_or_form_notes": [
+  "Auras: Retribution Aura is the leveling default (Warcraft Tavern); Devotion Aura vs heavy physical damage; Concentration Aura vs interrupts in PvP.",
+  "Blessings last 1 hour, one per target per Paladin (Warcraft Tavern). Salvation and Mass Salvation no longer take a Blessing slot (Oct 15).",
+  "Seals: Righteousness (early, Spell Power), Command (Ret talent, two-hander), Fury (tank; judging it taunts). Judgement doesn't consume the Seal in Forever."
+ ],
+ "stat_priority": {
+  "leveling": "Strength and weapon damage first (Divine Strength, Two-Handed Weapon Specialization), with Spell Power and Intellect close behind: Method says ideal weapons have +Spell Power and high weapon damage, Seal of Righteousness scales with Spell Power, and Champion of the Light turns up to 60% of Intellect into spell damage.",
+  "raid": "Not published for Forever yet. Forever unified Hit/Crit across attack and spell types, so take hit from Precision (+3%) and Dwarf Artisan's Precision before Classic-style caps. (derived)",
+  "src": [
+   "https://www.method.gg/wow-forever/wow-forever-paladin-leveling-guide-and-talents",
+   "https://www.warcrafttavern.com/forever/guides/paladin-leveling/",
+   "Forever talent data (talentsforever.com export, beta client 1.60.1.70630 + server hotfixes Oct 28/30)"
+  ]
+ },
+ "raid_build_60": {
+  "spec": "Retribution",
+  "role": "dps",
+  "points": "12/8/31",
+  "key_talents": [
+   "Benediction",
+   "Conviction",
+   "Improved Judgement",
+   "Seal of Command",
+   "Sanctified Judgement",
+   "Sacred Arbiter",
+   "Two-Handed Weapon Specialization",
+   "Vengeance",
+   "Repentance",
+   "Champion of the Light",
+   "Unsealed Wrath",
+   "Divine Strength",
+   "Improved Seals",
+   "Holy Conduit",
+   "Divine Intellect",
+   "Precision"
+  ],
+  "allocation": [
+   {
+    "tree": "Holy",
+    "talent": "Divine Strength",
+    "row": 1,
+    "col": 3,
+    "rank": 5
+   },
+   {
+    "tree": "Holy",
+    "talent": "Improved Seals",
+    "row": 2,
+    "col": 3,
+    "rank": 5
+   },
+   {
+    "tree": "Holy",
+    "talent": "Holy Conduit",
+    "row": 3,
+    "col": 3,
+    "rank": 2
+   },
+   {
+    "tree": "Protection",
+    "talent": "Divine Intellect",
+    "row": 1,
+    "col": 2,
+    "rank": 5
+   },
+   {
+    "tree": "Protection",
+    "talent": "Precision",
+    "row": 2,
+    "col": 1,
+    "rank": 3
+   },
+   {
+    "tree": "Retribution",
+    "talent": "Benediction",
+    "row": 1,
+    "col": 3,
+    "rank": 5
+   },
+   {
+    "tree": "Retribution",
+    "talent": "Improved Judgement",
+    "row": 2,
+    "col": 1,
+    "rank": 2
+   },
+   {
+    "tree": "Retribution",
+    "talent": "Conviction",
+    "row": 2,
+    "col": 2,
+    "rank": 3
+   },
+   {
+    "tree": "Retribution",
+    "talent": "Sanctified Judgement",
+    "row": 2,
+    "col": 3,
+    "rank": 3
+   },
+   {
+    "tree": "Retribution",
+    "talent": "Vindication",
+    "row": 3,
+    "col": 1,
+    "rank": 1
+   },
+   {
+    "tree": "Retribution",
+    "talent": "Seal of Command",
+    "row": 3,
+    "col": 3,
+    "rank": 1
+   },
+   {
+    "tree": "Retribution",
+    "talent": "Pursuit of Justice",
+    "row": 3,
+    "col": 4,
+    "rank": 2
+   },
+   {
+    "tree": "Retribution",
+    "talent": "Sacred Arbiter",
+    "row": 4,
+    "col": 2,
+    "rank": 1
+   },
+   {
+    "tree": "Retribution",
+    "talent": "Two-Handed Weapon Specialization",
+    "row": 4,
+    "col": 4,
+    "rank": 3
+   },
+   {
+    "tree": "Retribution",
+    "talent": "Repentance",
+    "row": 5,
+    "col": 2,
+    "rank": 1
+   },
+   {
+    "tree": "Retribution",
+    "talent": "Vengeance",
+    "row": 5,
+    "col": 3,
+    "rank": 3
+   },
+   {
+    "tree": "Retribution",
+    "talent": "Champion of the Light",
+    "row": 6,
+    "col": 3,
+    "rank": 5
+   },
+   {
+    "tree": "Retribution",
+    "talent": "Unsealed Wrath",
+    "row": 7,
+    "col": 2,
+    "rank": 1
+   }
+  ],
+  "why": "#1 Paladin build on talentsforever by what people did with it since the Oct 30 hotfixes. Ret leads 42% by weighted use. It is where the leveling order ends, so dual spec can hold Holy or Protection instead.",
+  "src": [
+   "https://talentsforever.com/paladin/builds"
+  ],
+  "conf": "derived"
+ },
+ "other_builds_60": [
+  {
+   "name": "Protection tank",
+   "points": "0/35/16",
+   "key_talents": [
+    "Redoubt",
+    "Precision",
+    "Sacred Duty",
+    "Templar's Bulwark",
+    "Shield Specialization",
+    "Swift Judgement",
+    "Reckoning",
+    "Holy Shield",
+    "Iron Creed",
+    "Shieldsworn"
+   ],
+   "why": "Most-used Protection family since the Oct 30 hotfixes (44% of Paladin 41+ point builds lead in Protection): Holy Shield, Reckoning 5/5, Iron Creed 3/3, Shieldsworn (Holy Strike hits with the shield and triggers Holy Shield). Exact ranks of the 16 Ret points are not on the page."
+  },
+  {
+   "name": "Holy healer",
+   "points": "32/11/8",
+   "key_talents": [
+    "Spiritual Focus",
+    "Healing Light",
+    "Reverence",
+    "Purifying Power",
+    "Divine Favor",
+    "Illumination",
+    "Holy Shock",
+    "Boundless Light",
+    "Holy Power",
+    "Light's Vigil"
+   ],
+   "why": "Most-used Holy family: Holy Shock, Boundless Light 2/2, Holy Power 5/5, Light's Vigil. 99% of Holy-led builds take Holy Shock."
+  },
+  {
+   "name": "Shockadin hybrid (Ret/Holy)",
+   "points": "21/0/30",
+   "key_talents": [
+    "Holy Shock",
+    "Vengeance",
+    "Champion of the Light",
+    "Divine Strength",
+    "Reverence",
+    "Improved Seals",
+    "Purifying Power",
+    "Divine Favor",
+    "Holy Conduit"
+   ],
+   "why": "#5 Paladin build: Holy Shock plus Vengeance 3/3 and Champion of the Light 5/5. Warcraft Tavern says Shockadin 'can deal surprising damage' but isn't recommended for leveling."
+  }
+ ],
+ "professions": {
+  "leveling": "Mining + Blacksmithing (Warcraft Tavern, Method): Forever Blacksmithing has Bind on Pickup gear, including Spell Power pieces Paladins can use. Cooking for Well Fed XP food and campsites; First Aid.",
+  "at_60": "Blacksmithing for the BoP gear; Method says Engineering is typically strong for Paladins but Forever's profession changes leave that unconfirmed.",
+  "why": "Paladins scale with both weapon and Spell Power, and Blacksmithing covers both.",
+  "src": [
+   "https://www.warcrafttavern.com/forever/guides/paladin-leveling/",
+   "https://www.method.gg/wow-forever/wow-forever-paladin-leveling-guide-and-talents"
+  ]
+ },
+ "consumables_60": [
+  "Water and Mana Potions (Warcraft Tavern: chain-pulling drains mana)",
+  "Healing Potions",
+  "Well Fed food (Cooking)",
+  "Symbol of Kings for Greater Blessings, generally not needed until raiding (Warcraft Tavern)",
+  "Symbol of Divinity for Divine Intervention (Warcraft Tavern)",
+  "Libram Tenets of the Silver Hand is a BoP Enchanting item, 'not worth getting while leveling' (Warcraft Tavern)"
+ ],
+ "pre_raid_targets": [],
+ "leveling_gear_milestones": [
+  {
+   "level": null,
+   "item": "Rhahk'Zor's Hammer, Scepter of the Abandoned",
+   "from": "named by Method as early weapon power spikes",
+   "src": "https://www.method.gg/wow-forever/wow-forever-paladin-leveling-guide-and-talents"
+  },
+  {
+   "level": 20,
+   "item": "Verigan's Fist",
+   "from": "class quest The Test of Righteousness, listed by Warcraft Tavern (faction column unclear in the extract)",
+   "src": "https://www.warcrafttavern.com/forever/guides/paladin-leveling/"
+  }
+ ],
+ "class_quests": [
+  {
+   "level": 12,
+   "quest": "The Tome of Divinity",
+   "reward": "Redemption",
+   "src": "https://www.warcrafttavern.com/forever/guides/paladin-leveling/",
+   "conf": "community"
+  },
+  {
+   "level": 20,
+   "quest": "The Tome of Valor",
+   "reward": "Sense Undead (warcraft.wiki.gg lists it as Alliance)",
+   "src": "https://warcraft.wiki.gg/wiki/Paladin_abilities_(Forever)",
+   "conf": "community"
+  }
+ ],
+ "macros": [
+  {
+   "name": "Judgement + attack",
+   "body": "#showtooltip Judgement\n/startattack\n/cast Judgement",
+   "why": "Judgement is off the global cooldown in Forever, so one key opens and judges."
+  },
+  {
+   "name": "Holy Strike + attack",
+   "body": "#showtooltip Holy Strike\n/startattack\n/cast Holy Strike",
+   "why": "Your main melee button, never stops auto-attack."
+  },
+  {
+   "name": "Seal swap",
+   "body": "#showtooltip\n/cast [mod:shift] Seal of Righteousness; Seal of Command",
+   "why": "Command for the two-hander, Shift for Righteousness (one-hander or Unsealed Wrath swap)."
+  },
+  {
+   "name": "Mouseover Flash of Light",
+   "body": "#showtooltip Flash of Light\n/cast [@mouseover,help,nodead][help,nodead][@player] Flash of Light",
+   "why": "Heal a party member without changing target; falls back to yourself."
+  },
+  {
+   "name": "Mouseover Blessing of Freedom",
+   "body": "#showtooltip Blessing of Freedom\n/cast [@mouseover,help,nodead][help,nodead][@player] Blessing of Freedom",
+   "why": "Free yourself or an ally from roots and slows in world PvP."
+  }
+ ],
+ "pvp_realm_survival": [
+  "Divine Protection (6 sec immunity) from level 6 and Divine Shield from 34. Bubble, then heal or run.",
+  "Hammer of Justice to stop a caster or a runner; Repentance (Ret talent) incapacitates a humanoid for up to 6 sec.",
+  "Blessing of Freedom vs Frost Nova and Hamstring kiting; Pursuit of Justice gives +15% run and mount speed.",
+  "Lay on Hands is a full heal that costs all your mana. Save it for the moment you would otherwise die.",
+  "Purify/Cleanse your own poisons and diseases; Dwarf Stoneform does it instantly.",
+  "Human Will to Survive breaks stuns; Protection's Stoicism (row 5) shortens stuns and charms by 20%."
+ ],
+ "forever_changes": [
+  {
+   "change": "Holy Strike added (weapon + Holy damage). Ranks now 25/29/32/36/39/43/46/50% weapon damage, cooldown 10 sec, Improved Holy Strike removed and made baseline, Holy Power also adds 15% crit to Holy Strike.",
+   "date": "2026-09-24",
+   "src": "https://us.forums.blizzard.com/en/wow/t/2360696/1",
+   "conf": "blizzard"
+  },
+  {
+   "change": "Judgement is off the global cooldown (StartRecoveryTime 0, 10 sec cooldown) and does not consume the Seal; Consecration (8 sec cooldown) and Blessing of Kings are baseline at 20.",
+   "date": "2026-11-01",
+   "src": "data/gamedata.js (wago.tools DB2, client build 1.60.1.70707); https://www.method.gg/wow-forever/wow-forever-paladin-leveling-guide-and-talents",
+   "conf": "game"
+  },
+  {
+   "change": "Redoubt block chance 4/8/12/16/20%; Holy Shield block chance 30%.",
+   "date": "2026-10-01",
+   "src": "https://us.forums.blizzard.com/en/wow/t/2360696/4",
+   "conf": "blizzard"
+  },
+  {
+   "change": "Retribution Aura base damage returned to Vanilla values (about 33% lower), Spell Power ratio 6%, and it uses the Paladin's Spell Power. Reckoning 1.5 sec internal cooldown.",
+   "date": "2026-10-08",
+   "src": "https://us.forums.blizzard.com/en/wow/t/2360696/5",
+   "conf": "blizzard"
+  },
+  {
+   "change": "Salvation / Mass Salvation replace the Salvation blessings and don't take a Blessing slot; Revoke learned with Salvation. Righteous Fury Holy threat 90% (was 60%). Consecration Spell Power per tick 0.042 (was 0.095). Seal of Righteousness spell damage bug fixed. Reckoning stores up to 4 charges. Protection Shield Specialization mana return 4%.",
+   "date": "2026-10-15",
+   "src": "https://us.forums.blizzard.com/en/wow/t/2360696/6",
+   "conf": "blizzard"
+  },
+  {
+   "change": "Trees rebuilt after the beta. New: Oath of Light, Boundless Light, Stoicism, Shieldsworn, Turn Evil, Unsealed Wrath. Removed: Voice of Truth, Twist of Light, Instrument of Law, Improved Seal of Fury, One-Handed Weapon Specialization. Conviction now 3 ranks, Iron Creed 3, Reverence 2, Divine Precision 2, Prot Shield Specialization 2. Champion of the Light 5 ranks (up to 60% of Intellect).",
+   "date": "2026-10-30",
+   "src": "Forever talent data (talentsforever.com export, beta client 1.60.1.70630 + server hotfixes Oct 28/30); https://talentsforever.com/paladin/leveling",
+   "conf": "game"
+  },
+  {
+   "change": "Racials: Human Ruthless +1% crit (was 2%), Human Spirit +10% Spirit; Dwarf Earth Fury removed, Artisan's Precision (+1% hit) added.",
+   "date": "2026-10-26",
+   "src": "https://us.forums.blizzard.com/en/wow/t/2360696/7",
+   "conf": "blizzard"
+  },
+  {
+   "change": "Legacy perk Talented: up to 5 ranks, first talent point at level 9 down to 5, still capped at 51 points.",
+   "date": "2026-10-30",
+   "src": "https://talentsforever.com/export/paladin.json",
+   "conf": "game"
+  }
+ ],
+ "mistakes_to_avoid": [
+  "Don't follow beta Paladin talent lists (Warcraft Tavern, Method, wow.gg): Voice of Truth, Twist of Light, Instrument of Law, Improved Seal of Fury and One-Handed Weapon Specialization are gone, and several talents changed rows or ranks after Oct 28/30.",
+  "Don't let Judgement sit: it's off the global cooldown and keeps your Seal (client data, confirming Method), so it's free damage every time it's ready.",
+  "Don't pull big packs before Consecration at 20; until then you have no AoE.",
+  "Don't spend Lay on Hands casually: it costs all your mana (Warcraft Tavern).",
+  "Don't run Seal of Command on a fast one-hander or below 20. Use Righteousness then (Warcraft Tavern).",
+  "Don't skip The Tome of Divinity at 12: Redemption comes from it, and you'll want it for wipes in dungeons."
+ ],
+ "role_in_account": "The account's buff and rez machine. Blessing of Kings/Might/Wisdom (Kings is baseline at 20), Salvation that doesn't cost a Blessing slot, Redemption from 12, Lay on Hands and Divine Intervention. Cleanse, and any of tank/heal/DPS with dual spec at 40. Pairs naturally with Mining + Blacksmithing.",
+ "open_questions": [
+  "Guides naming Paladin talents not in the current reference (outdated): Method (Oct 10) lists Twist of Light as Retribution's milestone and places Holy Conduit in Retribution; talentsforever's own Oct 16 orders use Voice of Truth, Improved Seal of Fury and One-Handed Weapon Specialization (all removed since).",
+  "Swift Judgement text differs: the 70707 client says it finishes Judgement's cooldown and makes the next Judgement free (60 sec cooldown); the reference (Oct 28/30 hotfixes) says it judges a Seal on its own cooldown without consuming it. The newer reference is listed, but check the tooltip in game.",
+  "These six Paladin talents in the reference have NO SpellName row in the installed 70707 client: Boundless Light, Oath of Light, Shieldsworn, Stoicism, Turn Evil, Unsealed Wrath. Meanwhile three removed talents (Voice of Truth 1310897, Twist of Light 1310735, Instrument of Law 1311085) still do. If the Oct 28/30 server hotfixes add them, this is expected; verify in game on Nov 4. The leveling order puts Unsealed Wrath at 40. If it isn't there, put that point in Eye for an Eye or Deflection.",
+  "The order is derived: talentsforever's Paladin leveling counts (Oct 16) predate the Oct 28/30 rework and the site itself says its old orders no longer fit today's trees. The ranks of the #1 build 12/8/31 are reconstructed from the 17 talents the page names; the 31st Ret point (Vindication 1/3) is inferred from the row rule.",
+  "Seal of Fury Judgement taunt: 3 sec (talentsforever, Oct 30 data) vs 4 sec (Warcraft Tavern, undated beta).",
+  "Righteous Fury learn level: 10 in the 70707 client and talentsforever; 16 in Warcraft Tavern, Method and warcraft.wiki.gg. Client wins.",
+  "Method (Oct 10) opens Holy (Divine Strength, Improved Seals) before Ret; Warcraft Tavern and the crowd go Ret first. Method's tree layout (Holy Conduit in Ret) is outdated.",
+  "Champion of the Light: Oct 15 notes say 10/20/30% of Intellect (3 ranks); the newer reference says 5 ranks up to 60%. The newer data is used.",
+  "Whether Exorcism, Holy Wrath and Turn Undead keep their Classic undead/demon-only limits in Forever is not stated by any source read.",
+  "Forever pre-raid gear, raid consumables and stat weights are not published; the pre-raid gear list is empty on purpose. Item IDs for named weapons are not on the pages read.",
+  "Skipped sources: Icy Veins, Mobalytics and Zockify returned HTTP 403; reddit is blocked for this agent; the Playfulls Oct 30 datamine was not found."
+ ],
+ "sources_read": [
+  {
+   "src": "Forever talent data (talentsforever.com export, beta client 1.60.1.70630 + server hotfixes Oct 28/30)",
+   "date": "2026-10-30",
+   "conf": "game"
+  },
+  {
+   "src": "data/gamedata.js (wago.tools DB2, client build 1.60.1.70707)",
+   "date": "2026-11-01",
+   "conf": "game"
+  },
+  {
+   "src": "https://us.forums.blizzard.com/en/wow/t/2360696",
+   "date": "2026-09-24..2026-10-27",
+   "conf": "blizzard",
+   "note": "WoW Forever Beta Development Notes, posts 1, 4, 5, 6, 7, 8"
+  },
+  {
+   "src": "https://warcraft.wiki.gg/wiki/Paladin_abilities_(Forever)",
+   "date": "2026-10-19",
+   "conf": "community",
+   "note": "talent tables predate the Oct 28/30 rework"
+  },
+  {
+   "src": "https://talentsforever.com/paladin/leveling",
+   "date": "2026-10-16",
+   "conf": "community"
+  },
+  {
+   "src": "https://talentsforever.com/paladin/builds",
+   "date": "2026-11-01",
+   "conf": "community",
+   "note": "counted since the Oct 30 hotfixes to build 70685"
+  },
+  {
+   "src": "https://talentsforever.com/export/paladin.json",
+   "date": "2026-10-30",
+   "conf": "game"
+  },
+  {
+   "src": "https://www.warcrafttavern.com/forever/guides/paladin-leveling/",
+   "date": "undated (beta)",
+   "conf": "community"
+  },
+  {
+   "src": "https://www.method.gg/wow-forever/wow-forever-paladin-leveling-guide-and-talents",
+   "date": "2026-10-10",
+   "conf": "community"
+  },
+  {
+   "src": "https://lfcarry.com/guides/wow-forever-patch-notes",
+   "date": "2026-10-16",
+   "conf": "community",
+   "note": "digest of the Oct 15 notes; boosting site"
+  }
+ ]
+}

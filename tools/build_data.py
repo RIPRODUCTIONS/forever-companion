@@ -26,7 +26,7 @@ import urllib.request
 from collections import defaultdict
 from pathlib import Path
 
-HERE = Path(__file__).resolve().parent.parent  # Custom Guide/
+HERE = Path(__file__).resolve().parent.parent
 CACHE = HERE / ".cache" / "wago"
 DEFAULT_BUILD = "1.60.1.70707"
 TABLES = [

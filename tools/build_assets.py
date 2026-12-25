@@ -75,13 +75,14 @@ def listfile() -> dict[str, int]:
     """name -> file ID for the art paths only. Streams the 150 MB listfile once and keeps about 2% of it."""
     if not LISTFILE.exists():
         LISTFILE.parent.mkdir(parents=True, exist_ok=True)
-        kept = 0
-        with urllib.request.urlopen(urllib.request.Request(LISTFILE_URL, headers=UA), timeout=600) as r, LISTFILE.open("w", encoding="utf-8") as out:
+        kept, part = 0, LISTFILE.with_suffix(".part")  # renamed when complete, so a broken download is never reused
+        with urllib.request.urlopen(urllib.request.Request(LISTFILE_URL, headers=UA), timeout=600) as r, part.open("w", encoding="utf-8") as out:
             for raw in io.TextIOWrapper(r, encoding="utf-8", errors="replace"):
                 fdid, _, name = raw.partition(";")
                 if name.lower().startswith(KEEP):
                     out.write(f"{fdid};{name.strip().lower()}\n")
                     kept += 1
+        part.replace(LISTFILE)
         print(f"listfile: kept {kept} art paths")
     out = {}
     for line in LISTFILE.read_text(encoding="utf-8").splitlines():

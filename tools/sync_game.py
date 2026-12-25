@@ -22,7 +22,7 @@ import tempfile
 import time
 from pathlib import Path
 
-HERE = Path(__file__).resolve().parent.parent  # Custom Guide/
+HERE = Path(__file__).resolve().parent.parent
 # Where WoW usually lives. The first one that exists wins; --wow or --wtf overrides.
 WOW_FOLDERS = [Path("/Applications/World of Warcraft"), Path("C:/Program Files (x86)/World of Warcraft"),
                Path("C:/Program Files/World of Warcraft"), Path.home() / "Games" / "World of Warcraft"]
@@ -318,8 +318,10 @@ def main() -> int:
     ap.add_argument("--quiet", action="store_true")
     a = ap.parse_args()
     wtf = a.wtf or account_dir(a.wow)
-    if not wtf.is_dir() and not a.quiet:
-        print(f"no WoW: Forever account folder at {wtf}; log in and out once, or pass --wow <your World of Warcraft folder>", file=sys.stderr)
+    if not wtf.is_dir():  # nothing to read, so keep what the last good sync wrote; say so even with --quiet
+        print(f"no WoW: Forever account folder at {wtf}; log in and out once, or pass --wow <your World of Warcraft folder>. "
+              f"Nothing was changed.", file=sys.stderr)
+        return 1
     live = sync(wtf, tracked_items())
     write_live(live, a.out)
     if not a.quiet:

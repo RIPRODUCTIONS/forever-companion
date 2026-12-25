@@ -2,6 +2,8 @@
 
 A free, offline second-screen guide for **World of Warcraft: Forever**, for the Alliance. Keep it open in a browser beside the game, and it tells you what to do at every level, for a main and eight alts, on either the PvP or the Normal (PvE) ruleset.
 
+**Status, 2026-12-24:** version 1.0, for game build 1.60.1.70707. It is a set of static files: no server, no account, nothing to deploy.
+
 It's made for players who are new to WoW, so it teaches as well as plans.
 
 ![The companion's Now page](docs/screenshot.png)
@@ -58,7 +60,7 @@ The guide can show your real levels, gold, profession skills and auction prices.
    - It automates nothing.
 2. **Optional:** Syndicator (it comes with [Baganator](https://www.curseforge.com/wow/addons/baganator)) adds what's in your bags, bank and mail.
 3. **Sync after you log out.** Run `python3 tools/sync_game.py`.
-   - It finds the usual Mac and Windows installs on its own.
+   - It finds the usual Mac and Windows installs on its own. If it finds none, it says so and keeps your last sync.
    - If WoW is somewhere else, add `--wow "D:\Games\World of Warcraft"`.
    - The open guide picks up the new numbers within a minute.
    - It only reads the game's saved files and never writes to them. Your data goes to `data/live.js`, which stays on your computer.
@@ -84,6 +86,19 @@ window.WF_ME = { names: { pvp: { main: "Yourname" }, pve: { main: "Yourname", ma
 
 ## Is it allowed?
 Yes. Guides and addons are allowed under Blizzard's rules. The guide never touches the game, and the addon only saves your own character's information. Nothing here plays the game for you.
+
+## Your data, and removing it
+- **Progress and notes** stay in your browser's storage for this page. **Notes → Export** makes a backup; Import only files you trust.
+- **Local files:** `data/live.js` (your sync), `data/me.js` (your names), `data/assets.js` and `assets/game/` (the art), `.cache/` (downloads). Git ignores all of them.
+- **To undo a sync,** delete `data/live.js`. **To remove everything,** delete this folder, the addon's folder in `Interface/AddOns/`, and on a Mac the sync `.plist` (run `launchctl unload` on it first).
+
+## Check it
+```bash
+scripts/check.sh
+```
+It needs Node and Python 3.9 or newer, and downloads nothing. The addon's own test also needs `lua`, and is skipped with a note without it.
+
+A release is a tag on `main` with its zip. To take one back, delete that release on GitHub and point people to the one before. Security problems: see [SECURITY.md](SECURITY.md).
 
 ## After a patch
 ```bash

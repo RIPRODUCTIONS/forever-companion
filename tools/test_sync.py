@@ -3,11 +3,14 @@
 The ForeverCompanion fixture comes from running the real addon out of game (lua tools/test_addon.lua)."""
 from __future__ import annotations
 
+import io
 import os
 import shutil
+import subprocess
 import sys
 import tempfile
 import time
+import types
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
@@ -81,6 +84,42 @@ with tempfile.TemporaryDirectory() as d:
     out = Path(d) / "data" / "live.js"
     sg.write_live({"v": 1, "chars": []}, out)
     check(out.read_text().startswith("window.WF_LIVE = ") and not list(out.parent.glob(".live.*")), "live.js is written atomically, no temp files left")
+
+# 7. A wrong or unplugged WoW folder must not wipe the last good sync
+with tempfile.TemporaryDirectory() as d:
+    out = Path(d) / "live.js"
+    out.write_text("last good sync")
+    r = subprocess.run([sys.executable, str(Path(sg.__file__)), "--quiet", "--wow", str(Path(d) / "nope"), "--out", str(out)], capture_output=True, text=True)
+    check(r.returncode == 1 and out.read_text() == "last good sync" and "no WoW" in r.stderr, "no WoW folder: says so, exits 1 and keeps the last good live.js")
+
+# 8. The art list: a download that breaks off is not taken for a complete one on the next run
+with tempfile.TemporaryDirectory() as d:
+    if "PIL" not in sys.modules:
+        pil = types.ModuleType("PIL")
+        pil.Image = None  # Pillow isn't needed for this check
+        sys.modules["PIL"] = pil
+    import build_assets as ba
+
+    class BreaksOff(io.RawIOBase):
+        sent = False
+
+        def readable(self):
+            return True
+
+        def readinto(self, b):
+            if self.sent:
+                raise ConnectionResetError("broke off")
+            self.sent, line = True, b"1;interface/icons/a.blp\n"
+            b[:len(line)] = line
+            return len(line)
+
+    ba.LISTFILE = Path(d) / "listfile" / "art-paths.csv"
+    ba.urllib.request.urlopen = lambda *a, **k: BreaksOff()
+    try:
+        ba.listfile()
+        check(False, "art list: a broken download raises")
+    except ConnectionResetError:
+        check(not ba.LISTFILE.exists(), "art list: a broken download leaves nothing the next run would reuse")
 
 print("all sync checks passed" if not fails else f"{fails} sync check(s) failed")
 sys.exit(1 if fails else 0)

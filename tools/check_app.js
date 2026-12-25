@@ -172,7 +172,9 @@ expect(/All cloth/.test(html), "Level 40: the main starts sending cloth to the M
   T.S.prices = { pvp: {}, pve: {} };
   live.sources.companion.state = "failed"; pr = T.price(2318); expect(pr.src !== "scan", "price: a failed sync is never used as 'your scan'");
   live.sources.companion.state = "ok"; live.prices.PvE["2318"].age = 5; pr = T.price(2318); expect(pr.src !== "scan", "price: a scan older than 3 days falls back to the estimate");
-  live.prices.PvE["2318"].age = 0;
+  live.prices.PvE["2318"] = { p: 120, age: 0, t: Date.now() / 1000 - 30 * 86400 }; pr = T.price(2318);
+  expect(pr.src !== "scan", "price: a scan saved 30 days ago isn't 'today' just because it was fresh when saved");
+  live.prices.PvE["2318"] = { p: 120, age: 0 };
   const m = T.money(123456); expect(/12/.test(m) && /34/.test(m) && !/56/.test(m), "money: 123456c shows as 12g 34s");
   const pvpBefore = T.S.rs.pvp.levels.main;
   T.S.useSync = true; T.applySync();
@@ -233,20 +235,37 @@ if (ctx.WF_GOLD) {
 }
 
 /* 3b. Saved state: a v1 save moves into the PvP slot, rulesets keep separate characters, the v1 key is never touched */
-function boot(seed) {
+function boot(seed, over) {
   const st = new Map(Object.entries(seed || {}));
   const own = {};
   const c2 = Object.assign({}, ctx, {
     document: Object.assign({}, ctx.document, { querySelector: (sel) => (own[sel] = own[sel] || el(sel)), addEventListener() {} }),
     localStorage: { getItem: (k) => (st.has(k) ? st.get(k) : null), setItem: (k, v) => st.set(k, String(v)), removeItem: (k) => st.delete(k) },
     __WF_TEST__: true,
-  });
+  }, over);
   c2.window = c2;
   vm.createContext(c2);
   for (const f of ["data/gamedata.js", "data/research.js", "data/plan.js", "data/plan-pve.js", "data/learn.js", "data/items.js", "data/gold.js", "data/live.js", "data/assets.js", "data/me.js", "app.js"]) {
     const p = path.join(HERE, f); if (PUBLIC && f === "data/me.js") continue; if (fs.existsSync(p)) vm.runInContext(fs.readFileSync(p, "utf8"), c2, { filename: f });
   }
-  return { T2: c2.__WF_TEST__, st };
+  return { T2: c2.__WF_TEST__, st, own };
+}
+/* 3f. A save made by someone else can't put markup into the page, and a save that fails is said out loud */
+{
+  const X = '"><img src=x onerror=alert(1)>', block = { levels: {}, done: {}, overrides: {}, skills: {}, created: {} };
+  for (const c of P.roster) { block.levels[c.id] = X; block.overrides[c.id] = { name: X, race: X, syncKey: X }; block.skills[c.id] = { Skinning: X, Tailoring: X, [X]: X }; }
+  const { T2, own } = boot({ "wf-companion-test-v2": JSON.stringify({ v: 2, notes: X, theme: X, talentPick: X, classView: "Mage", rs: { pvp: block, pve: block }, prices: { pvp: { 2318: X }, pve: { 2318: X } } }) });
+  const raw = [];
+  for (const rs of ["pvp", "pve"]) for (const tab of Object.keys(T2.VIEWS)) for (const id of chars) {
+    T2.setRuleset(rs); T2.S.tab = tab; T2.S.char = id; T2.render();
+    if (Object.values(own).some((e) => e.innerHTML.includes("<img src=x"))) raw.push(`${rs}/${tab}/${id}`);
+  }
+  expect(!raw.length, `import: markup in a save never reaches the page${raw.length ? ` (${raw.length} pages, first ${raw[0]})` : ""}`);
+  const odd = boot({ "wf-companion-test-v2": JSON.stringify({ v: 2, rs: { pvp: { levels: null, skills: { main: null }, overrides: { main: { race: 7 } } } } }) });
+  odd.T2.render(); expect(!/hit a snag/.test(odd.own["#view"].innerHTML), "import: missing or odd parts of a save fall back to defaults");
+  const soon = [], full = boot({}, { setTimeout: (fn, ms) => { if (!ms) soon.push(fn); return 0; }, localStorage: { getItem: () => null, setItem() { throw new Error("QuotaExceededError"); }, removeItem() {} } });
+  soon.forEach((fn) => fn());
+  expect(/Not saved/.test((full.own["#toast"] || {}).textContent || ""), "save: when the browser refuses to save, the guide says so");
 }
 {
   const v1 = { tab: "legacy", char: "mage", levels: { main: 7, mage: 3 }, done: { "task:main:1:0:x": true, "legacy:123": true, "step0:1": true }, notes: "hi", theme: "dark", ruleset: null };

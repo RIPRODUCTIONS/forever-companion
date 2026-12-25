@@ -51,6 +51,18 @@
   // ruleset = the plan on screen (the top switch only browses); decided = you actually picked one on the PvP-or-PvE page.
   const defaults = { v: 2, ruleset: null, decided: false, tab: "now", theme: "dark", big: false, newPlayer: true, sound: false, notes: "",
     classView: (P.roster[0] || {}).cls || "Hunter", talentPick: null, migrated: false, shared: {}, rs: {}, prices: { pvp: {}, pve: {} }, useSync: true };
+  // A save can come from a file someone else made. Levels and skills go into the page as numbers, so only numbers get in.
+  const obj = (x) => (x && typeof x === "object" && !Array.isArray(x) ? x : {});
+  const only = (o, keep) => Object.fromEntries(Object.entries(obj(o)).map(([k, v]) => [k, keep(v)]).filter(([, v]) => v != null));
+  const numOr = (lo, hi) => (v) => { const n = Math.round(Number(v)); return v != null && Number.isFinite(n) ? Math.max(lo, Math.min(hi, n)) : null; };
+  function cleanBlock(b) {
+    b = Object.assign(blank(), obj(b));
+    b.levels = only(b.levels, numOr(1, 60));
+    b.skills = only(b.skills, (v) => only(v, numOr(0, 999)));
+    b.overrides = only(b.overrides, (v) => only(v, (x) => (typeof x === "string" ? x : null)));
+    b.done = obj(b.done); b.created = obj(b.created);
+    return b;
+  }
   function hydrate(o) {
     o = o && typeof o === "object" ? o : {};
     if (o.v !== 2) {
@@ -65,7 +77,7 @@
     s.ruleset = o.ruleset === "pve" || o.ruleset === "pvp" ? o.ruleset : null;
     s.shared = Object.assign({}, o.shared);
     const rs = o.rs || {};
-    s.rs = { pvp: Object.assign(blank(), rs.pvp), pve: Object.assign(blank(), rs.pve) };
+    s.rs = { pvp: cleanBlock(rs.pvp), pve: cleanBlock(rs.pve) };
     for (const b of Object.values(s.rs)) if (!b.char) b.char = blank().char;
     for (const k of PER_RS) Object.defineProperty(s, k, { configurable: true, enumerable: false,
       get() { return s.rs[s.ruleset === "pve" ? "pve" : "pvp"][k]; }, set(v) { s.rs[s.ruleset === "pve" ? "pve" : "pvp"][k] = v; } });
@@ -73,7 +85,7 @@
   }
   let S;
   try { S = hydrate(JSON.parse(localStorage.getItem(KEY) || localStorage.getItem(KEY1) || "{}")); } catch (e) { S = hydrate({}); }
-  function save() { try { localStorage.setItem(KEY, JSON.stringify(S)); } catch (e) { /* ignore */ } }
+  function save() { try { localStorage.setItem(KEY, JSON.stringify(S)); } catch (e) { setTimeout(() => toast("Not saved: this browser blocks storage or it is full. Use Notes → Export.", 6000), 0); } }
   const isDone = (k) => !!(SHARED_DONE.test(k) ? S.shared[k] : S.done[k]);
   function setDone(k, v) { if (SHARED_DONE.test(k)) S.shared[k] = v; else S.done[k] = v; }
   // Two open windows stay in step: a change saved in one is picked up by the other instead of being overwritten.
@@ -133,7 +145,7 @@
   function spellLink(name, id) { return `<a href="${id ? `${WH}spell=${id}` : `${WH}search?q=${encodeURIComponent(name)}`}" target="_blank" rel="noopener">${esc(name)}</a>`; }
   function itemLink(name, id) { return id ? `<a href="${WH}item=${id}" target="_blank" rel="noopener">${esc(name)}</a>` : esc(name); }
   function list(items, fmt) { const a = arr(items); return a.length ? `<ul>${a.map((x) => `<li>${fmt ? fmt(x) : esc(typeof x === "string" ? x : JSON.stringify(x))}</li>`).join("")}</ul>` : `<p class="empty-note">Pending research.</p>`; }
-  function toast(msg) { const t = $("#toast"); t.textContent = msg; t.classList.add("show"); clearTimeout(toast.t); toast.t = setTimeout(() => t.classList.remove("show"), 1400); }
+  function toast(msg, ms) { const t = $("#toast"); t.textContent = msg; t.classList.add("show"); clearTimeout(toast.t); toast.t = setTimeout(() => t.classList.remove("show"), ms || 1400); }
   function checkItem(key, label, extra) {
     const on = isDone(key);
     return `<label class="check ${on ? "done" : ""}"><input type="checkbox" data-done="${esc(key)}" ${on ? "checked" : ""}><span>${label}${extra ? ` <span class="faint small">${extra}</span>` : ""}</span></label>`;
@@ -765,7 +777,8 @@
     if (["failed", "missing"].includes(liveSource("companion").state)) return null;
     for (const k of liveKeys()) {
       const e = (LIVE.prices[k] || {})[String(id)];
-      if (e && e.p > 0) return { c: e.p, age: e.age != null ? e.age : e.t ? (Date.now() / 1000 - e.t) / 86400 : null };
+      // e.age is how old the scan was when the addon saved it (at e.t); it keeps ageing after that.
+      if (e && e.p > 0) return { c: e.p, age: e.t ? (e.age || 0) + Math.max(0, Date.now() / 1000 - e.t) / 86400 : e.age != null ? e.age : null };
     }
     return null;
   }
